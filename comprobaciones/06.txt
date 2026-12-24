@@ -1,0 +1,78 @@
+== 2 · un archivo que faltaba
+[main 5d498be] Dos archivos
+ Date: Mon Jan 11 02:00:00 2027 +0100
+ 2 files changed, 2 insertions(+)
+ create mode 100644 b
+ create mode 100644 c
+Dos archivos
+
+ b | 1 +
+ c | 1 +
+ 2 files changed, 2 insertions(+)
+== 5 · el reflog es de este ordenador
+3
+2377971 HEAD@{0}: clone: from /tmp/…/r/.
+== 7 · lo que nunca se guardó no vuelve
+A
+B
+C
+== 8 · lo que pasó por git add se puede rescatar
+A
+B
+C
+--
+dangling blob 813c5b7f4601e74d51a2e5983f0fe484cfc1f296
+-- 813c5b7f4601e74d51a2e5983f0fe484cfc1f296
+A
+B
+C
+idea buena
+== ej 2 · tres fuerzas
+-- soft: f=A B C  preparado=A B C  último=A B 
+-- mixed: f=A B C  preparado=A B  último=A B 
+-- hard: f=A B  preparado=A B  último=A B 
+== ej 4 · rescate
+7193a34 HEAD@{0}: commit: Con pimiento
+84aadd8 HEAD@{1}: reset: moving to main~2
+f003aac HEAD@{2}: commit: Con cebolla
+d594036 HEAD@{3}: commit: Más patatas
+84aadd8 HEAD@{4}: commit (initial): Primera receta
+* 7193a34 (HEAD -> main) Con pimiento
+| * f003aac (rescate) Con cebolla
+| * d594036 Más patatas
+|/  
+* 84aadd8 Primera receta
+== ej 6 · amend hace otro commit
+2377971
+665f982
+== ej 8 · deshacer lo deshecho
+591741f Reapply "C"
+7cd5758 Revert "C"
+2377971 C
+a214a2b B
+0b7753e A
+A
+B
+C
+== revert de uno que no es el último
+Auto-merging f
+1 2 3 4 cinco 
+== ej 3
+6
+4
+5
+== 4 · juntar tres en uno
+e61edba Uno solo
+5be1aec 2
+df9eaa2 1
+1 2 3 4 5 
+== 6 · stash no se lleva los archivos nuevos; con -u, sí
+?? nuevo
+[f]
+stash@{0}: WIP on main: 2377971 C
+== 10 · un pop del que te arrepientes
+Dropped refs/stash@{0} (49e64fb5f4
+x
+== 7 · git clean
+Removing nuevo
+f

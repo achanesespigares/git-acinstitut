@@ -6,7 +6,14 @@
    "id": "8a2ec5f",
    "padres": [],
    "mensaje": "Primera receta",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
   },
   {
    "id": "c845a04",
@@ -14,7 +21,14 @@
     "8a2ec5f"
    ],
    "mensaje": "Más patatas",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
   },
   {
    "id": "642c6bc",
@@ -22,7 +36,14 @@
     "c845a04"
    ],
    "mensaje": "Con cebolla",
-   "rama": "cebolla"
+   "rama": "cebolla",
+   "archivos": {
+    "receta.txt": {
+     "id": "6ab7201",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    }
+   },
+   "crudo": "tree 07df5bf46b4fdc75de58ca6f690a853db20d0a74\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nCon cebolla"
   },
   {
    "id": "f81bdf4",
@@ -30,12 +51,27 @@
     "c845a04"
    ],
    "mensaje": "Más huevos",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "c7703d7",
+     "texto": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 1ecafe231201a662d7fabc50cd6b30484b983ef2\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMás huevos"
   }
  ],
  "pasos": [
   {
    "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "c845a04"
@@ -56,6 +92,14 @@
   {
    "tipo": "editar",
    "archivo": "receta.txt",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "c845a04"
@@ -78,6 +122,14 @@
    "orden": "git commit -am \"Más huevos\"",
    "sale": "[main f81bdf4] Más huevos\n 1 file changed, 1 insertion(+), 1 deletion(-)",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "f81bdf4"
@@ -101,6 +153,14 @@
    "orden": "git log --oneline --graph --all",
    "sale": "* f81bdf4 (HEAD -> main) Más huevos\n| * 642c6bc (cebolla) Con cebolla\n|/  \n* c845a04 Más patatas\n* 8a2ec5f Primera receta",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "f81bdf4"
@@ -124,6 +184,14 @@
    "orden": "git switch cebolla",
    "sale": "Switched to branch 'cebolla'",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "f81bdf4"

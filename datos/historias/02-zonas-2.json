@@ -1,0 +1,274 @@
+{
+ "historia": "02-zonas-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "fdcb124",
+   "padres": [],
+   "mensaje": "Dos recetas",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "285230d",
+     "texto": "Gazpacho\n1 pepino\n"
+    },
+    "tortilla.txt": {
+     "id": "c56925e",
+     "texto": "Tortilla\n4 huevos\nsal\n"
+    }
+   },
+   "crudo": "tree f238d4e786372e07568d0e6f32be5abdab832c70\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nDos recetas"
+  },
+  {
+   "id": "6c11e15",
+   "padres": [
+    "fdcb124"
+   ],
+   "mensaje": "Más huevos",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "285230d",
+     "texto": "Gazpacho\n1 pepino\n"
+    },
+    "tortilla.txt": {
+     "id": "79fc252",
+     "texto": "Tortilla\n6 huevos\nsal\n"
+    }
+   },
+   "crudo": "tree 7f4c6a48427a439745bb2f19ee95fd9179b8460a\nparent fdcb124bbcfb3af64d89aa0aea8d960a5b85829f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás huevos"
+  },
+  {
+   "id": "ce0095f",
+   "padres": [
+    "6c11e15"
+   ],
+   "mensaje": "Gazpacho con ajo",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "d09201e",
+     "texto": "Gazpacho\n1 pepino\n1 ajo\n"
+    },
+    "tortilla.txt": {
+     "id": "79fc252",
+     "texto": "Tortilla\n6 huevos\nsal\n"
+    }
+   },
+   "crudo": "tree e45f3dca137c11fa7745d83095bf4065be6b1e19\nparent 6c11e15b16c1654d6b19226af3c9f4d0f160444f\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nGazpacho con ajo"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fdcb124"
+   },
+   "mano": "main",
+   "en": "fdcb124",
+   "commits": [
+    "fdcb124"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status -s",
+   "sale": " M gazpacho.txt\n M tortilla.txt",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fdcb124"
+   },
+   "mano": "main",
+   "en": "fdcb124",
+   "commits": [
+    "fdcb124"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add tortilla.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fdcb124"
+   },
+   "mano": "main",
+   "en": "fdcb124",
+   "commits": [
+    "fdcb124"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status -s",
+   "sale": " M gazpacho.txt\nM  tortilla.txt",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n4 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fdcb124"
+   },
+   "mano": "main",
+   "en": "fdcb124",
+   "commits": [
+    "fdcb124"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"Más huevos\"",
+   "sale": "[main 6c11e15] Más huevos\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "6c11e15"
+   },
+   "mano": "main",
+   "en": "6c11e15",
+   "commits": [
+    "fdcb124",
+    "6c11e15"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add gazpacho.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "6c11e15"
+   },
+   "mano": "main",
+   "en": "6c11e15",
+   "commits": [
+    "fdcb124",
+    "6c11e15"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"Gazpacho con ajo\"",
+   "sale": "[main ce0095f] Gazpacho con ajo\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "ce0095f"
+   },
+   "mano": "main",
+   "en": "ce0095f",
+   "commits": [
+    "fdcb124",
+    "6c11e15",
+    "ce0095f"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 pepino\n1 ajo\n",
+    "tortilla.txt": "Tortilla\n6 huevos\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

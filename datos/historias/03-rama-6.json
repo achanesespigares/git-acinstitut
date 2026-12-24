@@ -6,7 +6,14 @@
    "id": "8a2ec5f",
    "padres": [],
    "mensaje": "Primera receta",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
   },
   {
    "id": "c845a04",
@@ -14,7 +21,14 @@
     "8a2ec5f"
    ],
    "mensaje": "Más patatas",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
   },
   {
    "id": "4cdcebb",
@@ -22,12 +36,27 @@
     "8a2ec5f"
    ],
    "mensaje": "Con perejil",
-   "rama": "HEAD"
+   "rama": "HEAD",
+   "archivos": {
+    "receta.txt": {
+     "id": "854cb4f",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+    }
+   },
+   "crudo": "tree f28fc9b42fa05e7685cb7d2e3248cb8dd1d9855c\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nCon perejil"
   }
  ],
  "pasos": [
   {
    "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -48,6 +77,14 @@
    "orden": "git switch --detach 8a2ec5f",
    "sale": "HEAD is now at 8a2ec5f Primera receta",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -66,6 +103,14 @@
   {
    "tipo": "editar",
    "archivo": "receta.txt",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -86,6 +131,14 @@
    "orden": "git commit -am \"Con perejil\"",
    "sale": "[detached HEAD 4cdcebb] Con perejil\n 1 file changed, 1 insertion(+)",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -107,6 +160,14 @@
    "orden": "git switch main",
    "sale": "Warning: you are leaving 1 commit behind, not connected to\nany of your branches:\n\n  4cdcebb Con perejil\n\nIf you want to keep it by creating a new branch, this may be a good time\nto do so with:\n\n git branch <new-branch-name> 4cdcebb\n\nSwitched to branch 'main'",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -130,6 +191,14 @@
    "orden": "git branch perejil 4cdcebb",
    "sale": "",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04",
     "perejil": "4cdcebb"

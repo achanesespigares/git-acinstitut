@@ -1,0 +1,91 @@
+== 5 · git log
+commit c845a04b35909c2f8de46007b56ed81e8fd5e3cb
+Author: Ada <ada@example.com>
+Date:   Mon Jan 11 02:00:00 2027 +0100
+
+    Más patatas
+
+commit 8a2ec5f32d57147befa9dc726c02497f9e39cc32
+Author: Ada <ada@example.com>
+Date:   Mon Jan 11 01:00:00 2027 +0100
+
+    Primera receta
+== 5 · git show
+commit c845a04b35909c2f8de46007b56ed81e8fd5e3cb
+Author: Ada <ada@example.com>
+Date:   Mon Jan 11 02:00:00 2027 +0100
+
+    Más patatas
+
+diff --git a/receta.txt b/receta.txt
+index 3d0d996..cc1e0f2 100644
+--- a/receta.txt
++++ b/receta.txt
+@@ -1,4 +1,4 @@
+ Tortilla
+ 4 huevos
+-3 patatas
++5 patatas
+ sal
+== 5 · git diff entre dos commits
+ receta.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+== 6 · sin nombre ni correo no hay commit
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+== 7 · por dentro
+tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7
+parent 8a2ec5f32d57147befa9dc726c02497f9e39cc32
+author Ada <ada@example.com> 1799629200 +0100
+committer Ada <ada@example.com> 1799629200 +0100
+
+Más patatas
+--
+100644 blob cc1e0f246f45e6a9adbc3cf52bf00f9658e7084a	receta.txt
+--
+Tortilla
+4 huevos
+5 patatas
+sal
+== 8 · la cuenta
+5c1b14949828006ed75a3e8858957f86a2f7e2eb
+5c1b14949828006ed75a3e8858957f86a2f7e2eb  -
+5c1b14949828006ed75a3e8858957f86a2f7e2eb
+== 8 · cien versiones de un archivo grande
+un ejemplar: 231155 bytes; commits: 101
+size: 8.68 MiB
+size-pack: 160.34 KiB
+== ej 1
+100644 blob 78981922613b2afb6025042ff6bd878ac1994e85	a.txt
+100644 blob 61780798228d17af2d34fce4cfbdf35556832472	b.txt
+
+100644 blob e61ef7b965e17c62ca23b6ff5f0aaf09586e10e9	a.txt
+100644 blob 61780798228d17af2d34fce4cfbdf35556832472	b.txt
+== ej 2 · dos nombres, un contenido
+100644 blob 5c1b14949828006ed75a3e8858957f86a2f7e2eb	x.txt
+100644 blob 5c1b14949828006ed75a3e8858957f86a2f7e2eb	y.txt
+== ej 4
+4423274 Corrige el índice
+95b4054 Añade tres fotos
+611377b Índice
+670827f Portada
+== ej 5 · Ada y Bruno
+c3c5aaa Ada
+100644 blob 5c1b14949828006ed75a3e8858957f86a2f7e2eb	x.txt
+5289d27 Bruno
+100644 blob 5c1b14949828006ed75a3e8858957f86a2f7e2eb	x.txt
+== ej 8 · quien cambia algo antiguo
+c845a04
+8a2ec5f
+006cad2
+00914ed

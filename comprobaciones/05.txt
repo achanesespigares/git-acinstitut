@@ -1,0 +1,91 @@
+== 5 · dos líneas seguidas también chocan
+CONFLICT (content): Merge conflict in receta.txt
+Tortilla
+<<<<<<< HEAD
+6 huevos
+5 patatas
+=======
+4 huevos
+3 patatas
+>>>>>>> otra
+sal
+== 5 · con una línea sin tocar en medio, no
+Merge made by the 'ort' strategy.
+Tortilla
+6 huevos
+leche
+3 patatas
+sal
+== 8 · con la de antes a la vista
+Tortilla
+<<<<<<< HEAD
+6 huevos
+5 patatas
+||||||| 686e04d
+4 huevos
+5 patatas
+=======
+4 huevos
+3 patatas
+>>>>>>> otra
+sal
+== ej 1
+Auto-merging cena.txt
+CONFLICT (content): Merge conflict in cena.txt
+Automatic merge failed; fix conflicts and then commit the result.
+Cena de Navidad
+<<<<<<< HEAD
+a las 9
+=======
+en casa de Ana
+>>>>>>> ana
+traed postre
+== ej 2 · a archivos distintos
+Merge made by the 'ort' strategy.
+== ej 2 · b mismo archivo, líneas lejanas
+Merge made by the 'ort' strategy.
+== ej 2 · c la misma línea, el mismo cambio
+Merge made by the 'ort' strategy.
+== ej 2 · d la misma línea, cambios distintos
+CONFLICT (content): Merge conflict in f
+== ej 3 · Git deja guardar las marcas
+f:2: leftover conflict marker
+f:4: leftover conflict marker
+f:6: leftover conflict marker
+1
+<<<<<<< HEAD
+II
+=======
+dos
+>>>>>>> otra
+3
+2:<<<<<<< HEAD
+4:=======
+6:>>>>>>> otra
+== ej 6 b · a medio unir, la historia no ha cambiado
+8ff8d8b
+Auto-merging receta.txt
+CONFLICT (content): Merge conflict in receta.txt
+Automatic merge failed; fix conflicts and then commit the result.
+8ff8d8b
+== ej 8 · uno borra y el otro cambia
+CONFLICT (modify/delete): gazpacho.txt deleted in HEAD and modified in otra.  Version otra of gazpacho.txt left in tree.
+Automatic merge failed; fix conflicts and then commit the result.
+On branch main
+You have unmerged paths.
+  (fix conflicts and run "git merge --continue")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add/rm <file>..." as appropriate to mark resolution)
+	deleted by us:   gazpacho.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+== 8 · una foto no se puede mezclar
+warning: Cannot merge binary files: foto.png (HEAD vs. otra)
+Auto-merging foto.png
+CONFLICT (content): Merge conflict in foto.png
+Automatic merge failed; fix conflicts and then commit the result.
+a-d
+a-c
+[main 895b0f5] Merge branch 'otra'

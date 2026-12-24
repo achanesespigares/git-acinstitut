@@ -1,0 +1,210 @@
+{
+ "historia": "06-aparta",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "92270b6",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "index on main: 8a2ec5f Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nindex on main: 8a2ec5f Primera receta"
+  },
+  {
+   "id": "9ccc930",
+   "padres": [
+    "8a2ec5f",
+    "92270b6"
+   ],
+   "mensaje": "WIP on main: 8a2ec5f Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "854cb4f",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+    }
+   },
+   "crudo": "tree f28fc9b42fa05e7685cb7d2e3248cb8dd1d9855c\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nparent 92270b61172625bbc1246ce7ff518d6fcbadab24\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nWIP on main: 8a2ec5f Primera receta"
+  },
+  {
+   "id": "cf7abcd",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más huevos",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "b72a73d",
+     "texto": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree b6af98c7d72f6aeb3173495955a94752657fb64b\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás huevos"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "8a2ec5f"
+   },
+   "mano": "main",
+   "en": "8a2ec5f",
+   "commits": [
+    "8a2ec5f"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git stash",
+   "sale": "Saved working directory and index state WIP on main: 8a2ec5f Primera receta",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "8a2ec5f"
+   },
+   "mano": "main",
+   "en": "8a2ec5f",
+   "commits": [
+    "8a2ec5f",
+    "92270b6",
+    "9ccc930"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "8a2ec5f"
+   },
+   "mano": "main",
+   "en": "8a2ec5f",
+   "commits": [
+    "8a2ec5f",
+    "92270b6",
+    "9ccc930"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Más huevos\"",
+   "sale": "[main cf7abcd] Más huevos\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cf7abcd"
+   },
+   "mano": "main",
+   "en": "cf7abcd",
+   "commits": [
+    "8a2ec5f",
+    "92270b6",
+    "9ccc930",
+    "cf7abcd"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git stash pop",
+   "sale": "Auto-merging receta.txt\nOn branch main\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   receta.txt\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\nDropped refs/stash@{0} (9ccc930ccad736a4e5b4ec008a47f3d5674281f4)",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cf7abcd"
+   },
+   "mano": "main",
+   "en": "cf7abcd",
+   "commits": [
+    "8a2ec5f",
+    "92270b6",
+    "9ccc930",
+    "cf7abcd"
+   ],
+   "sinNombre": [
+    "92270b6",
+    "9ccc930"
+   ],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "pendiente": true
+  }
+ ]
+}

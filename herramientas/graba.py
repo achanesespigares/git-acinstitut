@@ -32,15 +32,21 @@ def graba(f):
             r = subprocess.run(args, cwd=carpeta, env={**ent, "GIT_AUTHOR_DATE": fecha, "GIT_COMMITTER_DATE": fecha}, capture_output=True, text=True)
             return r.returncode, (r.stdout + r.stderr).rstrip("\n")
         lee = lambda o: corre(o)[1]
+        def texto_de(objeto): return subprocess.run([GIT, "show", objeto], cwd=carpeta, env=ent, capture_output=True, text=True).stdout
+        def arbol(h):                                                                   # lo que hay en la foto: nombre → identificador del contenido y texto
+            return {n: dict(id=i[:7], texto=texto_de(f"{h}:{n}")) for i, n in (re.match(r"\S+ blob (\w+)\t(.+)", l).groups() for l in lee(f"git ls-tree -r {h}").split("\n") if l)}
         def estado(rama_antes):
             vistos = lee("git rev-list --all HEAD").split("\n") if corre("git rev-parse -q --verify HEAD")[0] == 0 else []
             for h in reversed(vistos):
                 if h and h not in commits:
                     _, padres, msg = lee(f"git log -1 --format=%h%x09%p%x09%s {h}").split("\t")
-                    commits[h] = dict(id=_, padres=padres.split(), mensaje=msg, rama=rama_antes)
+                    commits[h] = dict(id=_, padres=padres.split(), mensaje=msg, rama=rama_antes, archivos=arbol(h), crudo=lee(f"git cat-file commit {h}"))
             ramas = dict(l.split(" ") for l in lee("git for-each-ref --format='%(refname:short) %(objectname:short)' refs/heads").split("\n") if l)
             cod, mano = corre("git symbolic-ref --short -q HEAD")
-            return dict(ramas=ramas, mano=mano if cod == 0 else None, en=lee("git rev-parse --short -q --verify HEAD") or None, commits=[c["id"] for c in commits.values()],
+            etapas = [re.match(r"\S+ \w+ (\d)\t(.+)", l).groups() for l in lee("git ls-files -s").split("\n") if l]; uniendo = corre("git rev-parse -q --verify MERGE_HEAD")[0] == 0
+            hay = corre("git rev-parse -q --verify HEAD")[0] == 0
+            return dict(indice={n: texto_de(f":{n}") for e, n in etapas if e == "0"}, historia={n: a["texto"] for n, a in arbol("HEAD").items()} if hay else {}, chocan=sorted({n for e, n in etapas if e != "0"}), uniendo=uniendo,
+                        ramas=ramas, mano=mano if cod == 0 else None, en=lee("git rev-parse --short -q --verify HEAD") or None if hay else None, commits=[c["id"] for c in commits.values()],
                         sinNombre=[c["id"] for h, c in commits.items() if h not in vistos],
                         archivos={p.name: p.read_text() for p in sorted(carpeta.iterdir()) if p.is_file()}, pendiente=bool(lee("git status --porcelain")))
         pasos, previo, texto = [], True, f.read_text("utf-8"); hay = "\n---\n" in texto
@@ -55,7 +61,7 @@ def graba(f):
                 cod, sale = corre(orden, True); paso = dict(tipo="orden", orden=orden, sale=sale, mal=cod != 0)
                 if previo and cod: raise SystemExit(f"{f.name}: falla lo previo: {orden}\n{sale}")
             else:
-                nombre, que = re.match(r"> (\S+?): (.*)$", l).groups(); a = carpeta / nombre; t = a.read_text().split("\n")[:-1] if a.exists() else []
+                nombre, que = re.match(r"> (\S+?): (.*)$", l).groups(); a = carpeta / nombre; a.parent.mkdir(exist_ok=True); t = a.read_text().split("\n")[:-1] if a.exists() else []
                 if que.startswith("= "): t = [x.strip() for x in que[2:].split("|")]
                 elif que[0] == "+": t.append(que[1:])
                 elif que[0] == "-": t.remove(que[1:])

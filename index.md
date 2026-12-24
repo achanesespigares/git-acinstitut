@@ -9,8 +9,10 @@ Git guarda la historia de tu trabajo. Este libro la enseña dibujada: qué guard
 {}
 ```
 
-:::{note} Capítulo de muestra
-De momento se puede leer el [capítulo 3](capitulos/03-rama.md). Serán 20 capítulos, en cinco partes. Todo está comprobado con **Git 2.98**.
+:::{note} En marcha
+Ya se puede leer la parte I entera, del [capítulo 1](capitulos/01-commit.md) al [6](capitulos/06-deshacer.md). Serán 20 capítulos, en cinco partes. Todo está comprobado con **Git 2.98**.
+
+Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
 
 | Parte | De qué trata |

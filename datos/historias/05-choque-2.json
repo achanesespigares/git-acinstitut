@@ -1,0 +1,156 @@
+{
+ "historia": "05-choque-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
+  },
+  {
+   "id": "53fece2",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Con cebolla",
+   "rama": "cebolla",
+   "archivos": {
+    "receta.txt": {
+     "id": "280a828",
+     "texto": "Tortilla\n4 huevos\n3 patatas y 1 cebolla\nsal\n"
+    }
+   },
+   "crudo": "tree 9b42981fe6583f901690defbacea0f67e25b7b23\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nCon cebolla"
+  },
+  {
+   "id": "1d6367f",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Seis patatas",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "fad1af3",
+     "texto": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree b0f1724d9a14285726b82b0fe55fb8ab00485862\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nSeis patatas"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "cebolla": "53fece2",
+    "main": "1d6367f"
+   },
+   "mano": "main",
+   "en": "1d6367f",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "53fece2",
+    "1d6367f"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git merge cebolla",
+   "sale": "Auto-merging receta.txt\nCONFLICT (content): Merge conflict in receta.txt\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "mal": true,
+   "indice": {},
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "chocan": [
+    "receta.txt"
+   ],
+   "uniendo": true,
+   "ramas": {
+    "cebolla": "53fece2",
+    "main": "1d6367f"
+   },
+   "mano": "main",
+   "en": "1d6367f",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "53fece2",
+    "1d6367f"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n<<<<<<< HEAD\n6 patatas\n=======\n3 patatas y 1 cebolla\n>>>>>>> cebolla\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git merge --abort",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "cebolla": "53fece2",
+    "main": "1d6367f"
+   },
+   "mano": "main",
+   "en": "1d6367f",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "53fece2",
+    "1d6367f"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n6 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

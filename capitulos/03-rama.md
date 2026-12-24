@@ -27,7 +27,7 @@ Sin Git, mucha gente copia la carpeta: `receta_final`, `receta_final_2`, `receta
 
 | El diario | En Git |
 |---|---|
-| Una página escrita | Un **commit**: no cambia nunca |
+| Una página escrita | Un **commit**, la foto del [capítulo 1](01-commit.md): no cambia nunca |
 | Un marcapáginas con su nombre | Una **rama**: un nombre que señala un commit |
 | El marcapáginas que llevas en la mano | `HEAD`: dice en qué rama estás |
 | Escribir una página nueva | `git commit`: el marcapáginas de la mano pasa a la página nueva. Los demás se quedan donde estaban |

@@ -52,7 +52,7 @@ for parte, fs in PARTES:
         h = re.sub(r'href="(?:capitulos/)?(\d\d-[\w-]+)\.md"', r'href="#c-\1"', h)
         h = h.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
         caps.append((idc(f), d["title"], f'<h1>{html.escape(d["title"])}</h1><p class="sub">{html.escape(d["subtitle"])}</p>{h}'))
-        n = "" if f == "index" else f"<i>{int(f[:2])}</i>"
+        n = "" if f[:2] in ("in", "00") else f"<i>{int(f[:2])}</i>"
         nav.append(f'<a href="#{idc(f)}">{n}{"Portada" if f == "index" else html.escape(d["title"])}</a>')
 arts = []
 for k, (i, t, h) in enumerate(caps):
@@ -65,8 +65,8 @@ shutil.rmtree(SAL / "datos", ignore_errors=True)
 for c in ("widgets", "datos"): shutil.copytree(RAIZ / c, SAL / c, dirs_exist_ok=True)
 (SAL / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Git y GitHub · capítulo de muestra</title>
-<meta name="claude:search" content="Capítulo de muestra de un libro de Git y GitHub en español: una rama es un nombre que señala un commit. El grafo se mueve orden a orden con lo que Git hizo de verdad, con modo predicción, ejercicios y solucionario.">
+<title>Git y GitHub · parte I</title>
+<meta name="claude:search" content="Parte I de un libro de Git y GitHub en español: qué guarda un commit, las tres zonas, ramas, unir, conflictos y deshacer. Cada historia se mueve orden a orden con lo que Git hizo de verdad, con modo predicción, ejercicios y solucionario.">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Arimo:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
 :root{{color-scheme:light dark;--bg:light-dark(#fff,#161214);--ink:light-dark(#111,#f1ecee);--mut:light-dark(#555,#b9b0b4);--ac:light-dark(#7A1F36,#e79aad);--sua:light-dark(#F6F0EE,#2a2024);--lin:light-dark(#d4d4d4,#443a3e);--cod:light-dark(#f4f4f4,#211b1e)}}
@@ -93,14 +93,14 @@ li{{margin:.35em 0}}footer{{display:flex;justify-content:space-between;gap:20px;
 @media(max-width:860px){{main{{display:block}}header button{{display:block}}.pil{{display:none}}header{{padding:8px 14px;gap:10px}}header svg{{height:28px}}header strong{{margin-right:auto;font-size:16px;line-height:1.2}}nav{{display:none;position:static;max-height:none}}nav.on{{display:block}}nav a{{padding:11px 8px}}}}
 @media (prefers-reduced-motion:reduce){{*{{transition:none!important;animation:none!important}}}}
 </style></head><body>
-<header>{logo}<strong>Git y GitHub</strong><span class="pil">Capítulo de muestra</span><button>Capítulos</button></header>
+<header>{logo}<strong>Git y GitHub</strong><span class="pil">Parte I</span><button>Capítulos</button></header>
 <main><nav aria-label="Capítulos">{"".join(nav)}</nav><div>{"".join(arts)}</div></main>
 <script type="module">
 {" ".join(f'import {w} from "./widgets/{w}.mjs";' for w in WS)}
 const W = {{ {", ".join(WS)} }};
 const N = document.querySelector("nav"), B = document.querySelector("header button");
 function ve() {{
-  const id = decodeURIComponent(location.hash.slice(1)) || "{caps[-1][0]}", a = document.getElementById(id) || document.getElementById("inicio");
+  const id = decodeURIComponent(location.hash.slice(1)) || "inicio", a = document.getElementById(id) || document.getElementById("inicio");
   document.querySelectorAll("article").forEach(x => x.hidden = x !== a);
   N.querySelectorAll("a").forEach(x => x.hash === "#" + a.id ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current"));
   a.querySelectorAll(".w:empty").forEach(w => {{ const c = JSON.parse(w.dataset.cfg); W[w.dataset.w].render({{ model: {{ get: k => c[k] }}, el: w }}); }});

@@ -36,6 +36,8 @@ jobs:
           # los datos que leen los visualizadores (herramientas/graba.py)
           mkdir -p _build/html/datos
           cp -r datos/. _build/html/datos/
+          # los visualizadores importan base.mjs, y MyST solo copia los que se citan en los capítulos
+          cp widgets/base.mjs _build/html/_public/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

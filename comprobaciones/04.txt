@@ -1,0 +1,76 @@
+== 2 · los dos anteriores
+Auto-merging receta.txt
+Merge made by the 'ort' strategy.
+ receta.txt | 1 +
+ 1 file changed, 1 insertion(+)
+3af2564: 25e95f0 362e437
+Tortilla
+6 huevos
+5 patatas
+sal
+1 cebolla
+== 4 · en un sentido o en el otro, el mismo contenido
+9594ca5
+Auto-merging receta.txt
+9594ca5
+== 5 · une limpio y no funciona
+27.0
+7
+Merge made by the 'ort' strategy.
+ caja.py | 3 +++
+ 1 file changed, 3 insertions(+)
+ create mode 100644 caja.py
+ImportError: cannot import name 'total' from 'cuentas' (/tmp/…/r/cuentas.py)
+== 8 · el último común
+1defa99
+1defa99 Más patatas
+== rebase · mismo cambio, otro commit
+362e437 Con cebolla detrás de 1defa99
+363b532 Con cebolla detrás de 25e95f0
+* 363b532 (HEAD -> cebolla) Con cebolla
+* 25e95f0 (main) Más huevos
+* 1defa99 Más patatas
+== ej 1 · avanza, crea o nada
+-- a
+Updating ce2f77a..a4095f3
+Fast-forward
+ g | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 g
+* a4095f3 (HEAD -> main, x) B
+* ce2f77a A
+-- b
+Merge made by the 'ort' strategy.
+ g | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 g
+*   fa65d3c (HEAD -> main) Merge branch 'x'
+|\  
+| * a4095f3 (x) B
+* | 7224136 C
+|/  
+* ce2f77a A
+-- c
+Already up to date.
+* f18364c (HEAD -> main) C
+* ce2f77a (x) A
+== ej 3 · la lista de la compra
+Auto-merging lista.txt
+leche
+huevos
+arroz
+café
+== ej 6 a · la rama sigue ahí
+  bruno
+* main
+== ej 6 d
+25e95f0
+Auto-merging receta.txt
+25e95f0
+== 8 · entero
+1defa991108d7431147f752d01244d6a59479360
+Auto-merging receta.txt
+362e4372b67c8cae33df9556974bf99f8f3b2caa
+362e4372b67c8cae33df9556974bf99f8f3b2caa
+== 7 · la carpeta sale igual
+9594ca5

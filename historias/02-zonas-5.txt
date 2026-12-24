@@ -1,0 +1,9 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 3 patatas | sal
+$ git add receta.txt
+$ git commit -m "Primera receta"
+> receta.txt: 3 patatas => 9 patatas
+$ git add receta.txt
+---
+$ git restore --staged receta.txt
+$ git restore receta.txt

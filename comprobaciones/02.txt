@@ -1,0 +1,108 @@
+== 6 · -am no mete los archivos nuevos
+[main 81c7907] Todo
+ 1 file changed, 1 insertion(+)
+?? gazpacho.txt
+== 7 · .gitignore
+?? .gitignore
+?? receta.txt
+The following paths are ignored by one of your .gitignore files:
+claves.txt
+hint: Use -f if you really want to add them.
+hint: Disable this message with "git config set --global advice.addIgnoredFile false"
+== 7 · si ya estaba guardado, .gitignore no lo quita
+ M claves.txt
+?? .gitignore
+rm 'claves.txt'
+D  claves.txt
+?? .gitignore
+claves.txt
+x
+== 9 · a trozos
+diff --git a/receta.txt b/receta.txt
+index 533eedc..33067d2 100644
+--- a/receta.txt
++++ b/receta.txt
+@@ -1,8 +1,8 @@
+ Tortilla
+-4 huevos
++6 huevos
+ leche
+ 5 patatas
+ aceite
+ cuajar
+ servir
+-sal
++sal gorda
+(1/1) Stage this hunk [y,n,q,a,d,s,e,p,P,?]? Split into 2 hunks.
+@@ -1,7 +1,7 @@
+ Tortilla
+-4 huevos
++6 huevos
+ leche
+ 5 patatas
+ aceite
+ cuajar
+ servir
+(1/2) Stage this hunk [y,n,q,a,d,k,K,j,J,g,/,e,p,P,?]? @@ -3,6 +3,6 @@
+ leche
+ 5 patatas
+ aceite
+ cuajar
+ servir
+-sal
++sal gorda
+(2/2) Stage this hunk [y,n,q,a,d,K,J,g,/,e,p,P,?]? 
+
+MM receta.txt
+-- preparado
+diff --git a/receta.txt b/receta.txt
+index 533eedc..2b00f43 100644
+--- a/receta.txt
++++ b/receta.txt
+@@ -2 +2 @@ Tortilla
+-4 huevos
++6 huevos
+-- sin preparar
+diff --git a/receta.txt b/receta.txt
+index 2b00f43..33067d2 100644
+--- a/receta.txt
++++ b/receta.txt
+@@ -8 +8 @@ servir
+-sal
++sal gorda
+== 9 · la lista entera
+100644 78981922613b2afb6025042ff6bd878ac1994e85 0	a
+100644 61780798228d17af2d34fce4cfbdf35556832472 0	b
+100644 e61ef7b965e17c62ca23b6ff5f0aaf09586e10e9 0	a
+100644 61780798228d17af2d34fce4cfbdf35556832472 0	b
+== ej 1
+M  a.txt
+ M b.txt
+[main f8d49e9] x
+ 1 file changed, 1 insertion(+)
+ M b.txt
+== ej 2
+MM fotos.md
+M  indice.md
+ M portada.md
+?? notas.txt
+ fotos.md  | 1 +
+ indice.md | 1 +
+ 2 files changed, 2 insertions(+)
+fotos
+1
+ M fotos.md
+ M portada.md
+?? notas.txt
+== ej 3 · corregido después de git add
+Bienbenidos
+ M web.txt
+Bienvenidos
+== ej 6 b · después del commit, lo preparado es igual que el último commit
+100644 a4ca40a0b4a36b5be01815a0b62ef9e2ff0f8d53 0	web.txt
+100644 blob a4ca40a0b4a36b5be01815a0b62ef9e2ff0f8d53	web.txt
+0
+== ej 8 · git diff no enseña un archivo nuevo ni lo ya preparado
+0
+M  web.txt
+?? nuevo.txt

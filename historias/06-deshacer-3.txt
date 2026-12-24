@@ -1,0 +1,13 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 3 patatas | sal
+$ git add receta.txt
+$ git commit -m "Primera receta"
+> receta.txt: 3 patatas => 5 patatas
+$ git commit -am "Más patatas"
+> receta.txt: +1 cebolla
+$ git commit -am "Con cebolla"
+---
+$ git reset --hard main~2
+$ git log --oneline
+$ git reflog
+$ git reset --hard {con cebolla}

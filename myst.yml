@@ -21,9 +21,15 @@ project:
     - comprobaciones/**
   toc:
     - file: index.md
+    - file: capitulos/00-como-leer.md
     - title: Parte I · La historia, en tu ordenador
       children:
+        - file: capitulos/01-commit.md
+        - file: capitulos/02-zonas.md
         - file: capitulos/03-rama.md
+        - file: capitulos/04-unir.md
+        - file: capitulos/05-conflicto.md
+        - file: capitulos/06-deshacer.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.

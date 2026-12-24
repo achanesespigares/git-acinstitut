@@ -1,0 +1,205 @@
+{
+ "historia": "04-unir-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
+  },
+  {
+   "id": "642c6bc",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Con cebolla",
+   "rama": "cebolla",
+   "archivos": {
+    "receta.txt": {
+     "id": "6ab7201",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    }
+   },
+   "crudo": "tree 07df5bf46b4fdc75de58ca6f690a853db20d0a74\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nCon cebolla"
+  },
+  {
+   "id": "f81bdf4",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Más huevos",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "c7703d7",
+     "texto": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 1ecafe231201a662d7fabc50cd6b30484b983ef2\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMás huevos"
+  },
+  {
+   "id": "ca915a7",
+   "padres": [
+    "f81bdf4",
+    "642c6bc"
+   ],
+   "mensaje": "Merge branch 'cebolla'",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "9594ca5",
+     "texto": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+    }
+   },
+   "crudo": "tree 3caf85604f47935f073c9a5cc1e129fa3d4d284a\nparent f81bdf43350a3da3eea5fbdc4f8b6c973083adf7\nparent 642c6bc336897c25c8a42ef30f4e718bb740a5dd\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMerge branch 'cebolla'"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "f81bdf4"
+   },
+   "mano": "main",
+   "en": "f81bdf4",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git merge --no-edit cebolla",
+   "sale": "Auto-merging receta.txt\nMerge made by the 'ort' strategy.\n receta.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "ca915a7"
+   },
+   "mano": "main",
+   "en": "ca915a7",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4",
+    "ca915a7"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --graph",
+   "sale": "*   ca915a7 (HEAD -> main) Merge branch 'cebolla'\n|\\  \n| * 642c6bc (cebolla) Con cebolla\n* | f81bdf4 Más huevos\n|/  \n* c845a04 Más patatas\n* 8a2ec5f Primera receta",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "ca915a7"
+   },
+   "mano": "main",
+   "en": "ca915a7",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4",
+    "ca915a7"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d cebolla",
+   "sale": "Deleted branch cebolla (was 642c6bc).",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "ca915a7"
+   },
+   "mano": "main",
+   "en": "ca915a7",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4",
+    "ca915a7"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

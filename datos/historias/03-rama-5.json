@@ -6,7 +6,14 @@
    "id": "8a2ec5f",
    "padres": [],
    "mensaje": "Primera receta",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
   },
   {
    "id": "c845a04",
@@ -14,7 +21,14 @@
     "8a2ec5f"
    ],
    "mensaje": "Más patatas",
-   "rama": "main"
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
   },
   {
    "id": "642c6bc",
@@ -22,12 +36,27 @@
     "c845a04"
    ],
    "mensaje": "Con cebolla",
-   "rama": "cebolla"
+   "rama": "cebolla",
+   "archivos": {
+    "receta.txt": {
+     "id": "6ab7201",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    }
+   },
+   "crudo": "tree 07df5bf46b4fdc75de58ca6f690a853db20d0a74\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nCon cebolla"
   }
  ],
  "pasos": [
   {
    "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "c845a04"
@@ -50,6 +79,14 @@
    "orden": "git branch -d cebolla",
    "sale": "error: the branch 'cebolla' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D cebolla'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
    "mal": true,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "c845a04"
@@ -72,6 +109,14 @@
    "orden": "git branch -D cebolla",
    "sale": "Deleted branch cebolla (was 642c6bc).",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -95,6 +140,14 @@
    "orden": "git log --oneline --all",
    "sale": "c845a04 (HEAD -> main) Más patatas\n8a2ec5f Primera receta",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "main": "c845a04"
    },
@@ -118,6 +171,14 @@
    "orden": "git branch cebolla 642c6bc",
    "sale": "",
    "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
    "ramas": {
     "cebolla": "642c6bc",
     "main": "c845a04"
