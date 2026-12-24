@@ -1,0 +1,139 @@
+{
+ "historia": "03-rama-5",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  },
+  {
+   "id": "642c6bc",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Con cebolla",
+   "rama": "cebolla"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d cebolla",
+   "sale": "error: the branch 'cebolla' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D cebolla'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
+   "mal": true,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -D cebolla",
+   "sale": "Deleted branch cebolla (was 642c6bc).",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [
+    "642c6bc"
+   ],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --all",
+   "sale": "c845a04 (HEAD -> main) Más patatas\n8a2ec5f Primera receta",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [
+    "642c6bc"
+   ],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch cebolla 642c6bc",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

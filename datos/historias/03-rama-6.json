@@ -1,0 +1,151 @@
+{
+ "historia": "03-rama-6",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  },
+  {
+   "id": "4cdcebb",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Con perejil",
+   "rama": "HEAD"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch --detach 8a2ec5f",
+   "sale": "HEAD is now at 8a2ec5f Primera receta",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": null,
+   "en": "8a2ec5f",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": null,
+   "en": "8a2ec5f",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Con perejil\"",
+   "sale": "[detached HEAD 4cdcebb] Con perejil\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": null,
+   "en": "4cdcebb",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "4cdcebb"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n3 patatas\nsal\nperejil\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch main",
+   "sale": "Warning: you are leaving 1 commit behind, not connected to\nany of your branches:\n\n  4cdcebb Con perejil\n\nIf you want to keep it by creating a new branch, this may be a good time\nto do so with:\n\n git branch <new-branch-name> 4cdcebb\n\nSwitched to branch 'main'",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "4cdcebb"
+   ],
+   "sinNombre": [
+    "4cdcebb"
+   ],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch perejil 4cdcebb",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04",
+    "perejil": "4cdcebb"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "4cdcebb"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

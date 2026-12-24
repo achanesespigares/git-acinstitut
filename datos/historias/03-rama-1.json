@@ -1,0 +1,122 @@
+{
+ "historia": "03-rama-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch",
+   "sale": "* main",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch cebolla",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch",
+   "sale": "  cebolla\n* main",
+   "mal": false,
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline",
+   "sale": "c845a04 (HEAD -> main, cebolla) Más patatas\n8a2ec5f Primera receta",
+   "mal": false,
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

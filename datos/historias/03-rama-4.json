@@ -1,0 +1,197 @@
+{
+ "historia": "03-rama-4",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  },
+  {
+   "id": "8a986da",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Sin sal",
+   "rama": "main"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch sin-sal",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04",
+    "sin-sal": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "ramas": {
+    "main": "c845a04",
+    "sin-sal": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Sin sal\"",
+   "sale": "[main 8a986da] Sin sal\n 1 file changed, 1 deletion(-)",
+   "mal": false,
+   "ramas": {
+    "main": "8a986da",
+    "sin-sal": "c845a04"
+   },
+   "mano": "main",
+   "en": "8a986da",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "8a986da"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline",
+   "sale": "8a986da (HEAD -> main) Sin sal\nc845a04 (sin-sal) Más patatas\n8a2ec5f Primera receta",
+   "mal": false,
+   "ramas": {
+    "main": "8a986da",
+    "sin-sal": "c845a04"
+   },
+   "mano": "main",
+   "en": "8a986da",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "8a986da"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -f sin-sal",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "main": "8a986da",
+    "sin-sal": "8a986da"
+   },
+   "mano": "main",
+   "en": "8a986da",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "8a986da"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch sin-sal",
+   "sale": "Switched to branch 'sin-sal'",
+   "mal": false,
+   "ramas": {
+    "main": "8a986da",
+    "sin-sal": "8a986da"
+   },
+   "mano": "sin-sal",
+   "en": "8a986da",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "8a986da"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -f main main~1",
+   "sale": "",
+   "mal": false,
+   "ramas": {
+    "main": "c845a04",
+    "sin-sal": "8a986da"
+   },
+   "mano": "sin-sal",
+   "en": "8a986da",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "8a986da"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

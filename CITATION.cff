@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este libro, cítalo así."
+title: "Mirar y ver · Git y GitHub · cómo piensa tu historia"
+type: software
+authors:
+  - family-names: "Chanes Espigares"
+    given-names: "Antonio"
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/achanesespigares/git-acinstitut"
+keywords: ["Git", "GitHub", "control de versiones", "programación", "educación", "visualización", "Jupyter Book"]

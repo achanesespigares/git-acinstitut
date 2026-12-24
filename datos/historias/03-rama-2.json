@@ -1,0 +1,132 @@
+{
+ "historia": "03-rama-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  },
+  {
+   "id": "642c6bc",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Con cebolla",
+   "rama": "cebolla"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch cebolla",
+   "sale": "Switched to branch 'cebolla'",
+   "mal": false,
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "cebolla",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "ramas": {
+    "cebolla": "c845a04",
+    "main": "c845a04"
+   },
+   "mano": "cebolla",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Con cebolla\"",
+   "sale": "[cebolla 642c6bc] Con cebolla\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "cebolla",
+   "en": "642c6bc",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch main",
+   "sale": "Switched to branch 'main'",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

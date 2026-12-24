@@ -1,0 +1,146 @@
+{
+ "historia": "03-rama-3",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main"
+  },
+  {
+   "id": "642c6bc",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Con cebolla",
+   "rama": "cebolla"
+  },
+  {
+   "id": "f81bdf4",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Más huevos",
+   "rama": "main"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Más huevos\"",
+   "sale": "[main f81bdf4] Más huevos\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "f81bdf4"
+   },
+   "mano": "main",
+   "en": "f81bdf4",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --graph --all",
+   "sale": "* f81bdf4 (HEAD -> main) Más huevos\n| * 642c6bc (cebolla) Con cebolla\n|/  \n* c845a04 Más patatas\n* 8a2ec5f Primera receta",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "f81bdf4"
+   },
+   "mano": "main",
+   "en": "f81bdf4",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch cebolla",
+   "sale": "Switched to branch 'cebolla'",
+   "mal": false,
+   "ramas": {
+    "cebolla": "642c6bc",
+    "main": "f81bdf4"
+   },
+   "mano": "cebolla",
+   "en": "642c6bc",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "642c6bc",
+    "f81bdf4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+   },
+   "pendiente": false
+  }
+ ]
+}
