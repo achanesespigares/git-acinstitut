@@ -1,0 +1,25 @@
+name: He encontrado una errata
+description: Algo está mal escrito, o el resultado no sale.
+title: "Errata: "
+labels: ["errata"]
+body:
+  - type: input
+    id: donde
+    attributes:
+      label: ¿Dónde está?
+      placeholder: Tema 2, ejercicio 3
+    validations:
+      required: true
+  - type: textarea
+    id: pone
+    attributes:
+      label: ¿Qué pone, y qué crees que debería poner?
+    validations:
+      required: true
+  - type: dropdown
+    id: seguro
+    attributes:
+      label: ¿Lo tienes claro?
+      options:
+        - Sí
+        - No del todo

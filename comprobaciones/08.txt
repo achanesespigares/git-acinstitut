@@ -1,0 +1,42 @@
+== 2 · mirar antes de traer
+## main...origin/main
+## main...origin/main [behind 1]
+362e437 Con cebolla
+@@ -2,3 +2,4 @@ Tortilla
+ 4 huevos
+ 5 patatas
+ sal
++1 cebolla
+la carpeta, igual:
+sal
+== 2 · pull es fetch y merge
+1 cebolla
+## main...origin/main
+== 3 · con pull.rebase=false, git pull basta
+To GITHUB
+ ! [rejected]        main -> main (fetch first)
+Auto-merging receta.txt
+ha unido
+4
+ahora sí
+== ejercicio 5 · dos por enviar y uno por traer
+Your branch and 'origin/main' have diverged,
+and have 2 and 1 different commits each, respectively.
+## main...origin/main
+== 4 · qué no viaja
+Everything up-to-date
+ramas:
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+cajón: 0 · reflog: 1 línea · editor: ninguno
+sal
+== 9 · lo que guarda GitHub, y dónde está origin/main
+HEAD config description hooks info objects refs 
+1defa99
+1defa99
+== clonar trae la historia entera
+1defa99 Más patatas
+1
+== ejercicio 7 · la resta de conjuntos
+tuyos y no de GitHub: 2 · de GitHub y no tuyos: 1

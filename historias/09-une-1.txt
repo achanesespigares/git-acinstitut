@@ -1,0 +1,15 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 5 patatas | sal
+$ git add receta.txt
+$ git commit -m "Receta"
+$ git switch -c verde
+> receta.txt: +1 pimiento
+$ git commit -am "Con pimiento"
+> receta.txt: 1 pimiento => medio pimiento
+$ git commit -am "Solo medio"
+$ git switch main
+> receta.txt: 4 huevos => 6 huevos
+$ git commit -am "Más huevos"
+---
+$ git merge --no-ff -m "Merge pull request #1" verde
+$ git branch -d verde

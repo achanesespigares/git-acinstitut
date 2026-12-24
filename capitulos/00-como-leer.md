@@ -41,6 +41,8 @@ Cada uno enseña una historia, orden a orden:
 
 No imaginan nada. Ejecutamos cada orden con Git 2.98 y guardamos lo que hizo y lo que contestó. Lo que ves es eso.
 
+En la parte II hay dos personas y GitHub. Ahí GitHub es una carpeta de nuestro ordenador que hace lo mismo que un servidor, y Git contesta igual. Lo que solo existe en la web, como las revisiones o los tableros, sigue la documentación de GitHub de diciembre de 2026. Los botones cambian de sitio de vez en cuando: si no encuentras uno, busca su nombre.
+
 ## Las dos rutas
 
 Lo que no es imprescindible lleva la marca **A fondo**. Con este interruptor lo escondes, y el libro se sigue entendiendo:

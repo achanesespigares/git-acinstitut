@@ -1,0 +1,10 @@
+ada$ git init -q -b main
+ada> receta.txt: = Tortilla | 4 huevos | 3 patatas | sal
+ada$ git add receta.txt
+ada$ git commit -m "Primera receta"
+ada> receta.txt: 3 patatas => 5 patatas
+ada$ git commit -am "Más patatas"
+---
+ada$ git remote add origin https://github.com/ada/tortilla.git
+ada$ git push -u origin main
+bruno$ git clone https://github.com/ada/tortilla.git

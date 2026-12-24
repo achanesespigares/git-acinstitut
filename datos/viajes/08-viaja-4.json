@@ -1,0 +1,225 @@
+{
+ "historia": "08-viaja-4",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "e02e3c3",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "de": "Ada"
+  },
+  {
+   "id": "c7dbae5",
+   "padres": [
+    "e02e3c3"
+   ],
+   "mensaje": "Más patatas",
+   "de": "Ada"
+  },
+  {
+   "id": "b54d57c",
+   "padres": [
+    "c7dbae5"
+   ],
+   "mensaje": "Más huevos",
+   "de": "Ada"
+  },
+  {
+   "id": "e889d8e",
+   "padres": [
+    "c7dbae5"
+   ],
+   "mensaje": "Con cebolla",
+   "de": "Bruno"
+  },
+  {
+   "id": "60e0303",
+   "padres": [
+    "b54d57c"
+   ],
+   "mensaje": "Con cebolla",
+   "de": "Bruno"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "b54d57c"
+    },
+    "remotas": {
+     "origin/main": "b54d57c"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "b54d57c"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "e889d8e"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "e889d8e"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull --rebase",
+   "sale": "From https://github.com/ada/tortilla\n   c7dbae5..b54d57c  main       -> origin/main\nRebasing (1/1)\nSuccessfully rebased and updated refs/heads/main.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "b54d57c"
+    },
+    "remotas": {
+     "origin/main": "b54d57c"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "b54d57c"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "60e0303"
+    },
+    "remotas": {
+     "origin/main": "b54d57c"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c",
+     "60e0303"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push",
+   "sale": "To https://github.com/ada/tortilla.git\n   b54d57c..60e0303  main -> main",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "b54d57c"
+    },
+    "remotas": {
+     "origin/main": "b54d57c"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "60e0303"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c",
+     "60e0303"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "60e0303"
+    },
+    "remotas": {
+     "origin/main": "60e0303"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "b54d57c",
+     "60e0303"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  }
+ ]
+}

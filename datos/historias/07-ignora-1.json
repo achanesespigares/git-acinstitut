@@ -1,0 +1,217 @@
+{
+ "historia": "07-ignora-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "155575d",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "771ea6d",
+   "padres": [
+    "155575d"
+   ],
+   "mensaje": "Lo que no se sube",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "f646cd8",
+     "texto": "*.tmp\nclave-wifi.txt\n"
+    },
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree c987ae4993301cc34f0447cd73e45c80800e2535\nparent 155575d82be6edfa7c96b19518db2fa6efa745c3\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nLo que no se sube"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "155575d"
+   },
+   "mano": "main",
+   "en": "155575d",
+   "commits": [
+    "155575d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "?? borrador.tmp\n?? clave-wifi.txt",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "155575d"
+   },
+   "mano": "main",
+   "en": "155575d",
+   "commits": [
+    "155575d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "editar",
+   "archivo": ".gitignore",
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "155575d"
+   },
+   "mano": "main",
+   "en": "155575d",
+   "commits": [
+    "155575d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "?? .gitignore",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "155575d"
+   },
+   "mano": "main",
+   "en": "155575d",
+   "commits": [
+    "155575d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add .",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "155575d"
+   },
+   "mano": "main",
+   "en": "155575d",
+   "commits": [
+    "155575d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"Lo que no se sube\"",
+   "sale": "[main 771ea6d] Lo que no se sube\n 1 file changed, 2 insertions(+)\n create mode 100644 .gitignore",
+   "mal": false,
+   "indice": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "771ea6d"
+   },
+   "mano": "main",
+   "en": "771ea6d",
+   "commits": [
+    "155575d",
+    "771ea6d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nclave-wifi.txt\n",
+    "borrador.tmp": "¿y con atún?\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

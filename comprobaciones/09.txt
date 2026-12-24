@@ -1,0 +1,19 @@
+== 5 · la misma receta con las tres maneras, y cuántos commits enseña main
+Auto-merging receta.txt
+merge:  051a688 · 5 commits · padres de la punta: 2
+Automatic merge went well; stopped before committing as requested
+squash: 051a688 · 3 commits · padres de la punta: 1
+rebase: 051a688 · 4 commits · padres de la punta: 1
+== 3 · main...rama: lo que ha hecho la rama desde que se separó, no lo que ha cambiado main
+tres puntos:
++medio pimiento
+dos puntos:
+-6 huevos
++4 huevos
++medio pimiento
+== ejercicio 7 · seguir en la rama después de un squash: main no sabe que ya tiene esos commits
+Automatic merge went well; stopped before committing as requested
+078ac30 Solo medio
+abe561d Con pimiento
+CONFLICT (content): Merge conflict in receta.txt
+Automatic merge failed; fix conflicts and then commit the result.

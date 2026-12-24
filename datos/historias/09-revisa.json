@@ -1,0 +1,91 @@
+{
+ "historia": "09-revisa",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "fd777e3",
+   "padres": [],
+   "mensaje": "Receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "0c40a72",
+     "texto": "Tortilla de patatas\nPara 4 personas\n4 huevos\n5 patatas\n1 cebolla\naceite\nsal\nFreír 20 minutos\nCuajar 3 minutos por lado\n"
+    }
+   },
+   "crudo": "tree 367499e1ff503d8e3882c60fc2587d1a999991f2\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nReceta"
+  },
+  {
+   "id": "01e6d52",
+   "padres": [
+    "fd777e3"
+   ],
+   "mensaje": "Para seis, con pimiento",
+   "rama": "seis",
+   "archivos": {
+    "receta.txt": {
+     "id": "9d56fa0",
+     "texto": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+    }
+   },
+   "crudo": "tree 2373a593f12a1dbff9cf03839162a21007a75eda\nparent fd777e35c0fb8bdcf7061061102d65cd31f05edb\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nPara seis, con pimiento"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fd777e3",
+    "seis": "01e6d52"
+   },
+   "mano": "seis",
+   "en": "01e6d52",
+   "commits": [
+    "fd777e3",
+    "01e6d52"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git diff main...seis",
+   "sale": "diff --git a/receta.txt b/receta.txt\nindex 0c40a72..9d56fa0 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,9 +1,9 @@\n Tortilla de patatas\n-Para 4 personas\n-4 huevos\n+Para 6 personas\n+6 huevos\n 5 patatas\n 1 cebolla\n+1 pimiento\n aceite\n-sal\n-Freír 20 minutos\n+Freír 200 minutos\n Cuajar 3 minutos por lado",
+   "mal": false,
+   "indice": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "fd777e3",
+    "seis": "01e6d52"
+   },
+   "mano": "seis",
+   "en": "01e6d52",
+   "commits": [
+    "fd777e3",
+    "01e6d52"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla de patatas\nPara 6 personas\n6 huevos\n5 patatas\n1 cebolla\n1 pimiento\naceite\nFreír 200 minutos\nCuajar 3 minutos por lado\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

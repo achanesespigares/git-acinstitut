@@ -1,0 +1,525 @@
+{
+ "historia": "09-pr-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "e02e3c3",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "de": "Ada"
+  },
+  {
+   "id": "c7dbae5",
+   "padres": [
+    "e02e3c3"
+   ],
+   "mensaje": "Más patatas",
+   "de": "Ada"
+  },
+  {
+   "id": "d80b075",
+   "padres": [
+    "c7dbae5"
+   ],
+   "mensaje": "Con pimiento",
+   "de": "Bruno"
+  },
+  {
+   "id": "7c26452",
+   "padres": [
+    "d80b075"
+   ],
+   "mensaje": "Solo medio",
+   "de": "Bruno"
+  },
+  {
+   "id": "d3a49e3",
+   "padres": [
+    "c7dbae5",
+    "7c26452"
+   ],
+   "mensaje": "Merge pull request #1 from ada/verde",
+   "de": "Ada"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "c7dbae5"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5",
+     "origin/verde": "7c26452"
+    },
+    "mano": "verde",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Aprobado"
+   }
+  },
+  {
+   "tipo": "web",
+   "texto": "Ada pulsa «Merge pull request»",
+   "ada": {
+    "ramas": {
+     "main": "c7dbae5"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3",
+     "verde": "7c26452"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5",
+     "origin/verde": "7c26452"
+    },
+    "mano": "verde",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  },
+  {
+   "tipo": "web",
+   "texto": "Ada pulsa «Delete branch»",
+   "ada": {
+    "ramas": {
+     "main": "c7dbae5"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5",
+     "origin/verde": "7c26452"
+    },
+    "mano": "verde",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git pull",
+   "sale": "From https://github.com/ada/tortilla\n   c7dbae5..d3a49e3  main       -> origin/main\nUpdating c7dbae5..d3a49e3\nFast-forward\n receta.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5",
+     "origin/verde": "7c26452"
+    },
+    "mano": "verde",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git switch main",
+   "sale": "Switched to branch 'main'\nYour branch is up to date with 'origin/main'.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "c7dbae5",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5",
+     "origin/verde": "7c26452"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull --prune",
+   "sale": "From https://github.com/ada/tortilla\n - [deleted]         (none)     -> origin/verde\n   c7dbae5..d3a49e3  main       -> origin/main\nUpdating c7dbae5..d3a49e3\nFast-forward\n receta.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "d3a49e3",
+     "verde": "7c26452"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git branch -d verde",
+   "sale": "Deleted branch verde (was 7c26452).",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "d3a49e3"
+    },
+    "remotas": {
+     "origin/main": "d3a49e3"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "d80b075",
+     "7c26452",
+     "d3a49e3"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\nmedio pimiento\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "Con pimiento verde",
+    "estado": "Unido"
+   }
+  }
+ ]
+}

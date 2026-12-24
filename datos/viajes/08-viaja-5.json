@@ -1,0 +1,336 @@
+{
+ "historia": "08-viaja-5",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "e02e3c3",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "de": "Ada"
+  },
+  {
+   "id": "c7dbae5",
+   "padres": [
+    "e02e3c3"
+   ],
+   "mensaje": "Más patatas",
+   "de": "Ada"
+  },
+  {
+   "id": "1ee2f7b",
+   "padres": [
+    "c7dbae5"
+   ],
+   "mensaje": "Con cebolla",
+   "de": "Bruno"
+  },
+  {
+   "id": "a4d2771",
+   "padres": [
+    "c7dbae5"
+   ],
+   "mensaje": "Más huevos",
+   "de": "Ada"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {
+     "origin/main": "1ee2f7b"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git push --force-with-lease",
+   "sale": "To https://github.com/ada/tortilla.git\n ! [rejected]        main -> main (stale info)\nerror: failed to push some refs to 'https://github.com/ada/tortilla.git'",
+   "mal": true,
+   "ada": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {
+     "origin/main": "c7dbae5"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {
+     "origin/main": "1ee2f7b"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git push --force",
+   "sale": "To https://github.com/ada/tortilla.git\n + 1ee2f7b...a4d2771 main -> main (forced update)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {
+     "origin/main": "a4d2771"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {
+     "origin/main": "1ee2f7b"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git fetch",
+   "sale": "From https://github.com/ada/tortilla\n + 1ee2f7b...a4d2771 main       -> origin/main  (forced update)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {
+     "origin/main": "a4d2771"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {
+     "origin/main": "a4d2771"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git status",
+   "sale": "On branch main\nYour branch and 'origin/main' have diverged,\nand have 1 and 1 different commits each, respectively.\n  (use \"git pull\" if you want to integrate the remote branch with yours)\n\nnothing to commit, working tree clean",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {
+     "origin/main": "a4d2771"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "a4d2771"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "1ee2f7b"
+    },
+    "remotas": {
+     "origin/main": "a4d2771"
+    },
+    "mano": "main",
+    "commits": [
+     "e02e3c3",
+     "c7dbae5",
+     "1ee2f7b",
+     "a4d2771"
+    ],
+    "archivos": {
+     "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n1 cebolla\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "motor": "cmark-gfm",
+ "pasos": [
+  {
+   "contesta": "",
+   "nuevo": "",
+   "texto": "",
+   "archivos": [
+    "receta.txt"
+   ],
+   "html": ""
+  },
+  {
+   "contesta": "que",
+   "nuevo": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n",
+   "texto": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n",
+   "archivos": [
+    "README.md",
+    "receta.txt"
+   ],
+   "html": "<h1>Tortilla de patatas</h1>\n<p>La receta de casa, probada muchos domingos. Para cuatro personas.</p>\n"
+  },
+  {
+   "contesta": "sirve",
+   "nuevo": "\n## Lo que hace falta\n\n- 4 huevos y 5 patatas\n- Una sartén que no se pegue\n- **Una hora**\n",
+   "texto": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n\n## Lo que hace falta\n\n- 4 huevos y 5 patatas\n- Una sartén que no se pegue\n- **Una hora**\n",
+   "archivos": [
+    "README.md",
+    "receta.txt"
+   ],
+   "html": "<h1>Tortilla de patatas</h1>\n<p>La receta de casa, probada muchos domingos. Para cuatro personas.</p>\n<h2>Lo que hace falta</h2>\n<ul>\n<li>4 huevos y 5 patatas</li>\n<li>Una sartén que no se pegue</li>\n<li><strong>Una hora</strong></li>\n</ul>\n"
+  },
+  {
+   "contesta": "empiezo",
+   "nuevo": "\n## Empezar\n\n1. Abre la [receta](receta.txt).\n2. Fríe las patatas a fuego bajo.\n3. Cuaja, y dale la vuelta con un plato.\n",
+   "texto": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n\n## Lo que hace falta\n\n- 4 huevos y 5 patatas\n- Una sartén que no se pegue\n- **Una hora**\n\n## Empezar\n\n1. Abre la [receta](receta.txt).\n2. Fríe las patatas a fuego bajo.\n3. Cuaja, y dale la vuelta con un plato.\n",
+   "archivos": [
+    "README.md",
+    "receta.txt"
+   ],
+   "html": "<h1>Tortilla de patatas</h1>\n<p>La receta de casa, probada muchos domingos. Para cuatro personas.</p>\n<h2>Lo que hace falta</h2>\n<ul>\n<li>4 huevos y 5 patatas</li>\n<li>Una sartén que no se pegue</li>\n<li><strong>Una hora</strong></li>\n</ul>\n<h2>Empezar</h2>\n<ol>\n<li>Abre la <a href=\"receta.txt\">receta</a>.</li>\n<li>Fríe las patatas a fuego bajo.</li>\n<li>Cuaja, y dale la vuelta con un plato.</li>\n</ol>\n"
+  },
+  {
+   "contesta": "pregunto",
+   "nuevo": "\n## ¿Algo no te sale?\n\nCuéntalo en los [issues](https://github.com/ada/tortilla/issues). Contesta Ada.\n",
+   "texto": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n\n## Lo que hace falta\n\n- 4 huevos y 5 patatas\n- Una sartén que no se pegue\n- **Una hora**\n\n## Empezar\n\n1. Abre la [receta](receta.txt).\n2. Fríe las patatas a fuego bajo.\n3. Cuaja, y dale la vuelta con un plato.\n\n## ¿Algo no te sale?\n\nCuéntalo en los [issues](https://github.com/ada/tortilla/issues). Contesta Ada.\n",
+   "archivos": [
+    "README.md",
+    "receta.txt"
+   ],
+   "html": "<h1>Tortilla de patatas</h1>\n<p>La receta de casa, probada muchos domingos. Para cuatro personas.</p>\n<h2>Lo que hace falta</h2>\n<ul>\n<li>4 huevos y 5 patatas</li>\n<li>Una sartén que no se pegue</li>\n<li><strong>Una hora</strong></li>\n</ul>\n<h2>Empezar</h2>\n<ol>\n<li>Abre la <a href=\"receta.txt\">receta</a>.</li>\n<li>Fríe las patatas a fuego bajo.</li>\n<li>Cuaja, y dale la vuelta con un plato.</li>\n</ol>\n<h2>¿Algo no te sale?</h2>\n<p>Cuéntalo en los <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Contesta Ada.</p>\n"
+  },
+  {
+   "contesta": "usar",
+   "nuevo": "\n## Licencia\n\nPuedes copiarla y cambiarla si dices de dónde sale: [CC BY 4.0](LICENSE).\n",
+   "texto": "# Tortilla de patatas\n\nLa receta de casa, probada muchos domingos. Para cuatro personas.\n\n## Lo que hace falta\n\n- 4 huevos y 5 patatas\n- Una sartén que no se pegue\n- **Una hora**\n\n## Empezar\n\n1. Abre la [receta](receta.txt).\n2. Fríe las patatas a fuego bajo.\n3. Cuaja, y dale la vuelta con un plato.\n\n## ¿Algo no te sale?\n\nCuéntalo en los [issues](https://github.com/ada/tortilla/issues). Contesta Ada.\n\n## Licencia\n\nPuedes copiarla y cambiarla si dices de dónde sale: [CC BY 4.0](LICENSE).\n",
+   "archivos": [
+    "LICENSE",
+    "README.md",
+    "receta.txt"
+   ],
+   "html": "<h1>Tortilla de patatas</h1>\n<p>La receta de casa, probada muchos domingos. Para cuatro personas.</p>\n<h2>Lo que hace falta</h2>\n<ul>\n<li>4 huevos y 5 patatas</li>\n<li>Una sartén que no se pegue</li>\n<li><strong>Una hora</strong></li>\n</ul>\n<h2>Empezar</h2>\n<ol>\n<li>Abre la <a href=\"receta.txt\">receta</a>.</li>\n<li>Fríe las patatas a fuego bajo.</li>\n<li>Cuaja, y dale la vuelta con un plato.</li>\n</ol>\n<h2>¿Algo no te sale?</h2>\n<p>Cuéntalo en los <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Contesta Ada.</p>\n<h2>Licencia</h2>\n<p>Puedes copiarla y cambiarla si dices de dónde sale: <a href=\"LICENSE\">CC BY 4.0</a>.</p>\n"
+  }
+ ]
+}

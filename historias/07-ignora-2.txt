@@ -1,0 +1,15 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 5 patatas | sal
+> clave-wifi.txt: = tortilla1234
+$ git add .
+$ git commit -m "Todo dentro"
+> .gitignore: = clave-wifi.txt
+$ git add .gitignore
+$ git commit -m "Lo que no se sube"
+---
+> clave-wifi.txt: tortilla1234 => patata5678
+$ git status --short
+$ git rm --cached clave-wifi.txt
+$ git commit -m "Fuera la clave"
+$ git status --short
+$ git show HEAD~1:clave-wifi.txt

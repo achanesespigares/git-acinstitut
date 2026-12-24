@@ -1,0 +1,296 @@
+{
+ "historia": "07-ignora-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "00cd0a9",
+   "padres": [],
+   "mensaje": "Todo dentro",
+   "rama": "main",
+   "archivos": {
+    "clave-wifi.txt": {
+     "id": "5f8545d",
+     "texto": "tortilla1234\n"
+    },
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree bf826484eab5a4ea7810f8036a4a1dad2efb3b84\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nTodo dentro"
+  },
+  {
+   "id": "20fa4ba",
+   "padres": [
+    "00cd0a9"
+   ],
+   "mensaje": "Lo que no se sube",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "3596b5c",
+     "texto": "clave-wifi.txt\n"
+    },
+    "clave-wifi.txt": {
+     "id": "5f8545d",
+     "texto": "tortilla1234\n"
+    },
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree dec08f1663cc3b64901f02398e034fb4a54c2824\nparent 00cd0a9971e4c7a00750d412d05be95a4d0476cd\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nLo que no se sube"
+  },
+  {
+   "id": "2631d1b",
+   "padres": [
+    "20fa4ba"
+   ],
+   "mensaje": "Fuera la clave",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "3596b5c",
+     "texto": "clave-wifi.txt\n"
+    },
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 34e44015690bc1eb01bf2f243f5cc8caea11bd5d\nparent 20fa4ba510f94c7c105aecc61f01f921fc74529e\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nFuera la clave"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "20fa4ba"
+   },
+   "mano": "main",
+   "en": "20fa4ba",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "clave-wifi.txt",
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "20fa4ba"
+   },
+   "mano": "main",
+   "en": "20fa4ba",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": " M clave-wifi.txt",
+   "mal": false,
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "20fa4ba"
+   },
+   "mano": "main",
+   "en": "20fa4ba",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git rm --cached clave-wifi.txt",
+   "sale": "rm 'clave-wifi.txt'",
+   "mal": false,
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "tortilla1234\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "20fa4ba"
+   },
+   "mano": "main",
+   "en": "20fa4ba",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"Fuera la clave\"",
+   "sale": "[main 2631d1b] Fuera la clave\n 1 file changed, 1 deletion(-)\n delete mode 100644 clave-wifi.txt",
+   "mal": false,
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2631d1b"
+   },
+   "mano": "main",
+   "en": "2631d1b",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba",
+    "2631d1b"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2631d1b"
+   },
+   "mano": "main",
+   "en": "2631d1b",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba",
+    "2631d1b"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show HEAD~1:clave-wifi.txt",
+   "sale": "tortilla1234",
+   "mal": false,
+   "indice": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    ".gitignore": "clave-wifi.txt\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2631d1b"
+   },
+   "mano": "main",
+   "en": "2631d1b",
+   "commits": [
+    "00cd0a9",
+    "20fa4ba",
+    "2631d1b"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "clave-wifi.txt\n",
+    "clave-wifi.txt": "patata5678\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

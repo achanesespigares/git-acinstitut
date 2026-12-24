@@ -1,0 +1,9 @@
+$ git init -b main
+> receta.txt: = Tortilla de patatas | Para 4 personas | 4 huevos | 5 patatas | 1 cebolla | aceite | sal | Freír 20 minutos | Cuajar 3 minutos por lado
+$ git add receta.txt
+$ git commit -m "Receta"
+$ git switch -c seis
+> receta.txt: = Tortilla de patatas | Para 6 personas | 6 huevos | 5 patatas | 1 cebolla | 1 pimiento | aceite | Freír 200 minutos | Cuajar 3 minutos por lado
+$ git commit -am "Para seis, con pimiento"
+---
+$ git diff main...seis

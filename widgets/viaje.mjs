@@ -1,0 +1,54 @@
+// viaje.mjs · Qué viaja, y cuándo: el ordenador de Ada, GitHub y el de Bruno, orden a orden (libro de Git y GitHub · AC Institut)
+// Enseña lo que había de verdad en cada sitio después de cada orden (datos/viajes/*.json, los graba herramientas/viaja.py).
+// Directiva: {"archivo":"datos/viajes/08-viaja-2.json","titulo":"…","etiqueta":"…","idea":"…","notas":[…]}
+import { esc, lee, trae, carga, avanza, compara, lineas } from "./base.mjs";
+const CSS = `
+.vi-pr{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; padding:9px 12px; border:2px solid var(--acento); font:600 14px/1.3 var(--titulo); } .vi-pr[hidden]{ display:none; } .vi-pr span{ font:600 12.5px/1 var(--titulo); color:#fff; background:var(--acento); border-radius:999px; padding:6px 10px; } .vi-pr.unido span{ background:var(--verde); }
+.vi-lienzo{ position:relative; } .vi-tres{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); } .vi-tres > *{ border-left:1px solid var(--fila); min-width:0; } .vi-tres > :first-child{ border-left:0; }
+.vi-cab{ background:var(--tinta); } .vi-cab b{ color:#fff; padding:8px 10px; font:600 14px/1.25 var(--titulo); border-color:#555; } .vi-cab b.nube{ background:var(--acento); }
+.vi-lienzo svg{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; } .vi-lienzo polyline{ fill:none; stroke-linejoin:round; stroke:var(--filete); stroke-width:3; transition:opacity .35s; } .vi-lienzo polyline.aun{ opacity:0; }
+.mv-ord > .vi-web{ white-space:normal; min-width:0; } .vi-f{ transition:opacity .35s; border-bottom:1px solid var(--fila); } .vi-f.aun{ opacity:0; } .vi-n{ position:relative; z-index:1; display:flex; gap:8px; align-items:baseline; height:28px; padding:6px 10px 0; background:var(--fondo); font:400 13.5px/1.3 var(--texto); white-space:nowrap; } .vi-n b{ font:600 12.5px/1.3 var(--mono); } .vi-n span{ overflow:hidden; text-overflow:ellipsis; } .vi-n i{ margin-left:auto; font:600 12px/1.3 var(--titulo); color:var(--banda); }
+.vi-c{ position:relative; height:calc(var(--n) * 25px + 11px); } .vi-c > i{ position:absolute; z-index:1; top:8px; width:18px; height:18px; border-radius:50%; border:2px dashed var(--fila); background:#fff; transition:background .35s, border-color .35s; } .vi-c.hay > i{ background:var(--tinta); border:2px solid var(--tinta); } .vi-c.nuevo > i{ background:var(--verde); border-color:var(--verde); box-shadow:0 0 0 4px var(--verdef); }
+.vi-t{ position:absolute; left:46px; right:4px; top:6px; display:flex; flex-direction:column; align-items:flex-start; gap:3px; } .vi-t span{ font:600 12.5px/18px var(--mono); height:22px; padding:0 6px; border:2px solid var(--acento); border-radius:4px; color:var(--acento); background:#fff; white-space:nowrap; } .vi-t .mano{ background:var(--acento); color:#fff; } .vi-t .lejos{ border:2px dashed var(--banda); color:var(--sub); } @container (max-width:560px){ .vi-c{ height:calc(var(--n) * 25px + 35px); } .vi-t{ left:4px; right:0; top:32px; z-index:1; } .vi-t span{ font-size:11px; padding:0 3px; } .vi-cab b{ padding:8px 7px; } }
+.vi-carp{ padding:8px 0 10px; background:#fff; } .vi-carp h6{ margin:0; padding:0 10px 3px; font:600 12.5px/1.3 var(--titulo); color:var(--banda); } .vi-carp span{ display:block; padding:0 10px; font:500 13px/1.75 var(--mono); overflow-wrap:anywhere; } @container (max-width:560px){ .vi-carp span{ font-size:12px; padding:0 6px; } .vi-carp h6{ padding:0 6px 3px; } } .vi-carp .mas{ background:var(--verdef); box-shadow:inset 3px 0 0 var(--verde); } .vi-carp .menos{ display:none; } .vi-carp p{ padding:0 10px; font-size:13.5px; line-height:1.4; color:var(--banda); } @container (max-width:560px){ .vi-carp p{ padding:0 6px; } }
+.vi-ley{ font-size:13.5px; color:var(--banda); } .vi-ord b{ display:inline-block; min-width:3.6em; color:var(--acento); font-weight:600; }
+`;
+const S = ["ada", "github", "bruno"], N = { ada: "Ada", github: "GitHub", bruno: "Bruno" };
+const OPC = { ah: "La historia de Ada", ac: "La carpeta de Ada", g: "GitHub", bh: "La historia de Bruno", bc: "La carpeta de Bruno", nada: "En ningún sitio" };
+const dif = (a, b) => JSON.stringify(a) !== JSON.stringify(b), hist = s => s && [s.ramas, s.remotas, s.mano, s.commits], arch = s => s && s.archivos;
+function cambia(a, b) { const c = new Set(); if (dif(hist(a.ada), hist(b.ada))) c.add("ah"); if (dif(arch(a.ada), arch(b.ada))) c.add("ac"); if (dif(hist(a.github), hist(b.github))) c.add("g"); if (dif(hist(a.bruno), hist(b.bruno))) c.add("bh"); if (dif(arch(a.bruno), arch(b.bruno))) c.add("bc"); return c.size ? c : new Set(["nada"]); }
+// Los nombres que hay en cada commit de un sitio: primero el que se lleva en la mano
+const nombres = (s, id) => !s ? [] : [...Object.keys(s.ramas).filter(r => s.ramas[r] === id).sort((x, y) => (y === s.mano) - (x === s.mano)).map(r => [r, r === s.mano ? "mano" : ""]), ...Object.keys(s.remotas).filter(r => s.remotas[r] === id).map(r => [r, "lejos"])];
+function monta(D, C, el) {
+  const P = D.pasos, K = D.commits, carril = {}; let punta = null;                                   // dos carriles: en el segundo, lo que se separa de la línea principal
+  for (const c of K) { const l = c.padres.length > 1 || !c.padres.length || c.padres[0] === punta ? 0 : 1; carril[c.id] = l; if (!l) punta = c.id; }
+  const alto = c => Math.max(1, ...P.flatMap(p => S.map(s => nombres(p[s], c.id).length)));             // cuántos nombres llega a haber en un commit
+  const ord = k => P.map((p, i) => p.tipo === "inicio" ? "" : '<span class="' + (i === k ? "va" : i > k ? "luego" : "") + (p.tipo === "web" ? " vi-web" : "") + '">' + (p.tipo === "web" ? "<em>github.com: " + esc(p.texto) + "</em>" : "<b>" + N[p.quien] + "</b>" + (p.tipo === "editar" ? "<em>✎ cambia " + esc(p.archivo) + "</em>" : "$ " + esc(p.orden))) + "</span>").join("");
+  avanza(el, C, D.historia + "·viaje·" + C.etiqueta, {
+    n: P.length, css: CSS,
+    dentro: '<div class="vi-pr" hidden></div><div class="mv-caja"><div class="vi-tres vi-cab">' + S.map(s => '<b class="' + (s === "github" ? "nube" : "") + '">' + N[s] + "</b>").join("") + '</div><div class="vi-lienzo">' +
+      K.map(c => '<div class="vi-f" data-f="' + c.id + '"><div class="vi-n"><b>' + c.id + "</b><span>" + esc(c.mensaje) + "</span><i>" + esc(c.de) + '</i></div><div class="vi-tres">' + S.map(s => '<div class="vi-c" data-s="' + s + '" style="--n:' + alto(c) + '"><i style="left:' + (6 + 14 * carril[c.id]) + 'px"></i><div class="vi-t"></div></div>').join("") + "</div></div>").join("") +
+      '<svg aria-hidden="true">' + S.map(s => K.flatMap(c => c.padres.map(q => '<polyline data-l="' + s + " " + c.id + '" data-a="' + q + '"/>')).join("")).join("") + '</svg></div><div class="vi-tres vi-pie">' + S.map(s => '<div class="vi-carp" data-c="' + s + '"></div>').join("") +
+      '</div></div><p class="vi-ley">El tiempo va hacia abajo. Un círculo a trazos: ese sitio no tiene ese commit. En verde, lo que acaba de llegar.</p><div class="mv-caja"><div class="mv-barra"><span>La terminal</span><span>Git ' + esc(D.git) + '</span></div><pre class="mv-ord vi-ord" tabindex="0"></pre><div class="mv-sale"><h6>Lo que contesta</h6><pre></pre></div></div>',
+    opciones: () => OPC, acierto: k => P[k].tipo === "orden" || P[k].tipo === "web" && dif(P[k - 1].github, P[k].github) ? cambia(P[k - 1], P[k]) : null,
+    pregunta: k => "¿Dónde cambia algo cuando " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " escribe `" + P[k].orden + "`") + "? Toca todos los sitios que creas.",
+    pinta(q, k, tapado) {
+      const p = tapado ? P[k - 1] : P[k], a = !tapado && k ? P[k - 1] : p, alguno = new Set(S.flatMap(s => p[s] ? p[s].commits : [])), pr = q(".vi-pr");
+      pr.hidden = !p.pr; if (p.pr) { pr.innerHTML = "Pull request #" + p.pr.n + " · " + esc(p.pr.titulo) + "<span>" + esc(p.pr.estado) + "</span>"; pr.classList.toggle("unido", p.pr.estado === "Unido"); }
+      for (const c of K) { const f = q('[data-f="' + c.id + '"]'); f.classList.toggle("aun", !alguno.has(c.id));
+        for (const s of S) { const n = f.querySelector('[data-s="' + s + '"]'), hay = p[s] && p[s].commits.includes(c.id), antes = a[s] && a[s].commits.includes(c.id); n.className = "vi-c" + (hay ? " hay" : "") + (hay && !antes ? " nuevo" : ""); n.querySelector(".vi-t").innerHTML = nombres(p[s], c.id).map(([r, m]) => '<span class="' + m + '">' + esc(r) + "</span>").join(""); } }
+      el.querySelectorAll("[data-l]").forEach(l => { const [s, id] = l.dataset.l.split(" "); l.classList.toggle("aun", !(p[s] && p[s].commits.includes(id))); });
+      for (const s of S) { const c = q('[data-c="' + s + '"]'), t = o => lineas(((o[s] || {}).archivos || {})["receta.txt"]);
+        c.innerHTML = "<h6>" + (s === "github" ? "Lo que enseña la web" : "Su carpeta") + "</h6>" + (!p[s] ? "<p>Todavía no tiene copia.</p>" : !t(p).length ? "<p>Nada: está vacío.</p>" : (a[s] ? compara(t(a), t(p)) : t(p).map(l => ["mas", l])).map(([m, l]) => '<span class="' + m + '">' + esc(l) + "</span>").join("")); }
+      q(".vi-lienzo").setAttribute("role", "img"); q(".vi-lienzo").setAttribute("aria-label", S.map(s => N[s] + ": " + (p[s] && p[s].commits.length ? K.filter(c => p[s].commits.includes(c.id)).map(c => c.mensaje + (nombres(p[s], c.id).length ? " (" + nombres(p[s], c.id).map(n => n[0]).join(", ") + ")" : "")).join(", ") : "sin commits")).join(". ") + ".");
+      q(".vi-ord").innerHTML = ord(k); const pre = q(".mv-sale pre"), t = tapado ? "" : P[k].sale || ""; pre.className = !t ? "nada" : P[k].mal ? "mal" : ""; pre.textContent = t || (tapado ? "…" : P[k].tipo === "orden" ? "Nada. En Git suele ser buena señal." : P[k].tipo === "web" ? "Esto pasa en la web, no en la terminal." : "");
+    }
+  });
+  const X = () => { const w = el.querySelector(".vi-lienzo"); if (!w) return; const o = w.getBoundingClientRect(), z = o.width / (w.offsetWidth || 1) || 1;             // las líneas van de punto a punto, estén donde estén
+    const en = (s, id) => { const r = w.querySelector('[data-f="' + id + '"] [data-s="' + s + '"] > i').getBoundingClientRect(); return [(r.left + r.width / 2 - o.left) / z, (r.top + r.height / 2 - o.top) / z]; };
+    el.querySelectorAll("[data-l]").forEach(l => { const [s, id] = l.dataset.l.split(" "), [a, b] = en(s, l.dataset.a), [c, d] = en(s, id); const g = Math.min(42, (d - b) / 2);
+      // al abrirse, la rama dobla enseguida; al unirse, dobla al final: así no pasa por detrás de otros commits
+      l.setAttribute("points", (a === c ? [[a, b], [c, d]] : c > a ? [[a, b], [c, b + g], [c, d]] : [[a, b], [a, d - g], [c, d]]).join(" ")); }); };
+  X(); if (typeof ResizeObserver !== "undefined") new ResizeObserver(X).observe(el.querySelector(".vi-lienzo"));
+}
+export default { render({ model, el }) { const C = lee(model, ["archivo"]); carga(el, trae(C.archivo), D => monta(D, C, el)); } };

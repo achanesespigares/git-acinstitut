@@ -1,0 +1,21 @@
+ada$ git init -q -b main
+ada> receta.txt: = Tortilla | 4 huevos | 3 patatas | sal
+ada$ git add receta.txt
+ada$ git commit -m "Primera receta"
+ada> receta.txt: 3 patatas => 5 patatas
+ada$ git commit -am "Más patatas"
+ada$ git remote add origin https://github.com/ada/tortilla.git
+ada$ git push -u origin main
+bruno$ git clone https://github.com/ada/tortilla.git
+---
+bruno$ git switch -c verde
+bruno> receta.txt: +1 pimiento
+bruno$ git commit -am "Con pimiento"
+bruno$ git push -u origin verde
+web: Bruno abre el pull request #1: «unir verde en main»
+pr: 1 | Con pimiento verde | Abierto
+web: Ada lo lee y pide un cambio: «¿Y con medio pimiento?»
+pr: 1 | Con pimiento verde | Con cambios pedidos
+bruno> receta.txt: 1 pimiento => medio pimiento
+bruno$ git commit -am "Solo medio"
+bruno$ git push

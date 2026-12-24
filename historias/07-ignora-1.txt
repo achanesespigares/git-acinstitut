@@ -1,0 +1,12 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 5 patatas | sal
+$ git add receta.txt
+$ git commit -m "Primera receta"
+> borrador.tmp: = ¿y con atún?
+> clave-wifi.txt: = tortilla1234
+---
+$ git status --short
+> .gitignore: = *.tmp | clave-wifi.txt
+$ git status --short
+$ git add .
+$ git commit -m "Lo que no se sube"

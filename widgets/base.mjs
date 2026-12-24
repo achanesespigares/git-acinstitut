@@ -20,7 +20,7 @@ export const ESTILOS = `
 @media (prefers-reduced-motion:reduce){ .mv *{ transition:none !important; animation:none !important; } }
 `;
 export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-export const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+export const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*([^*\s][^*]*)\*/g, "<em>$1</em>");
 export const lineas = t => (t || "").split("\n").slice(0, -1);
 // Las líneas de b comparadas con las de a (subsecuencia común más larga): "" igual, "menos" solo en a, "mas" solo en b
 export function compara(a, b) {

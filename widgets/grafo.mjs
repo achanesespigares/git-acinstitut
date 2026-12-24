@@ -2,6 +2,7 @@
 // No imagina nada: enseña lo que hizo Git (datos/historias/*.json, los graba herramientas/graba.py ejecutando cada orden).
 // Directiva: {"archivo":"datos/historias/03-rama-2.json","titulo":"…","etiqueta":"…","idea":"…",
 //             "notas":["al empezar","después de la primera orden",…]}
+// o, para comparar varias historias en pestañas: {"variantes":[{"nombre":"…","archivo":"…","notas":[…]},…], …}
 const ESTILOS = `
 .gg{ --acento:#7A1F36; --suave:#F6F0EE; --oscuro:#5A1628; --banda:#666; --filete:#9A9A9A; --fila:#D4D4D4; --fondo:#F4F4F4; --sub:#333; --tinta:#111; --verde:#1E6B52; --verdef:#E3F1EB;
   --titulo:"Montserrat","Helvetica Neue",Arial,sans-serif; --texto:"Arimo","Liberation Sans",Arial,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
@@ -14,7 +15,7 @@ const ESTILOS = `
 .gg-b.prim{ background:var(--acento); border-color:var(--acento); color:#fff; } .gg-b.prim:hover{ background:var(--oscuro); } .gg-b:disabled{ opacity:.35; cursor:default; } .gg-b[aria-pressed=true]{ background:var(--tinta); color:#fff; }
 .gg-cuenta{ font:600 13px var(--titulo); color:var(--banda); }
 .gg-narr{ padding:10px 12px; background:var(--suave); min-height:4.6em; } @container (max-width:560px){ .gg-narr{ min-height:7.6em; } }
-.gg-opc{ display:flex; flex-wrap:wrap; gap:8px; } .gg-opc .gg-b{ border-radius:6px; font-size:13.5px; } .gg-opc[hidden]{ display:none; }
+.gg-opc{ display:flex; flex-wrap:wrap; gap:8px; } .gg-opc .gg-b, .gg-tabs .gg-b{ border-radius:6px; font-size:13.5px; } .gg-opc[hidden]{ display:none; }
 .gg-caja{ border:2px solid var(--tinta); background:#fff; min-width:0; } .gg-barra{ background:var(--tinta); color:#fff; padding:7px 12px; font:600 13px/1.25 var(--titulo); display:flex; justify-content:space-between; gap:8px; } .gg-barra.vino{ background:var(--acento); } .gg-barra span:last-child{ font-weight:500; text-align:right; } .gg-barra span:first-child{ white-space:nowrap; } .gg-barra .gg-ahora{ font:500 13px/1.25 var(--mono); }
 .gg-dos{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:12px; align-items:start; } @container (max-width:640px){ .gg-dos{ grid-template-columns:minmax(0,1fr); } .gg-dos > :last-child{ order:-1; } }
 .gg-lienzo{ position:relative; margin:8px auto 0; } .gg-lienzo svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; } .gg-lienzo line{ stroke:var(--filete); stroke-width:3; transition:opacity .35s; } .gg-lienzo line.suelta{ stroke-dasharray:3 6; }
@@ -31,7 +32,7 @@ const ESTILOS = `
 @media (prefers-reduced-motion:reduce){ .gg-lienzo *{ transition:none !important; } }
 `;
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*([^*\s][^*]*)\*/g, "<em>$1</em>");
 const OPC = { commit: "Aparece un commit", nombre: "Aparece un nombre", mueve: "Un nombre cambia de sitio", borra: "Desaparece un nombre", mano: "Cambia el nombre que llevas en la mano", archivos: "Cambian los archivos de la carpeta", nada: "No cambia nada" };
 const MEMO = new Map(), DATOS = new Map();
 
@@ -55,15 +56,16 @@ function compara(a, b) {
   return sal;
 }
 
-function monta(D, C, el, clave) {
+function monta(V, C, el, cual = 0) {
+  const D = V[cual].D, clave = V[cual].archivo + "·" + C.etiqueta, notas = V[cual].notas || C.notas || [];
   const P = D.pasos, N = D.commits.length, piso = c => c.rama === "main" ? 0 : 1, pos = Object.fromEntries(D.commits.map((c, i) => [c.id, { x: (i + .5) / N * 100, piso: piso(c) }]));
-  const NOMBRES = [...new Set(P.flatMap(p => Object.keys(p.ramas)))], SUELTO = P.some(p => p.mano === null), HAY1 = D.commits.some(c => piso(c)), ALTO = 43, LM = Math.max(...D.commits.map(c => c.mensaje.length)), TX = N < 4 || LM < 16 ? 50 : LM < 26 ? 68 : 100;
+  const NOMBRES = [...new Set(P.flatMap(p => Object.keys(p.ramas)))], SUELTO = P.some(p => p.mano === null), HAY1 = D.commits.some(c => piso(c)), ALTO = 43, LM = Math.max(...D.commits.map(c => c.mensaje.length)), TX = N < 4 || LM < 16 ? 50 : LM < 20 ? 68 : LM < 26 ? 86 : 100;
   // En cada commit, los nombres en fila: primero el que se lleva en la mano
   const pila = p => { const m = {}; if (!p.en) return m; const en = (h, r) => (m[h] = m[h] || []).push(r); if (p.mano === null) en(p.en, "HEAD"); else en(p.ramas[p.mano], p.mano); for (const r of NOMBRES) if (r in p.ramas && r !== p.mano) en(p.ramas[r], r); return m; };
   const alto = q => Math.max(0, ...P.flatMap(p => Object.entries(pila(p)).filter(([h]) => pos[h].piso === q).map(([, l]) => l.length)));
   const Y1 = alto(1) * ALTO + TX + 22, Y0 = HAY1 ? Y1 + 78 : 26, H = Y0 + TX + 20 + alto(0) * ALTO + 6, y = q => q ? Y1 : Y0;
 
-  el.innerHTML = "<style>" + ESTILOS + '</style><div class="gg" tabindex="-1"><div class="gg-cab"><span class="gg-tit"></span><span class="gg-etq"></span></div><p class="gg-idea"></p>' +
+  el.innerHTML = "<style>" + ESTILOS + '</style><div class="gg" tabindex="-1"><div class="gg-cab"><span class="gg-tit"></span><span class="gg-etq"></span></div><p class="gg-idea"></p>' + (V.length > 1 ? '<div class="gg-fila gg-tabs" role="group" aria-label="Qué historia">' + V.map((v, i) => '<button type="button" class="gg-b" data-v="' + i + '" aria-pressed="' + (i === cual) + '">' + esc(v.nombre) + "</button>").join("") + "</div>" : "") +
     '<div class="gg-fila"><button type="button" class="gg-b gg-atras" aria-label="Paso anterior">◀</button><button type="button" class="gg-b prim gg-sigue">Paso ▶</button><button type="button" class="gg-b gg-pred" aria-pressed="false" title="Di tú qué va a pasar antes de verlo">Predicción</button><button type="button" class="gg-b gg-proy" title="Pantalla completa, para clase">Proyectar</button><span class="gg-cuenta"></span></div>' +
     '<p class="gg-narr" aria-live="polite"></p><div class="gg-opc" role="group" aria-label="Qué va a pasar" hidden></div>' +
     '<div class="gg-caja"><div class="gg-barra vino"><span>La historia</span><span class="gg-ahora"></span></div><div class="gg-lienzo" role="img" style="height:' + H + "px;max-width:" + N * 170 + 'px"><svg aria-hidden="true">' +
@@ -89,7 +91,7 @@ function monta(D, C, el, clave) {
   }
   function pinta() {
     const s = P[k], ve = tapado ? P[k - 1] : s, antes = P[Math.max(0, (tapado ? k - 1 : k) - 1)];
-    let t = (C.notas || [])[k] || "";
+    let t = notas[k] || "";
     if (tapado) t = "**Dilo tú.** ¿Qué va a pasar con `" + s.orden + "`? Toca todo lo que creas y pulsa «Comprobar».";
     else if (intento) { const c = cambios(P[k - 1], s), falta = [...c].filter(x => !intento.has(x)), sobra = [...intento].filter(x => !c.has(x)), f = l => l.map(x => "«" + OPC[x] + "»").join(", "); t = (falta.length + sobra.length ? "**Casi.** " + (falta.length ? "Faltaba " + f(falta) + ". " : "") + (sobra.length ? "Sobraba " + f(sobra) + ". " : "") : "**Justo.** ") + t; }
     q(".gg-narr").innerHTML = md(t);
@@ -112,13 +114,13 @@ function monta(D, C, el, clave) {
   if (!document.fullscreenEnabled || !raiz.requestFullscreen) proy.remove();
   else proy.addEventListener("click", () => { document.fullscreenElement || (raiz.getRootNode() || {}).fullscreenElement ? document.exitFullscreen() : raiz.requestFullscreen().then(() => raiz.focus()).catch(() => {}); });
   raiz.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altKey) return; if (e.key === "ArrowRight") { e.preventDefault(); q(".gg-sigue").click(); } if (e.key === "ArrowLeft") { e.preventDefault(); q(".gg-atras").click(); } });
+  el.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => monta(V, C, el, +b.dataset.v)));
   pinta();
 }
+async function trae(f) { if (!DATOS.has(f)) DATOS.set(f, fetch(new URL("../" + f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f + ": " + r.status); return r.json(); })); try { return await DATOS.get(f); } catch (e) { DATOS.delete(f); throw e; } }
 function render({ model, el }) {
-  const C = Object.fromEntries(["archivo", "titulo", "etiqueta", "idea", "notas"].map(n => [n, model.get(n)])), clave = C.archivo + "·" + C.etiqueta;
-  if (DATOS.has(C.archivo)) return monta(DATOS.get(C.archivo), C, el, clave);
+  const C = Object.fromEntries(["archivo", "variantes", "titulo", "etiqueta", "idea", "notas"].map(n => [n, model.get(n)]));
   el.textContent = "Cargando el visualizador…";
-  fetch(new URL("../" + C.archivo, import.meta.url)).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(D => { DATOS.set(C.archivo, D); monta(D, C, el, clave); }).catch(e => { el.textContent = "No se ha podido cargar el visualizador (" + C.archivo + "): " + e.message; });
+  Promise.all((C.variantes || [{ archivo: C.archivo }]).map(async v => ({ ...v, D: await trae(v.archivo) }))).then(V => monta(V, C, el)).catch(e => { el.textContent = "No se ha podido cargar el visualizador: " + e.message; });
 }
 export default { render };

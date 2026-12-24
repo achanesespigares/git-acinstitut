@@ -2,19 +2,27 @@
 
 Libro de Git y GitHub de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo») y publicación en GitHub Pages, en <https://git.antonychanes.com>.
 
-De momento, la parte I (capítulos 1 a 6). Comprobado con **Git 2.98**.
+De momento, las partes I y II (capítulos 1 a 10). Comprobado con **Git 2.98**.
 
 ```
 capitulos/              un fichero por capítulo
-historias/              las órdenes que enseña cada visualizador
+historias/              las órdenes que enseña cada visualizador; en viajes/, las que pasan en tres sitios
 widgets/grafo.mjs       la historia, los nombres y la carpeta, orden a orden
 widgets/zonas.mjs       las tres zonas: la carpeta, lo preparado y el último commit
 widgets/ficha.mjs       lo que hay dentro de cada commit
 widgets/huella.mjs      los identificadores, calculados en el navegador
 widgets/union.mjs       unir tres versiones línea a línea
-widgets/base.mjs        lo que comparten los cuatro anteriores (el flujo de publicación lo copia aparte)
-datos/historias/        lo que hizo Git de verdad
+widgets/viaje.mjs       qué viaja entre dos ordenadores y GitHub
+widgets/leeme.mjs       un README que crece, y cómo se ve
+widgets/revisa.mjs      revisar un cambio línea a línea
+widgets/cierra.mjs      qué issues cierra un mensaje
+widgets/tablero.mjs     un tablero de GitHub Projects
+widgets/base.mjs        lo que comparten todos menos grafo.mjs (el flujo de publicación lo copia aparte)
+datos/                  lo que hizo Git de verdad (historias/ y viajes/), y el README convertido por cmark-gfm
+programas/              los archivos que se enseñan enteros en el texto
 herramientas/graba.py   ejecuta las historias y lo guarda; con --comprobar, solo mira si algo ha cambiado
+herramientas/viaja.py   lo mismo, con dos ordenadores y un servidor que hace de GitHub
+herramientas/leeme.py   convierte el README del capítulo 7
 herramientas/vista.py   una vista previa en una sola página
 comprobaciones/         lo que afirman el texto y los solucionarios, ejecutado
 ```
@@ -23,10 +31,11 @@ comprobaciones/         lo que afirman el texto y los solucionarios, ejecutado
 npm ci
 npx myst build --html && cp -r datos _build/html/ && cp widgets/base.mjs _build/html/_public/
 npx serve _build/html
-GIT=git python3 herramientas/graba.py
-for i in 01 02 03 04 05 06; do bash comprobaciones/$i.sh > comprobaciones/$i.txt 2>&1; done
+GIT=git python3 herramientas/graba.py && GIT=git python3 herramientas/viaja.py
+python3 herramientas/leeme.py
+for i in 01 02 03 04 05 06 07 08 09; do bash comprobaciones/$i.sh > comprobaciones/$i.txt 2>&1; done
 python3 comprobaciones/union.py
-node comprobaciones/huella.mjs
+node comprobaciones/huella.mjs && node comprobaciones/cierra.mjs
 ```
 
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. © Antonio Chanes Espigares · AC Institut.

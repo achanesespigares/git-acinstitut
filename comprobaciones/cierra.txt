@@ -1,0 +1,13 @@
+bien · Closes #10 → #10
+bien · Fixes octo-org/octo-repo#100 → octo-org/octo-repo#100
+bien · Resolves #10, resolves #123, resolves octo-org/octo-repo#100 → #10 #123 octo-org/octo-repo#100
+bien · Closes: #10 → #10
+bien · CLOSES #10 → #10
+bien · CLOSES: #10 → #10
+bien · close #1 closed #2 fix #3 fixes #4 fixed #5 resolve #6 resolved #7 → #1 #2 #3 #4 #5 #6 #7
+bien · Fixes #3, #5 → #3
+bien · Fixes #3, fixes #5 → #3 #5
+bien · Cierra #3 → ninguno
+bien · Arregla lo del #3 → ninguno
+bien · Prefixes #4 → ninguno
+bien · Como dijimos en el #3 → ninguno
