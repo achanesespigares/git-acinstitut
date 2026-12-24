@@ -100,7 +100,7 @@ li{{margin:.35em 0}}footer{{display:flex;justify-content:space-between;gap:20px;
 const W = {{ {", ".join(WS)} }};
 const N = document.querySelector("nav"), B = document.querySelector("header button");
 function ve() {{
-  const id = decodeURIComponent(location.hash.slice(1)) || "inicio", a = document.getElementById(id) || document.getElementById("inicio");
+  const id = decodeURIComponent(location.hash.slice(1)) || "{caps[-1][0]}", a = document.getElementById(id) || document.getElementById("inicio");
   document.querySelectorAll("article").forEach(x => x.hidden = x !== a);
   N.querySelectorAll("a").forEach(x => x.hash === "#" + a.id ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current"));
   a.querySelectorAll(".w:empty").forEach(w => {{ const c = JSON.parse(w.dataset.cfg); W[w.dataset.w].render({{ model: {{ get: k => c[k] }}, el: w }}); }});
