@@ -110,7 +110,7 @@ No hay web, ni cuentas, ni datos de nadie en otro sitio. Para empezar con un gru
 
 :::{note} Con fecha: 25 de diciembre de 2026
 - **GitHub pide 13 años**, y cumplir la ley de tu país si pide más. ([Condiciones](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).)
-- **En España**, un menor puede dar por sí mismo permiso para que se traten sus datos desde los **14**. Por debajo, lo dan sus padres o tutores. (Ley Orgánica 3/2018, [artículo 7](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7).) Hay una ley en trámite en el Congreso que lo subiría a 16.
+- **En España**, un menor puede dar por sí mismo permiso para que se traten sus datos desde los **14**. Por debajo, lo dan sus padres o tutores. (Ley Orgánica 3/2018, [artículo 7](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a7).) Un proyecto de ley quería subirlo a 16, y [caducó el 6 de octubre de 2026](https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000052) al disolverse las Cortes.
 - **El centro responde** de proteger los datos de sus alumnos cuando publica algo en Internet. (La misma ley, [artículo 92](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a9-4).)
 
 Esto no es un consejo legal. **Antes de pedir a nadie que se abra una cuenta, habla con tu centro.**
