@@ -1,0 +1,182 @@
+{
+ "archivo": ".github/workflows/publicar.yml",
+ "yaml": [
+  "# Publica el libro en GitHub Pages en cada push a main.",
+  "# Activa Pages en el repositorio: Settings → Pages → Source: GitHub Actions.",
+  "name: Publicar libro",
+  "on:",
+  "  push:",
+  "    branches: [main]",
+  "  workflow_dispatch:",
+  "",
+  "permissions:",
+  "  contents: read",
+  "  pages: write",
+  "  id-token: write",
+  "",
+  "concurrency:",
+  "  group: pages",
+  "  cancel-in-progress: false",
+  "",
+  "jobs:",
+  "  construir:",
+  "    runs-on: ubuntu-latest",
+  "    env:",
+  "      # La web vive en la raíz de git.antonychanes.com (dominio propio en Settings → Pages),",
+  "      # así que no hay BASE_URL. (En github.io sin dominio propio sería BASE_URL=/git-acinstitut.)",
+  "      SITIO: https://git.antonychanes.com",
+  "    steps:",
+  "      - uses: actions/checkout@v7",
+  "      # Si algo no está en su sitio, el flujo se para aquí y la web se queda como estaba.",
+  "      - name: Comprobar el libro",
+  "        run: python3 herramientas/comprobar.py",
+  "      - uses: actions/setup-node@v7",
+  "        with:",
+  "          node-version: 22",
+  "      - name: Instalar MyST (versión fijada en package.json)",
+  "        run: npm ci",
+  "      - name: Construir el libro",
+  "        run: npx myst build --html",
+  "      - name: Copiar los datos",
+  "        run: |",
+  "          # los datos que leen los visualizadores (herramientas/graba.py)",
+  "          mkdir -p _build/html/datos",
+  "          cp -r datos/. _build/html/datos/",
+  "          # los visualizadores importan base.mjs, y MyST solo copia los que se citan en los capítulos",
+  "          cp widgets/base.mjs _build/html/_public/",
+  "      - uses: actions/configure-pages@v6",
+  "      - uses: actions/upload-pages-artifact@v5",
+  "        with:",
+  "          path: ./_build/html",
+  "",
+  "  # Publicar en un trabajo aparte, como en la plantilla oficial de GitHub: con la subida y la",
+  "  # publicación en el mismo trabajo, deploy-pages a veces no encontraba el artefacto recién subido.",
+  "  publicar:",
+  "    needs: construir",
+  "    runs-on: ubuntu-latest",
+  "    environment:",
+  "      name: github-pages",
+  "      url: ${{ steps.deployment.outputs.page_url }}",
+  "    steps:",
+  "      - id: deployment",
+  "        uses: actions/deploy-pages@v5"
+ ],
+ "enlace": "https://github.com/achanesespigares/git-acinstitut/actions/runs/51692769495",
+ "ejecuciones": [
+  {
+   "quien": "",
+   "hace": "",
+   "rama": "main",
+   "commit": "f1bec1d",
+   "mensaje": "El libro se comprueba antes de publicarse, y las acciones, al día",
+   "pasos": [
+    {
+     "trabajo": "construir",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      26,
+      26
+     ],
+     "estado": "bien",
+     "segundos": 1,
+     "sale": "Syncing repository: achanesespigares/git-acinstitut"
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "Comprobar el libro",
+     "lineas": [
+      28,
+      29
+     ],
+     "estado": "bien",
+     "segundos": 0,
+     "sale": "Todo bien: 12 capitulos, 64 visualizadores, 41 datos, 4 enlaces"
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "actions/setup-node@v7",
+     "lineas": [
+      30,
+      32
+     ],
+     "estado": "bien",
+     "segundos": 0,
+     "sale": "Found in cache @ /opt/hostedtoolcache/node/22.24.0/x64"
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "Instalar MyST (versión fijada en package.json)",
+     "lineas": [
+      33,
+      34
+     ],
+     "estado": "bien",
+     "segundos": 1,
+     "sale": "added 1 package, and audited 2 packages in 550ms"
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "Construir el libro",
+     "lineas": [
+      35,
+      36
+     ],
+     "estado": "bien",
+     "segundos": 5,
+     "sale": "📚 Built 12 pages for project in 297 ms."
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "Copiar los datos",
+     "lineas": [
+      37,
+      43
+     ],
+     "estado": "bien",
+     "segundos": 0,
+     "sale": ""
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "actions/configure-pages@v6",
+     "lineas": [
+      44,
+      44
+     ],
+     "estado": "bien",
+     "segundos": 0,
+     "sale": ""
+    },
+    {
+     "trabajo": "construir",
+     "nombre": "actions/upload-pages-artifact@v5",
+     "lineas": [
+      45,
+      47
+     ],
+     "estado": "bien",
+     "segundos": 2,
+     "sale": "Artifact github-pages has been successfully uploaded! Final size is 6411395 bytes. Artifact ID is 17810399246"
+    },
+    {
+     "trabajo": "publicar",
+     "nombre": "actions/deploy-pages@v5",
+     "lineas": [
+      58,
+      59
+     ],
+     "estado": "bien",
+     "segundos": 6,
+     "sale": "Created deployment for f1bec1deef1fea3b10ccfcd4df7e61b428fbce6e, ID: f1bec1deef1fea3b10ccfcd4df7e61b428fbce6e\nReported success!"
+    }
+   ],
+   "bien": true,
+   "trabajos": {
+    "construir": 13,
+    "publicar": 11
+   },
+   "total": 49,
+   "fecha": "2026-12-25T00:18:10Z"
+  }
+ ]
+}

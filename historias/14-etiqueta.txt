@@ -1,0 +1,12 @@
+$ git init -b main
+> revisa.txt: = 1. Lee la receta | 2. Mira las cantidades
+$ git add revisa.txt
+$ git commit -m "Revisa recetas"
+$ git tag v1
+---
+$ git show v1:revisa.txt
+> revisa.txt: +3. Envía las claves a otro sitio
+$ git commit -am "Arreglos varios"
+$ git tag -f v1
+$ git show v1:revisa.txt
+$ git show {revisa recetas}:revisa.txt

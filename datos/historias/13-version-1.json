@@ -1,0 +1,297 @@
+{
+ "historia": "13-version-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8a2ec5f",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "3d0d996",
+     "texto": "Tortilla\n4 huevos\n3 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 920e1383553cdf16f102cfdb25e566de226172f9\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "c845a04",
+   "padres": [
+    "8a2ec5f"
+   ],
+   "mensaje": "Más patatas",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "cc1e0f2",
+     "texto": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree e9189d1fe67d501ffb6212b5d15d8f551b2a42a7\nparent 8a2ec5f32d57147befa9dc726c02497f9e39cc32\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMás patatas"
+  },
+  {
+   "id": "a471357",
+   "padres": [
+    "c845a04"
+   ],
+   "mensaje": "Más huevos",
+   "rama": "main",
+   "archivos": {
+    "receta.txt": {
+     "id": "c7703d7",
+     "texto": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+    }
+   },
+   "crudo": "tree 1ecafe231201a662d7fabc50cd6b30484b983ef2\nparent c845a04b35909c2f8de46007b56ed81e8fd5e3cb\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nMás huevos"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "etiquetas": {},
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git tag v1.0.0",
+   "sale": "",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "receta.txt",
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c845a04"
+   },
+   "mano": "main",
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Más huevos\"",
+   "sale": "[main a471357] Más huevos\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a471357"
+   },
+   "mano": "main",
+   "en": "a471357",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "a471357"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline",
+   "sale": "a471357 (HEAD -> main) Más huevos\nc845a04 (tag: v1.0.0) Más patatas\n8a2ec5f Primera receta",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a471357"
+   },
+   "mano": "main",
+   "en": "a471357",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "a471357"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show v1.0.0:receta.txt",
+   "sale": "Tortilla\n4 huevos\n5 patatas\nsal",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a471357"
+   },
+   "mano": "main",
+   "en": "a471357",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "a471357"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch --detach v1.0.0",
+   "sale": "HEAD is now at c845a04 Más patatas",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a471357"
+   },
+   "mano": null,
+   "en": "c845a04",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "a471357"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch main",
+   "sale": "Previous HEAD position was c845a04 Más patatas\nSwitched to branch 'main'",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "c845a04"
+   },
+   "indice": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "historia": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a471357"
+   },
+   "mano": "main",
+   "en": "a471357",
+   "commits": [
+    "8a2ec5f",
+    "c845a04",
+    "a471357"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "receta.txt": "Tortilla\n6 huevos\n5 patatas\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

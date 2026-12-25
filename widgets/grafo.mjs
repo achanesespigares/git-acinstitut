@@ -23,7 +23,7 @@ const ESTILOS = `
 .gg-pto{ width:26px; height:26px; margin:-13px 0 0 -13px; border-radius:50%; background:var(--tinta); border:3px solid #fff; box-shadow:0 0 0 0 var(--acento); transition:box-shadow .35s, opacity .35s, background .35s; } .gg-pto.en{ box-shadow:0 0 0 3px var(--acento); } .gg-pto.suelto{ background:#fff; border:2.5px dashed var(--banda); }
 .gg-txt{ transform:translateX(-50%); text-align:center; font:400 13px/16px var(--texto); height:50px; display:flex; flex-direction:column; } .gg-txt b{ font:600 12.5px/18px var(--mono); } .gg-txt.arriba{ justify-content:flex-end; } .gg-txt.suelto{ color:var(--banda); }
 .gg-r{ position:absolute; transform:translateX(-50%); transition:left .5s, top .5s, opacity .35s, background .35s, color .35s; font:600 13.5px/1.15 var(--mono); height:38px; padding:0 9px; display:flex; flex-direction:column; align-items:center; justify-content:center; white-space:nowrap; border:2px solid var(--acento); background:#fff; color:var(--acento); border-radius:4px; } .gg-r i{ display:none; font:600 12px/1.1 var(--titulo); }
-.gg-r.mano{ background:var(--acento); color:#fff; } .gg-r.mano i{ display:block; } .gg-r.aun{ opacity:0; }
+.gg-r.etq{ border-color:var(--tinta); color:var(--tinta); border-radius:4px 14px 14px 4px; padding-right:13px; } .gg-r.mano{ background:var(--acento); color:#fff; } .gg-r.mano i{ display:block; } .gg-r.aun{ opacity:0; }
 .gg-ley{ padding:2px 12px 10px; font-size:13.5px; color:var(--banda); }
 .gg-ord{ margin:0; padding:6px 0; font:400 13.5px/1.75 var(--mono); background:var(--fondo); overflow-x:auto; border:0; border-radius:0; } .gg-ord > span{ display:block; white-space:pre; padding:0 12px; min-width:max-content; } .gg-ord .va{ background:color-mix(in srgb,var(--acento) 20%,#fff); box-shadow:inset 4px 0 0 var(--acento); } .gg-ord .luego{ color:var(--banda); } .gg-ord em{ font:italic 400 14px/1.5 var(--texto); }
 .gg-sale{ border-top:2px solid var(--tinta); padding:8px 12px 10px; } .gg-sale h6, .gg-arch h6{ margin:0 0 2px; font:600 12.5px/1.3 var(--titulo); color:var(--banda); } .gg-sale pre{ margin:0; padding:0; background:none; border:0; font:500 13px/1.55 var(--mono); color:var(--tinta); white-space:pre-wrap; overflow-wrap:anywhere; min-height:4.7em; } .gg-sale pre.mal{ color:#A3141F; } .gg-sale pre.nada{ font:400 14px/1.5 var(--texto); color:var(--banda); }
@@ -33,7 +33,7 @@ const ESTILOS = `
 `;
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const md = t => String(t).split("`").map((s, i) => i % 2 ? "<code>" + esc(s).replace(/\*/g, "&#42;") + "</code>" : esc(s)).join("").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*([^*\s][^*]*)\*/g, "<em>$1</em>");
-const OPC = { commit: "Aparece un commit", nombre: "Aparece un nombre", mueve: "Un nombre cambia de sitio", borra: "Desaparece un nombre", mano: "Cambia el nombre que llevas en la mano", archivos: "Cambian los archivos de la carpeta", nada: "No cambia nada" };
+const OPC = { commit: "Aparece un commit", nombre: "Aparece un nombre", mueve: "Un nombre cambia de sitio", borra: "Desaparece un nombre", etiqueta: "Se pone una etiqueta", mano: "Cambia el nombre que llevas en la mano", archivos: "Cambian los archivos de la carpeta", nada: "No cambia nada" };
 const MEMO = new Map(), DATOS = new Map();
 
 // Lo que ha cambiado de un paso al siguiente
@@ -42,6 +42,7 @@ function cambios(a, b) {
   if (b.commits.length > a.commits.length) c.add("commit");
   for (const r in b.ramas) if (!(r in a.ramas)) c.add("nombre"); else if (a.ramas[r] !== b.ramas[r]) c.add("mueve");
   for (const r in a.ramas) if (!(r in b.ramas)) c.add("borra");
+  if (!igual(a.etiquetas, b.etiquetas)) c.add("etiqueta");
   if (a.mano !== b.mano) c.add("mano");
   if (!igual(a.archivos, b.archivos)) c.add("archivos");
   if (!c.size) c.add("nada");
@@ -59,9 +60,9 @@ function compara(a, b) {
 function monta(V, C, el, cual = 0) {
   const D = V[cual].D, clave = V[cual].archivo + "·" + C.etiqueta, notas = V[cual].notas || C.notas || [];
   const P = D.pasos, N = D.commits.length, piso = c => c.rama === "main" ? 0 : 1, pos = Object.fromEntries(D.commits.map((c, i) => [c.id, { x: (i + .5) / N * 100, piso: piso(c) }]));
-  const NOMBRES = [...new Set(P.flatMap(p => Object.keys(p.ramas)))], SUELTO = P.some(p => p.mano === null), HAY1 = D.commits.some(c => piso(c)), ALTO = 43, LM = Math.max(...D.commits.map(c => c.mensaje.length)), TX = N < 4 || LM < 16 ? 50 : LM < 20 ? 68 : LM < 26 ? 86 : 100;
+  const NOMBRES = [...new Set(P.flatMap(p => Object.keys(p.ramas)))], ETQ = [...new Set(P.flatMap(p => Object.keys(p.etiquetas || {})))], ES = "etiqueta ", SUELTO = P.some(p => p.mano === null), HAY1 = D.commits.some(c => piso(c)), ALTO = 43, LM = Math.max(...D.commits.map(c => c.mensaje.length)), TX = N < 4 || LM < 16 ? 50 : LM < 20 ? 68 : LM < 26 ? 86 : 100;
   // En cada commit, los nombres en fila: primero el que se lleva en la mano
-  const pila = p => { const m = {}; if (!p.en) return m; const en = (h, r) => (m[h] = m[h] || []).push(r); if (p.mano === null) en(p.en, "HEAD"); else en(p.ramas[p.mano], p.mano); for (const r of NOMBRES) if (r in p.ramas && r !== p.mano) en(p.ramas[r], r); return m; };
+  const pila = p => { const m = {}; if (!p.en) return m; const en = (h, r) => (m[h] = m[h] || []).push(r); if (p.mano === null) en(p.en, "HEAD"); else en(p.ramas[p.mano], p.mano); for (const r of NOMBRES) if (r in p.ramas && r !== p.mano) en(p.ramas[r], r); for (const r of ETQ) if (r in (p.etiquetas || {})) en(p.etiquetas[r], ES + r); return m; };
   const alto = q => Math.max(0, ...P.flatMap(p => Object.entries(pila(p)).filter(([h]) => pos[h].piso === q).map(([, l]) => l.length)));
   const Y1 = alto(1) * ALTO + TX + 22, Y0 = HAY1 ? Y1 + 78 : 26, H = Y0 + TX + 20 + alto(0) * ALTO + 6, y = q => q ? Y1 : Y0;
 
@@ -71,11 +72,11 @@ function monta(V, C, el, cual = 0) {
     '<div class="gg-caja"><div class="gg-barra vino"><span>La historia</span><span class="gg-ahora"></span></div><div class="gg-lienzo" role="img" style="height:' + H + "px;max-width:" + N * 170 + 'px"><svg aria-hidden="true">' +
     D.commits.flatMap(c => c.padres.map(q => '<line data-l="' + c.id + '" x1="' + pos[q].x + '%" y1="' + y(pos[q].piso) + '" x2="' + pos[c.id].x + '%" y2="' + y(pos[c.id].piso) + '"/>')).join("") + "</svg>" +
     D.commits.map(c => { const { x, piso: q } = pos[c.id]; return '<span class="gg-c gg-pto" data-p="' + c.id + '" style="left:' + x + "%;top:" + y(q) + 'px"></span><span class="gg-c gg-txt' + (q ? " arriba" : "") + '" data-t="' + c.id + '" style="width:min(100px,' + (100 / N).toFixed(2) + '%);padding:0 3px;left:' + x + "%;top:" + (q ? Y1 - TX - 17 : Y0 + 17) + "px;height:" + TX + 'px"><b>' + c.id + "</b><span>" + esc(c.mensaje) + "</span></span>"; }).join("") +
-    [...NOMBRES, ...(SUELTO ? ["HEAD"] : [])].map(r => '<span class="gg-r aun" data-r="' + esc(r) + '"><i>' + (r === "HEAD" ? "sin rama" : "HEAD") + "</i>" + esc(r) + "</span>").join("") + '</div><p class="gg-ley"></p></div>' +
+    [...NOMBRES, ...(SUELTO ? ["HEAD"] : [])].map(r => '<span class="gg-r aun" data-r="' + esc(r) + '"><i>' + (r === "HEAD" ? "sin rama" : "HEAD") + "</i>" + esc(r) + "</span>").join("") + ETQ.map(r => '<span class="gg-r etq aun" data-r="' + esc(ES + r) + '">' + esc(r) + "</span>").join("") + '</div><p class="gg-ley"></p></div>' +
     '<div class="gg-dos"><div class="gg-caja"><div class="gg-barra"><span>La terminal</span><span>Git ' + esc(D.git) + '</span></div><pre class="gg-ord" tabindex="0"></pre><div class="gg-sale"><h6>Lo que contesta</h6><pre></pre></div></div><div class="gg-caja"><div class="gg-barra"><span>Tu carpeta</span><span></span></div><div class="gg-arch"></div><p class="gg-pend"></p></div></div></div>';
   const q = s => el.querySelector(s), raiz = q(".gg");
   q(".gg-tit").textContent = C.titulo || ""; q(".gg-etq").textContent = C.etiqueta || ""; q(".gg-idea").innerHTML = md(C.idea || "");
-  q(".gg-ley").innerHTML = "El tiempo va hacia la derecha. En vino, el nombre que llevas en la mano." + (P.some(p => p.sinNombre.length) ? " A trazos, un commit al que no llega ningún nombre." : "");
+  q(".gg-ley").innerHTML = "El tiempo va hacia la derecha. En vino, el nombre que llevas en la mano." + (ETQ.length ? " En negro, las etiquetas." : "") + (P.some(p => p.sinNombre.length) ? " A trazos, un commit al que no llega ningún nombre." : "");
   let { k, pred } = MEMO.get(clave) || { k: 0, pred: false }, tapado = false, intento = null;
 
   function historia(p) {
@@ -85,7 +86,7 @@ function monta(V, C, el, cual = 0) {
     el.querySelectorAll("[data-l]").forEach(n => { n.classList.toggle("aun", !hay.has(n.dataset.l)); n.classList.toggle("suelta", suelto.has(n.dataset.l)); });
     el.querySelectorAll("[data-r]").forEach(n => {
       const r = n.dataset.r, h = Object.keys(m).find(x => m[x].includes(r)); n.classList.toggle("aun", !h); n.classList.toggle("mano", r === p.mano || r === "HEAD"); if (!h) return;
-      const i = m[h].indexOf(r); const w = r.length * 4.1 + 13; n.style.left = "clamp(" + w + "px," + pos[h].x + "%,calc(100% - " + w + "px))"; n.style.top = (pos[h].piso ? Y1 - TX - 17 - ALTO * (i + 1) + 1 : Y0 + TX + 20 + ALTO * i) + "px";
+      const i = m[h].indexOf(r); const w = r.replace(ES, "").length * 4.1 + 13; n.style.left = "clamp(" + w + "px," + pos[h].x + "%,calc(100% - " + w + "px))"; n.style.top = (pos[h].piso ? Y1 - TX - 17 - ALTO * (i + 1) + 1 : Y0 + TX + 20 + ALTO * i) + "px";
     });
     q(".gg-lienzo").setAttribute("aria-label", D.commits.filter(c => hay.has(c.id)).map(c => "Commit " + c.id + ", «" + c.mensaje + "»" + (c.padres.length ? ", detrás de " + c.padres.join(" y ") : "") + (m[c.id] ? ". Nombres: " + m[c.id].map(r => r + (r === p.mano ? " (en la mano)" : "")).join(", ") : "")).join(". ") + ".");
   }
@@ -95,7 +96,7 @@ function monta(V, C, el, cual = 0) {
     if (tapado) t = "**Dilo tú.** ¿Qué va a pasar con `" + s.orden + "`? Toca todo lo que creas y pulsa «Comprobar».";
     else if (intento) { const c = cambios(P[k - 1], s), falta = [...c].filter(x => !intento.has(x)), sobra = [...intento].filter(x => !c.has(x)), f = l => l.map(x => "«" + OPC[x] + "»").join(", "); t = (falta.length + sobra.length ? "**Casi.** " + (falta.length ? "Faltaba " + f(falta) + ". " : "") + (sobra.length ? "Sobraba " + f(sobra) + ". " : "") : "**Justo.** ") + t; }
     q(".gg-narr").innerHTML = md(t);
-    const o = q(".gg-opc"); o.hidden = !tapado; if (tapado) o.innerHTML = Object.keys(OPC).filter(x => x !== "borra" || P.some((p, i) => i && cambios(P[i - 1], p).has("borra"))).map(x => '<button type="button" class="gg-b" data-o="' + x + '" aria-pressed="' + intento.has(x) + '">' + OPC[x] + "</button>").join("");
+    const o = q(".gg-opc"); o.hidden = !tapado; if (tapado) o.innerHTML = Object.keys(OPC).filter(x => !["borra", "etiqueta"].includes(x) || P.some((p, i) => i && cambios(P[i - 1], p).has(x))).map(x => '<button type="button" class="gg-b" data-o="' + x + '" aria-pressed="' + intento.has(x) + '">' + OPC[x] + "</button>").join("");
     historia(ve); q(".gg-ahora").textContent = s.tipo === "orden" ? "$ " + s.orden : "";
     q(".gg-ord").innerHTML = P.map((p, i) => p.tipo === "inicio" ? "" : '<span class="' + (i === k ? "va" : i > k ? "luego" : "") + '">' + (p.tipo === "editar" ? "<em>✎ cambias " + esc(p.archivo) + " en el editor</em>" : "$ " + esc(p.orden)) + "</span>").join("");
     const pr = q(".gg-sale pre"), sale = tapado ? "" : s.sale; pr.className = !sale ? "nada" : s.mal ? "mal" : ""; pr.textContent = sale || (tapado ? "…" : s.tipo === "orden" ? "Nada. En Git suele ser buena señal." : "");

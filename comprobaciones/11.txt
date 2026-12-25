@@ -1,0 +1,30 @@
+== 1 · bien y mal
+Todo bien
+0
+receta.txt, línea 4: «cebolla» no dice cuánto
+1
+== ej 2 · la carpeta vacía
+python3: can't open file '…/comprueba.py': [Errno 2] No such file or directory
+2
+== ej 3 · qué pasos se hacen
+0 0 0 → verde, pasos hechos: 3
+0 2 0 → rojo, pasos hechos: 2
+1 0 0 → rojo, pasos hechos: 1
+== ej 4 · escribe errores y acaba con 0
+HAY 14 ERRORES
+0
+HAY 14 ERRORES
+1
+== 5 y ej 8 · cuentas
+2000 minutos; 12 trabajos; 48 minutos; 0.288 dólares; 41 ejecuciones
+== 8 · la matriz
+9 36
+== los YAML del texto se leen
+11-actions 4 bien
+12-pages 1 bien
+14-secretos 4 bien
+comprobar.yml ['name', True, 'permissions', 'jobs']
+publicar.yml ['name', True, 'permissions', 'concurrency', 'jobs']
+CITATION.cff ['cff-version', 'message', 'title', 'type', 'authors', 'version', 'date-released', 'repository-code']
+dos puntos y un espacio: da error
+[{'run': 'echo "Listo: todo bien"'}]

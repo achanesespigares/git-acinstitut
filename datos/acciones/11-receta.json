@@ -1,0 +1,198 @@
+{
+ "archivo": ".github/workflows/comprobar.yml",
+ "yaml": [
+  "name: Comprobar la receta",
+  "",
+  "on:",
+  "  push:",
+  "    branches: [main]",
+  "  pull_request:",
+  "",
+  "permissions:",
+  "  contents: read",
+  "",
+  "jobs:",
+  "  receta:",
+  "    runs-on: ubuntu-latest",
+  "    steps:",
+  "      - uses: actions/checkout@v7",
+  "      - name: Las cantidades",
+  "        run: python3 comprueba.py cantidades",
+  "      - name: Los enlaces",
+  "        run: python3 comprueba.py enlaces"
+ ],
+ "ejecuciones": [
+  {
+   "quien": "Ada",
+   "hace": "envía un commit a `main`",
+   "rama": "main",
+   "commit": "9076d09",
+   "mensaje": "Más patatas",
+   "pasos": [
+    {
+     "trabajo": "receta",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Archivos: .github README.md comprueba.py foto.txt receta.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Las cantidades",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "Todo bien",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Los enlaces",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "bien",
+     "sale": "Todo bien",
+     "codigo": 0
+    }
+   ],
+   "bien": true
+  },
+  {
+   "quien": "Bruno",
+   "hace": "abre el *pull request* #2",
+   "rama": "cebolla",
+   "commit": "e35c0bf",
+   "mensaje": "Con cebolla",
+   "pasos": [
+    {
+     "trabajo": "receta",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Archivos: .github README.md comprueba.py foto.txt receta.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Las cantidades",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "mal",
+     "sale": "receta.txt, línea 4: «cebolla» no dice cuánto",
+     "codigo": 1
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Los enlaces",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "no",
+     "sale": "",
+     "codigo": null
+    }
+   ],
+   "bien": false
+  },
+  {
+   "quien": "Bruno",
+   "hace": "corrige y envía otro commit",
+   "rama": "cebolla",
+   "commit": "6990ff1",
+   "mensaje": "Dice cuánta cebolla",
+   "pasos": [
+    {
+     "trabajo": "receta",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Archivos: .github README.md comprueba.py foto.txt receta.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Las cantidades",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "Todo bien",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Los enlaces",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "bien",
+     "sale": "Todo bien",
+     "codigo": 0
+    }
+   ],
+   "bien": true
+  },
+  {
+   "quien": "Ada",
+   "hace": "abre el *pull request* #3",
+   "rama": "nombre",
+   "commit": "f899381",
+   "mensaje": "Cambia el nombre del archivo de la foto",
+   "pasos": [
+    {
+     "trabajo": "receta",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Archivos: .github README.md comprueba.py receta.txt tortilla.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Las cantidades",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "Todo bien",
+     "codigo": 0
+    },
+    {
+     "trabajo": "receta",
+     "nombre": "Los enlaces",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "mal",
+     "sale": "README.md enlaza a foto.txt, que no existe",
+     "codigo": 1
+    }
+   ],
+   "bien": false
+  }
+ ]
+}

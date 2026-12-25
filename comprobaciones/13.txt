@@ -1,0 +1,25 @@
+== 1 · push no se lleva las etiquetas
+en el servidor: [0]
+ * [new tag]         v1.0.0 -> v1.0.0
+refs/tags/v1.0.0
+== 1 · clonar sí las trae
+v1.0.0
+== 1 · una etiqueta sobre un commit antiguo
+Primera receta
+== 1 · repetir el nombre falla
+fatal: tag 'v1.0.0' already exists
+== 2 · en orden de versión, no de letras
+v1.10.0 v1.2.0 v1.9.0 
+v1.2.0 v1.9.0 v1.10.0 
+== 7 · describe solo mira las anotadas
+fatal: No annotated tags can describe '155575d82be6edfa7c96b19518db2fa6efa745c3'.
+However, there were unannotated tags: try --tags.
+v1.0.0
+commit
+tag
+v1.0.1
+== ej 3 · borrar una etiqueta no borra commits
+Deleted tag 'v1.0.0' (was 155575d)
+1
+== ej 7 · leer un describe
+v2.1.0-4-ge910702

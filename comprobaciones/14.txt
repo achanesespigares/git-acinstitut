@@ -1,0 +1,28 @@
+== 1 · quien clona se la lleva
+receta.txt
+d6cf62e Quita la clave
+b75f186 Enciende el horno
+== 3 · el programa la lee de fuera
+Falta CLAVE_HORNO
+Enciendo el horno
+== 3 · .env ignorado, el ejemplo no
+?? .env.example
+?? .gitignore
+== 8 · un título que es una orden
+echo "Nuevo issue: Falta sal"; echo "Y AHORA MANDO YO"
+--
+Nuevo issue: Falta sal
+Y AHORA MANDO YO
+-- con una variable
+Nuevo issue: Falta sal"; echo "Y AHORA MANDO YO
+== 9 · filter-repo
+* b4e52cd (HEAD -> main) Más huevos
+* d6cf62e Quita la clave
+* b75f186 Enciende el horno
+* 155575d Primera receta
+New history written in 0.02 seconds; now repacking/cleaning...
+Completely finished after 0.05 seconds.
+--
+* e5cffe3 (HEAD -> main) Más huevos
+* 155575d Primera receta
+[]

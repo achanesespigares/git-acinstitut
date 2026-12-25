@@ -1,0 +1,6 @@
+ej 1: https://bruno.github.io/recetas/ https://bruno.github.io/ https://bruno.github.io/Apuntes-2027/
+con dominio: https://recetas.ada.com/
+ej 2: sopa.jpg → https://bruno.github.io/recetas/sopa.jpg
+ej 2: /sopa.jpg → https://bruno.github.io/sopa.jpg
+ej 2: Sopa.jpg → https://bruno.github.io/recetas/Sopa.jpg
+ej 2: /recetas/sopa.jpg → https://bruno.github.io/recetas/sopa.jpg

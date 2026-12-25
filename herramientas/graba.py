@@ -45,7 +45,8 @@ def graba(f):
             cod, mano = corre("git symbolic-ref --short -q HEAD")
             etapas = [re.match(r"\S+ \w+ (\d)\t(.+)", l).groups() for l in lee("git ls-files -s").split("\n") if l]; uniendo = corre("git rev-parse -q --verify MERGE_HEAD")[0] == 0
             hay = corre("git rev-parse -q --verify HEAD")[0] == 0
-            return dict(indice={n: texto_de(f":{n}") for e, n in etapas if e == "0"}, historia={n: a["texto"] for n, a in arbol("HEAD").items()} if hay else {}, chocan=sorted({n for e, n in etapas if e != "0"}), uniendo=uniendo,
+            etiq = {a: (c or b)[:7] for a, b, c in (l.split(" ") for l in lee("git for-each-ref --format='%(refname:short) %(objectname) %(*objectname)' refs/tags").split("\n") if l)}
+            return dict(**(dict(etiquetas=etiq) if "$ git tag" in texto else {}), indice={n: texto_de(f":{n}") for e, n in etapas if e == "0"}, historia={n: a["texto"] for n, a in arbol("HEAD").items()} if hay else {}, chocan=sorted({n for e, n in etapas if e != "0"}), uniendo=uniendo,
                         ramas=ramas, mano=mano if cod == 0 else None, en=lee("git rev-parse --short -q --verify HEAD") or None if hay else None, commits=[c["id"] for c in commits.values()],
                         sinNombre=[c["id"] for h, c in commits.items() if h not in vistos],
                         archivos={p.name: p.read_text() for p in sorted(carpeta.iterdir()) if p.is_file()}, pendiente=bool(lee("git status --porcelain")))

@@ -1,0 +1,245 @@
+{
+ "historia": "14-etiqueta",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "f7e5b74",
+   "padres": [],
+   "mensaje": "Revisa recetas",
+   "rama": "main",
+   "archivos": {
+    "revisa.txt": {
+     "id": "2d4e0cf",
+     "texto": "1. Lee la receta\n2. Mira las cantidades\n"
+    }
+   },
+   "crudo": "tree 62a62442b55b6cec1be2d2548b79c9d55881fff2\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nRevisa recetas"
+  },
+  {
+   "id": "b5f118d",
+   "padres": [
+    "f7e5b74"
+   ],
+   "mensaje": "Arreglos varios",
+   "rama": "main",
+   "archivos": {
+    "revisa.txt": {
+     "id": "56f5a07",
+     "texto": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+    }
+   },
+   "crudo": "tree d783aa5ca6302e954da70ae7ea54841e7900fe89\nparent f7e5b74c29ec6bb4425fe67e9020354ca94a070f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nArreglos varios"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "etiquetas": {
+    "v1": "f7e5b74"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "f7e5b74"
+   },
+   "mano": "main",
+   "en": "f7e5b74",
+   "commits": [
+    "f7e5b74"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show v1:revisa.txt",
+   "sale": "1. Lee la receta\n2. Mira las cantidades",
+   "mal": false,
+   "etiquetas": {
+    "v1": "f7e5b74"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "f7e5b74"
+   },
+   "mano": "main",
+   "en": "f7e5b74",
+   "commits": [
+    "f7e5b74"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "revisa.txt",
+   "etiquetas": {
+    "v1": "f7e5b74"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "f7e5b74"
+   },
+   "mano": "main",
+   "en": "f7e5b74",
+   "commits": [
+    "f7e5b74"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Arreglos varios\"",
+   "sale": "[main b5f118d] Arreglos varios\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "etiquetas": {
+    "v1": "f7e5b74"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b5f118d"
+   },
+   "mano": "main",
+   "en": "b5f118d",
+   "commits": [
+    "f7e5b74",
+    "b5f118d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git tag -f v1",
+   "sale": "Updated tag 'v1' (was f7e5b74)",
+   "mal": false,
+   "etiquetas": {
+    "v1": "b5f118d"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b5f118d"
+   },
+   "mano": "main",
+   "en": "b5f118d",
+   "commits": [
+    "f7e5b74",
+    "b5f118d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show v1:revisa.txt",
+   "sale": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio",
+   "mal": false,
+   "etiquetas": {
+    "v1": "b5f118d"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b5f118d"
+   },
+   "mano": "main",
+   "en": "b5f118d",
+   "commits": [
+    "f7e5b74",
+    "b5f118d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show f7e5b74:revisa.txt",
+   "sale": "1. Lee la receta\n2. Mira las cantidades",
+   "mal": false,
+   "etiquetas": {
+    "v1": "b5f118d"
+   },
+   "indice": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "historia": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b5f118d"
+   },
+   "mano": "main",
+   "en": "b5f118d",
+   "commits": [
+    "f7e5b74",
+    "b5f118d"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "revisa.txt": "1. Lee la receta\n2. Mira las cantidades\n3. Envía las claves a otro sitio\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

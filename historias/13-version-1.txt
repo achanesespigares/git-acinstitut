@@ -1,0 +1,14 @@
+$ git init -b main
+> receta.txt: = Tortilla | 4 huevos | 3 patatas | sal
+$ git add receta.txt
+$ git commit -m "Primera receta"
+> receta.txt: 3 patatas => 5 patatas
+$ git commit -am "Más patatas"
+---
+$ git tag v1.0.0
+> receta.txt: 4 huevos => 6 huevos
+$ git commit -am "Más huevos"
+$ git log --oneline
+$ git show v1.0.0:receta.txt
+$ git switch --detach v1.0.0
+$ git switch main

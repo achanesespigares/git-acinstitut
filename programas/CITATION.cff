@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas esta receta, cítala así."
+title: "La tortilla de Ada"
+type: software
+authors:
+  - family-names: "García"
+    given-names: "Ada"
+version: 1.0.0
+date-released: 2027-01-18
+repository-code: "https://github.com/ada/tortilla"

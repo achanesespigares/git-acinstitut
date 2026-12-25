@@ -1,0 +1,19 @@
+name: Comprobar la receta
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  receta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Las cantidades
+        run: python3 comprueba.py cantidades
+      - name: Los enlaces
+        run: python3 comprueba.py enlaces
