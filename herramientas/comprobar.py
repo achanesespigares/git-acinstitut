@@ -4,7 +4,8 @@
     python3 herramientas/comprobar.py
 
 Mira que cada capítulo del índice exista, que cada visualizador y cada archivo de datos que cita un capítulo estén en su sitio,
-que las notas de cada historia sean tantas como sus pasos y que los enlaces entre capítulos lleven a algún sitio.
+que las notas de cada historia sean tantas como sus pasos, que los enlaces entre capítulos lleven a algún sitio
+y que el número de versión sea el mismo en CITATION.cff, .zenodo.json y package.json.
 """
 import json, pathlib, re, sys
 RAIZ = pathlib.Path(__file__).resolve().parent.parent; mal, n = [], dict(capitulos=0, visualizadores=0, datos=0, enlaces=0)
@@ -35,5 +36,8 @@ for f in indice:
 for a in sorted((RAIZ / "datos").rglob("*.json")):
     try: json.loads(a.read_text("utf-8"))
     except ValueError: mal.append(f"{a.relative_to(RAIZ)} no es un JSON válido")
+cita = (RAIZ / "CITATION.cff").read_text("utf-8")
+dicen = {"CITATION.cff": re.findall(r"^\s*version: (\S+)", cita, re.M), **{a: [json.loads((RAIZ / a).read_text("utf-8"))["version"]] for a in (".zenodo.json", "package.json")}}
+if len({v for vs in dicen.values() for v in vs}) != 1: mal.append(f"la versión no es la misma en todos los sitios: {dicen}")
 print("\n".join(mal) or "Todo bien: " + ", ".join(f"{v} {k}" for k, v in n.items()))
 sys.exit(1 if mal else 0)

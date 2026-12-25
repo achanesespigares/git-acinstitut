@@ -1,0 +1,31 @@
+{
+  "title": "Mirar y ver · Git y GitHub · cómo piensa tu historia",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "version": "0.1.0",
+  "language": "spa",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "creators": [
+    {
+      "name": "Chanes Espigares, Antonio"
+    }
+  ],
+  "imprint_publisher": "AC Institut",
+  "description": "<p>Libro de Git y GitHub en español, para empezar desde cero. Son 20 capítulos en cinco partes, con dos rutas: la base y «A fondo». Enseña a predecir qué va a hacer cada orden y a comprobarlo después con visualizadores que se mueven paso a paso. Las historias que cuentan están grabadas ejecutando Git de verdad.</p><p>Se lee en <a href=\"https://git.antonychanes.com\">git.antonychanes.com</a>. Esta copia guarda el texto, los visualizadores, los datos y los programas con los que se construye. Forma parte de la colección «Mirar y ver», de AC Institut.</p><p>Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar.</p>",
+  "keywords": [
+    "Git",
+    "GitHub",
+    "control de versiones",
+    "programación",
+    "educación",
+    "visualización",
+    "Jupyter Book"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://git.antonychanes.com",
+      "relation": "isSourceOf"
+    }
+  ]
+}

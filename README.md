@@ -64,4 +64,10 @@ python3 comprobaciones/union.py
 node comprobaciones/huella.mjs && node comprobaciones/cierra.mjs && node comprobaciones/12.mjs
 ```
 
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. © Antonio Chanes Espigares · AC Institut.
+## Versiones
+
+Cada versión numerada se publica como *release* y queda archivada en Zenodo con su DOI. Antes de cada una se cambian `version` y la fecha en `CITATION.cff`, `version` en `.zenodo.json` y en `package.json`, y se ejecuta `herramientas/comprobar.py`, que mira que las tres digan lo mismo.
+
+## Licencia
+
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es), con el texto completo en `LICENSE`. Los programas escritos para el libro pueden copiarse, modificarse y compartirse libremente para aprender o enseñar. © Antonio Chanes Espigares · AC Institut.

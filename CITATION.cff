@@ -5,6 +5,20 @@ type: software
 authors:
   - family-names: "Chanes Espigares"
     given-names: "Antonio"
+version: 0.1.0
+date-released: 2026-12-25
 license: CC-BY-NC-ND-4.0
+url: "https://git.antonychanes.com"
 repository-code: "https://github.com/achanesespigares/git-acinstitut"
 keywords: ["Git", "GitHub", "control de versiones", "programación", "educación", "visualización", "Jupyter Book"]
+preferred-citation:
+  type: book
+  title: "Mirar y ver · Git y GitHub · cómo piensa tu historia"
+  authors:
+    - family-names: "Chanes Espigares"
+      given-names: "Antonio"
+  publisher:
+    name: "AC Institut"
+  year: 2026
+  version: 0.1.0
+  url: "https://git.antonychanes.com"

@@ -128,7 +128,7 @@ También la da en BibTeX, que es lo que piden LaTeX y Zotero.
 
 Cambia `version` y `date-released` **antes** de poner la etiqueta. Si lo haces después, la versión 1.0.0 dirá que es otra.
 
-Este libro tiene el suyo. Como todavía no ha publicado ninguna versión numerada, no lleva fecha, y la cita sale sin año.
+Este libro [tiene el suyo](https://github.com/achanesespigares/git-acinstitut/blob/main/CITATION.cff), con su versión y su fecha.
 
 ### 5 · Un DOI: para dentro de diez años
 
@@ -219,7 +219,7 @@ Conviene preparar la *release* como borrador, con todos sus archivos, y publicar
 - El título, los autores y la licencia los saca de `CITATION.cff`. Si hay también un `.zenodo.json`, **solo mira ese**.
 - Pon tu ORCID en `CITATION.cff`, debajo de tu nombre: `orcid: "https://orcid.org/…"`. Así la publicación se asocia a ti, y no a alguien que se llama igual.
 - El DOI no se sabe hasta que se publica. Por eso la 1.0.0 no puede llevar escrito el suyo. Se pone después, en el README, y ahí conviene el general.
-- Si lo que publicas es un libro y no un programa, `preferred-citation`, dentro del mismo archivo, deja decir cómo quieres que se cite: `type: book`, con su editorial y su año.
+- Si lo que publicas es un libro y no un programa, `preferred-citation`, dentro del mismo archivo, deja decir cómo quieres que se cite: `type: book`, con su editorial y su año. Eso vale para GitHub. A Zenodo se le dice en `.zenodo.json`, porque el `type` de `CITATION.cff` solo distingue programas y datos. Este libro lleva los dos.
 ::::
 
 ## Conexiones
