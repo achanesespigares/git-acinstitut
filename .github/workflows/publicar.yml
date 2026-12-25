@@ -23,8 +23,11 @@ jobs:
       # así que no hay BASE_URL. (En github.io sin dominio propio sería BASE_URL=/git-acinstitut.)
       SITIO: https://git.antonychanes.com
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      # Si algo no está en su sitio, el flujo se para aquí y la web se queda como estaba.
+      - name: Comprobar el libro
+        run: python3 herramientas/comprobar.py
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Instalar MyST (versión fijada en package.json)
@@ -38,8 +41,8 @@ jobs:
           cp -r datos/. _build/html/datos/
           # los visualizadores importan base.mjs, y MyST solo copia los que se citan en los capítulos
           cp widgets/base.mjs _build/html/_public/
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./_build/html
 
@@ -53,4 +56,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
