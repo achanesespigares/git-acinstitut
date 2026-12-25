@@ -1,5 +1,7 @@
 # Mirar y ver · Git y GitHub · cómo piensa tu historia
 
+[![DOI](https://zenodo.org/badge/github/1510482969.svg)](https://doi.org/10.5281/zenodo.25640525)
+
 Libro de Git y GitHub de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo») y publicación en GitHub Pages, en <https://git.antonychanes.com>.
 
 Son 20 capítulos en cinco partes. Comprobado con **Git 2.98**; el libro de ejemplo del capítulo 18, con MyST 1.15.0.
@@ -63,6 +65,12 @@ for i in 01 02 03 04 05 06 07 08 09 11 13 14 15 16 17 19 20; do bash comprobacio
 python3 comprobaciones/union.py
 node comprobaciones/huella.mjs && node comprobaciones/cierra.mjs && node comprobaciones/12.mjs
 ```
+
+## Cómo citarlo
+
+Chanes Espigares, A. (2026). *Mirar y ver · Git y GitHub · cómo piensa tu historia* (versión 0.1.0). AC Institut. <https://doi.org/10.5281/zenodo.25640526>
+
+Ese DOI lleva siempre a la 0.1.0. Para recomendar el libro en general, usa <https://doi.org/10.5281/zenodo.25640525>, que lleva a la última versión.
 
 ## Versiones
 
