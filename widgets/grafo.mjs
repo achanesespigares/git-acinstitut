@@ -1,7 +1,7 @@
 // grafo.mjs · La historia de Git, orden a orden (libro de Git y GitHub · AC Institut · anywidget para MyST / Jupyter Book 2)
 // No imagina nada: enseña lo que hizo Git (datos/historias/*.json, los graba herramientas/graba.py ejecutando cada orden).
 // Directiva: {"archivo":"datos/historias/03-rama-2.json","titulo":"…","etiqueta":"…","idea":"…",
-//             "notas":["al empezar","después de la primera orden",…]}
+//             "notas":["al empezar","después de la primera orden",…],"mira":"receta.txt"}      (mira: qué archivo se enseña, si hay varios)
 // o, para comparar varias historias en pestañas: {"variantes":[{"nombre":"…","archivo":"…","notas":[…]},…], …}
 const ESTILOS = `
 .gg{ --acento:#7A1F36; --suave:#F6F0EE; --oscuro:#5A1628; --banda:#666; --filete:#9A9A9A; --fila:#D4D4D4; --fondo:#F4F4F4; --sub:#333; --tinta:#111; --verde:#1E6B52; --verdef:#E3F1EB;
@@ -100,7 +100,7 @@ function monta(V, C, el, cual = 0) {
     historia(ve); q(".gg-ahora").textContent = s.tipo === "orden" ? "$ " + s.orden : "";
     q(".gg-ord").innerHTML = P.map((p, i) => p.tipo === "inicio" ? "" : '<span class="' + (i === k ? "va" : i > k ? "luego" : "") + '">' + (p.tipo === "editar" ? "<em>✎ cambias " + esc(p.archivo) + " en el editor</em>" : "$ " + esc(p.orden)) + "</span>").join("");
     const pr = q(".gg-sale pre"), sale = tapado ? "" : s.sale; pr.className = !sale ? "nada" : s.mal ? "mal" : ""; pr.textContent = sale || (tapado ? "…" : s.tipo === "orden" ? "Nada. En Git suele ser buena señal." : "");
-    const nom = Object.keys(ve.archivos)[0] || ""; q(".gg-dos .gg-caja:last-child .gg-barra span:last-child").textContent = nom;
+    const nom = C.mira in ve.archivos ? C.mira : Object.keys(ve.archivos)[0] || ""; q(".gg-dos .gg-caja:last-child .gg-barra span:last-child").textContent = nom;
     const lin = p => (p.archivos[nom] || "").split("\n").slice(0, -1); q(".gg-arch").innerHTML = compara(lin(antes), lin(ve)).map(([c, l]) => '<span class="' + c + (/^(<<<<<<<|=======|>>>>>>>)/.test(l) ? " marca" : "") + '">' + esc(l) + "</span>").join("") || '<span class="menos" style="text-decoration:none">Vacía</span>';
     q(".gg-pend").textContent = ve.uniendo ? ve.chocan.length ? "A medio unir: Git espera que decidas tú." : "Decidido. Falta el commit que une." : ve.pendiente ? "Has cambiado el archivo, pero la historia todavía no lo sabe." : "La historia lo tiene guardado.";
     q(".gg-cuenta").textContent = "Paso " + (k + 1) + " de " + P.length; q(".gg-atras").disabled = k === 0; q(".gg-sigue").textContent = tapado ? "Comprobar" : "Paso ▶"; q(".gg-sigue").disabled = !tapado && k === P.length - 1; q(".gg-pred").setAttribute("aria-pressed", String(pred));
@@ -120,7 +120,7 @@ function monta(V, C, el, cual = 0) {
 }
 async function trae(f) { if (!DATOS.has(f)) DATOS.set(f, fetch(new URL("../" + f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f + ": " + r.status); return r.json(); })); try { return await DATOS.get(f); } catch (e) { DATOS.delete(f); throw e; } }
 function render({ model, el }) {
-  const C = Object.fromEntries(["archivo", "variantes", "titulo", "etiqueta", "idea", "notas"].map(n => [n, model.get(n)]));
+  const C = Object.fromEntries(["archivo", "variantes", "titulo", "etiqueta", "idea", "notas", "mira"].map(n => [n, model.get(n)]));
   el.textContent = "Cargando el visualizador…";
   Promise.all((C.variantes || [{ archivo: C.archivo }]).map(async v => ({ ...v, D: await trae(v.archivo) }))).then(V => monta(V, C, el)).catch(e => { el.textContent = "No se ha podido cargar el visualizador: " + e.message; });
 }

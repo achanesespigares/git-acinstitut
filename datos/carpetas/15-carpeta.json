@@ -1,0 +1,304 @@
+{
+ "historia": "15-carpeta",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "06af240",
+   "padres": [],
+   "mensaje": "Primera receta"
+  },
+  {
+   "id": "e8681a7",
+   "padres": [
+    "06af240"
+   ],
+   "mensaje": "Di cuánto aceite"
+  },
+  {
+   "id": "ecaaaf0",
+   "padres": [
+    "06af240"
+   ],
+   "mensaje": "Dos huevos más"
+  },
+  {
+   "id": "274fd9d",
+   "padres": [
+    "ecaaaf0",
+    "e8681a7"
+   ],
+   "mensaje": "Merge branch 'agente/aceite'"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240"
+   ]
+  },
+  {
+   "tipo": "editar",
+   "quien": "tu",
+   "archivo": "receta.txt",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    }
+   },
+   "ramas": {
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git worktree add ../agente -b agente/aceite",
+   "sale": "Preparing worktree (new branch 'agente/aceite')\nHEAD is now at 06af240 Primera receta",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "06af240",
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240"
+   ]
+  },
+  {
+   "tipo": "editar",
+   "quien": "agente",
+   "archivo": "receta.txt",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": true
+    }
+   },
+   "ramas": {
+    "agente/aceite": "06af240",
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "agente",
+   "orden": "git commit -am \"Di cuánto aceite\"",
+   "sale": "[agente/aceite e8681a7] Di cuánto aceite\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git log --oneline --all",
+   "sale": "e8681a7 (agente/aceite) Di cuánto aceite\n06af240 (HEAD -> main) Primera receta",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git diff main agente/aceite",
+   "sale": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..c02c5f5 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+200 ml de aceite\n sal",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "06af240"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git commit -am \"Dos huevos más\"",
+   "sale": "[main ecaaaf0] Dos huevos más\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\naceite\nsal\n",
+     "pendiente": false
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "ecaaaf0"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7",
+    "ecaaaf0"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git merge agente/aceite",
+   "sale": "Auto-merging receta.txt\nMerge made by the 'ort' strategy.\n receta.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    },
+    "agente": {
+     "rama": "agente/aceite",
+     "archivo": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "274fd9d"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7",
+    "ecaaaf0",
+    "274fd9d"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git worktree remove ../agente",
+   "sale": "",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agente/aceite": "e8681a7",
+    "main": "274fd9d"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7",
+    "ecaaaf0",
+    "274fd9d"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git branch -d agente/aceite",
+   "sale": "Deleted branch agente/aceite (was e8681a7).",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 huevos\n5 patatas\n200 ml de aceite\nsal\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "main": "274fd9d"
+   },
+   "commits": [
+    "06af240",
+    "e8681a7",
+    "ecaaaf0",
+    "274fd9d"
+   ]
+  }
+ ]
+}

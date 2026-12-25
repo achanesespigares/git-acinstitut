@@ -42,6 +42,11 @@ project:
         - file: capitulos/12-pages.md
         - file: capitulos/13-versiones.md
         - file: capitulos/14-secretos.md
+    - title: Parte IV · Trabajar con agentes
+      children:
+        - file: capitulos/15-encargar.md
+        - file: capitulos/16-revisar.md
+        - file: capitulos/17-permisos.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.

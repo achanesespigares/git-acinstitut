@@ -1,0 +1,108 @@
+{
+ "commits": [
+  {
+   "id": "9f8869a",
+   "mensaje": "Dos huevos más",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "7156802",
+   "mensaje": "Un huevo menos",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "ebfb5d6",
+   "mensaje": "Media patata más",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "79114e4",
+   "mensaje": "Añade cebolla",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "a5bc3a4",
+   "mensaje": "Más cebolla",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "7e56051",
+   "mensaje": "Añade pimiento",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "d44209d",
+   "mensaje": "Menos aceite",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "d11cfda",
+   "mensaje": "Cebolla en su punto",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "60d2848",
+   "mensaje": "Añade perejil",
+   "pasa": true,
+   "sale": "Todo bien"
+  },
+  {
+   "id": "9b291d4",
+   "mensaje": "Ordena los ingredientes",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento» no dice cuánto"
+  },
+  {
+   "id": "02b7997",
+   "mensaje": "Una patata más",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento» no dice cuánto"
+  },
+  {
+   "id": "3e399bc",
+   "mensaje": "Más pimiento",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento rojo» no dice cuánto"
+  },
+  {
+   "id": "75ab43c",
+   "mensaje": "Un huevo más",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento rojo» no dice cuánto"
+  },
+  {
+   "id": "ac41958",
+   "mensaje": "Aceite, como antes",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento rojo» no dice cuánto"
+  },
+  {
+   "id": "6a42a7f",
+   "mensaje": "Menos perejil",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento rojo» no dice cuánto"
+  },
+  {
+   "id": "31a21e8",
+   "mensaje": "Última pasada",
+   "pasa": false,
+   "sale": "receta.txt, línea 6: «pimiento rojo» no dice cuánto"
+  }
+ ],
+ "git": [
+  "d11cfda",
+  "3e399bc",
+  "9b291d4",
+  "60d2848"
+ ],
+ "culpable": "9b291d4",
+ "sale": "running 'python3' 'comprueba.py' 'cantidades'\nTodo bien\nBisecting: 3 revisions left to test after this (roughly 2 steps)\n[3e399bc94e91b85108075db663497450f18c775d] Más pimiento\nrunning 'python3' 'comprueba.py' 'cantidades'\nreceta.txt, línea 6: «pimiento rojo» no dice cuánto\nBisecting: 1 revision left to test after this (roughly 1 step)\n[9b291d4f5c9cebc6ba587b0c815fdcb93d0b6168] Ordena los ingredientes\nrunning 'python3' 'comprueba.py' 'cantidades'\nreceta.txt, línea 6: «pimiento» no dice cuánto\nBisecting: 0 revisions left to test after this (roughly 0 steps)\n[60d28485703ffd580592e7ee3945a5f5872a54f3] Añade perejil\nrunning 'python3' 'comprueba.py' 'cantidades'\nTodo bien\n9b291d4f5c9cebc6ba587b0c815fdcb93d0b6168 is the first 'bad' commit\ncommit 9b291d4f5c9cebc6ba587b0c815fdcb93d0b6168\nAuthor: Ada <ada@example.com>\nDate:   Wed Jan 13 00:11:00 2027 +0100\n\n    Ordena los ingredientes\n\n receta.txt | 6 +++---\n 1 file changed, 3 insertions(+), 3 deletions(-)\nbisect found first 'bad' commit"
+}

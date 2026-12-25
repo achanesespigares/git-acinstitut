@@ -12,6 +12,7 @@ Una historia es una lista de líneas:
     > receta.txt: 3 patatas => 5 patatas      se cambia una línea
     > receta.txt: -sal                se quita una línea
     > receta.txt: = Tortilla | sal    el archivo entero, línea a línea
+    > comprueba.py: @programas/comprueba.py   una copia de un archivo del libro
     ---                               lo de antes ya había pasado: no se enseña paso a paso
 {con cebolla} en una orden se cambia por el identificador corto del commit con ese mensaje.
 """
@@ -62,8 +63,9 @@ def graba(f):
                 cod, sale = corre(orden, True); paso = dict(tipo="orden", orden=orden, sale=sale, mal=cod != 0)
                 if previo and cod: raise SystemExit(f"{f.name}: falla lo previo: {orden}\n{sale}")
             else:
-                nombre, que = re.match(r"> (\S+?): (.*)$", l).groups(); a = carpeta / nombre; a.parent.mkdir(exist_ok=True); t = a.read_text().split("\n")[:-1] if a.exists() else []
+                nombre, que = re.match(r"> (\S+?): (.*)$", l).groups(); a = carpeta / nombre; a.parent.mkdir(parents=True, exist_ok=True); t = a.read_text().split("\n")[:-1] if a.exists() else []
                 if que.startswith("= "): t = [x.strip() for x in que[2:].split("|")]
+                elif que[0] == "@": t = (RAIZ / que[1:]).read_text("utf-8").split("\n")[:-1]
                 elif que[0] == "+": t.append(que[1:])
                 elif que[0] == "-": t.remove(que[1:])
                 else: v, n = que.split(" => "); t[t.index(v)] = n

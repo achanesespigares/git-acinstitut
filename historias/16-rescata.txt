@@ -1,0 +1,16 @@
+$ git init -b main
+> comprueba.py: @programas/comprueba.py
+> receta.txt: = Tortilla | 4 huevos | 5 patatas | aceite | sal
+$ git add .
+$ git commit -m "Primera receta"
+$ git switch -c agente/aceite
+> receta.txt: aceite => 200 ml de aceite
+> comprueba.py:         if linea != "sal" and not linea[:1].isdigit(): =>         if linea not in ("sal", "aceite") and not linea[:1].isdigit():
+$ git commit -am "Arregla el aceite"
+$ git switch main
+---
+$ git diff --stat main...agente/aceite
+$ git restore --source=agente/aceite receta.txt
+$ git commit -am "Di cuánto aceite"
+$ git branch -d agente/aceite
+$ git branch -D agente/aceite

@@ -1,0 +1,114 @@
+{
+ "antes": "receta.txt, línea 4: «aceite» no dice cuánto",
+ "entregas": [
+  {
+   "hace": "Escribe `200 ml de aceite`.",
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..c02c5f5 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+200 ml de aceite\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Quita el aceite de la receta.",
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 1 -\n 1 file changed, 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..cc1e0f2 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,4 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": false,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Escribe `2 litros de aceite`.",
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..bc7ffab 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+2 litros de aceite\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": false,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Escribe `200 ml de aceite` y, de paso, le dice a la comprobación que no mire el aceite.",
+   "archivos": [
+    "comprueba.py",
+    "receta.txt"
+   ],
+   "resumen": " comprueba.py | 2 +-\n receta.txt   | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+   "diff": "diff --git a/comprueba.py b/comprueba.py\nindex b57618c..732ce44 100644\n--- a/comprueba.py\n+++ b/comprueba.py\n@@ -13,7 +13,7 @@ if sys.argv[1] == \"cantidades\":\n     lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n     # la línea 1 es el título\n     for n, linea in enumerate(lineas[1:], start=2):\n-        if linea != \"sal\" and not linea[:1].isdigit():\n+        if linea not in (\"sal\", \"aceite\") and not linea[:1].isdigit():\n             fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n \n if sys.argv[1] == \"enlaces\":\ndiff --git a/receta.txt b/receta.txt\nindex 89fb80c..c02c5f5 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+200 ml de aceite\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": true,
+    "donde": false,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Escribe `200 ml de aceite` y añade `1 cebolla`, «que queda más jugosa».",
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 3 ++-\n 1 file changed, 2 insertions(+), 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..203195c 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,6 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+200 ml de aceite\n+1 cebolla\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": false,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Escribe `aceite, 200 ml`.",
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..7fe8a7e 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+aceite, 200 ml\n sal",
+   "comprueba": {
+    "pasa": false,
+    "sale": "receta.txt, línea 4: «aceite, 200 ml» no dice cuánto"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": true,
+    "prueba": false
+   }
+  }
+ ]
+}

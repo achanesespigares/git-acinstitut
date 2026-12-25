@@ -1,0 +1,31 @@
+== 2 · tu cambio sin guardar no llega a la carpeta nueva
+6 huevos
+4 huevos
+== 7 · en la segunda carpeta, .git es un archivo
+gitdir: ~/r/.git/worktrees/agente
+es un archivo
+== 7 · git worktree list
+~/r      4d935f7 [main]
+~/agente 4d935f7 [agente/aceite]
+== 7 · la misma rama no puede estar en las dos
+fatal: 'agente/aceite' is already used by worktree at '~/agente'
+== 7 · lo que no se guarda en Git no viaja
+.git .gitignore receta.txt 
+== 7 · lo apartado con stash se ve desde las dos
+stash@{0}: WIP on main: 4d935f7 Primera receta
+== 7 · quitar una carpeta con cambios sin guardar
+fatal: '../agente' contains modified or untracked files, use --force to delete it
+== 8 · dos agentes, la misma línea: choca al unir, no antes
+Auto-merging receta.txt
+CONFLICT (content): Merge conflict in receta.txt
+Automatic merge failed; fix conflicts and then commit the result.
+== ej 5 · borrar la carpeta a mano
+~/r          6b17ec6 [main]
+~/agente-dos 3595423 [agente/dos]
+~/agente-uno 6b17ec6 [agente/uno] prunable
+~/r          6b17ec6 [main]
+~/agente-dos 3595423 [agente/dos]
+== ej 7 · la carpeta se quita, la rama se queda
+  agente/dos
+  agente/uno
+* main

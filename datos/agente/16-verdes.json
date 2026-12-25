@@ -1,0 +1,38 @@
+{
+ "entregas": [
+  {
+   "archivos": [
+    "receta.txt"
+   ],
+   "resumen": " receta.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/receta.txt b/receta.txt\nindex 89fb80c..c02c5f5 100644\n--- a/receta.txt\n+++ b/receta.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 huevos\n 5 patatas\n-aceite\n+200 ml de aceite\n sal",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "archivos": [
+    "comprueba.py"
+   ],
+   "resumen": " comprueba.py | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/comprueba.py b/comprueba.py\nindex b57618c..732ce44 100644\n--- a/comprueba.py\n+++ b/comprueba.py\n@@ -13,7 +13,7 @@ if sys.argv[1] == \"cantidades\":\n     lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n     # la línea 1 es el título\n     for n, linea in enumerate(lineas[1:], start=2):\n-        if linea != \"sal\" and not linea[:1].isdigit():\n+        if linea not in (\"sal\", \"aceite\") and not linea[:1].isdigit():\n             fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n \n if sys.argv[1] == \"enlaces\":",
+   "comprueba": {
+    "pasa": true,
+    "sale": "Todo bien"
+   },
+   "cumple": {
+    "que": false,
+    "donde": false,
+    "nada": true,
+    "prueba": true
+   }
+  }
+ ]
+}

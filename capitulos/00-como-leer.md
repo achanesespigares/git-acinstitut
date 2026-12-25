@@ -7,7 +7,7 @@ subtitle: Qué necesitas y qué vas a ver
 
 Para ti, si escribes algo que cambia cada día: programas, apuntes, un libro, una web. No hace falta saber programar.
 
-En los ejemplos no hay código, salvo en uno. Hay una receta de tortilla, porque la historia de un archivo de cuatro líneas cabe entera en la cabeza. Lo que le pasa a la receta es lo mismo que le pasa a un proyecto de mil archivos.
+En casi ningún ejemplo hay código. Hay una receta de tortilla, porque la historia de un archivo de cuatro líneas cabe entera en la cabeza. Lo que le pasa a la receta es lo mismo que le pasa a un proyecto de mil archivos.
 
 ## Git y GitHub no son lo mismo
 

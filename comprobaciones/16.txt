@@ -1,0 +1,34 @@
+== 1 · antes de tocar nada
+receta.txt, línea 4: «aceite» no dice cuánto
+sale con un 1
+== 1 · la entrega B: la receta sigue sin decir cuánto
+Todo bien
+aceite
+== 2 · la comprobación aflojada deja pasar «salsa de tomate»
+receta.txt, línea 6: «salsa de tomate» no dice cuánto
+Todo bien
+== 2 · la comprobación de main, contra lo que trae la rama
+Todo bien
+receta.txt, línea 4: «aceite» no dice cuánto
+== 2 · dos puntos y tres puntos
+con dos:
+ comprueba.py | 2 +-
+ receta.txt   | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+con tres:
+ comprueba.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+== 4 · Co-authored-by
+Ada · Bruno <bruno@example.com>
+
+== 8 · 16, 32 y 1000 commits: pruebas que hacen falta
+16 4
+32 5
+1000 10
+== ej 7 · deshacer algo que ya está en main
+1
+0
+Revert "Une el aceite"
+Une el aceite
+== ej 8 · bisect con una comprobación aflojada del 40 al 89
+    Commit 90

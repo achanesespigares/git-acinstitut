@@ -1,0 +1,15 @@
+== 7 · un hook que no deja enviar a main
+A main, con un pull request
+error: failed to push some refs to '~/hub.git'
+== 7 · a otra rama, sí
+enviada
+== 7 · y se salta con dos palabras
+enviado a main
+93a8a94
+93a8a94
+== 7 · los hooks no viajan al clonar
+0
+== 8 · una regla que mira cómo empieza la orden
+no    git push origin main
+pasa  git -C . push origin main
+pasa  git log

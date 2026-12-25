@@ -1,0 +1,256 @@
+{
+ "historia": "16-rescata",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "6778901",
+   "padres": [],
+   "mensaje": "Primera receta",
+   "rama": "main",
+   "archivos": {
+    "comprueba.py": {
+     "id": "b57618c",
+     "texto": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n"
+    },
+    "receta.txt": {
+     "id": "89fb80c",
+     "texto": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+    }
+   },
+   "crudo": "tree a0863146781b9d66892391f91b65ee4629ac620a\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nPrimera receta"
+  },
+  {
+   "id": "5bc05f4",
+   "padres": [
+    "6778901"
+   ],
+   "mensaje": "Arregla el aceite",
+   "rama": "agente/aceite",
+   "archivos": {
+    "comprueba.py": {
+     "id": "732ce44",
+     "texto": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea not in (\"sal\", \"aceite\") and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n"
+    },
+    "receta.txt": {
+     "id": "c02c5f5",
+     "texto": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+    }
+   },
+   "crudo": "tree cfb6f1e01ff776962c4ba484b024f8e153b66665\nparent 677890106620fa5347600d895419552ee3976cb2\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nArregla el aceite"
+  },
+  {
+   "id": "cea6514",
+   "padres": [
+    "6778901"
+   ],
+   "mensaje": "Di cuánto aceite",
+   "rama": "main",
+   "archivos": {
+    "comprueba.py": {
+     "id": "b57618c",
+     "texto": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n"
+    },
+    "receta.txt": {
+     "id": "c02c5f5",
+     "texto": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+    }
+   },
+   "crudo": "tree 6bb33dabab3b7576db2fdfa48852489b5a2192b8\nparent 677890106620fa5347600d895419552ee3976cb2\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nDi cuánto aceite"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agente/aceite": "5bc05f4",
+    "main": "6778901"
+   },
+   "mano": "main",
+   "en": "6778901",
+   "commits": [
+    "6778901",
+    "5bc05f4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git diff --stat main...agente/aceite",
+   "sale": " comprueba.py | 2 +-\n receta.txt   | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+   "mal": false,
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agente/aceite": "5bc05f4",
+    "main": "6778901"
+   },
+   "mano": "main",
+   "en": "6778901",
+   "commits": [
+    "6778901",
+    "5bc05f4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git restore --source=agente/aceite receta.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\naceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agente/aceite": "5bc05f4",
+    "main": "6778901"
+   },
+   "mano": "main",
+   "en": "6778901",
+   "commits": [
+    "6778901",
+    "5bc05f4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Di cuánto aceite\"",
+   "sale": "[main cea6514] Di cuánto aceite\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agente/aceite": "5bc05f4",
+    "main": "cea6514"
+   },
+   "mano": "main",
+   "en": "cea6514",
+   "commits": [
+    "6778901",
+    "5bc05f4",
+    "cea6514"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d agente/aceite",
+   "sale": "error: the branch 'agente/aceite' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D agente/aceite'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
+   "mal": true,
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agente/aceite": "5bc05f4",
+    "main": "cea6514"
+   },
+   "mano": "main",
+   "en": "cea6514",
+   "commits": [
+    "6778901",
+    "5bc05f4",
+    "cea6514"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -D agente/aceite",
+   "sale": "Deleted branch agente/aceite (was 5bc05f4).",
+   "mal": false,
+   "indice": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "historia": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cea6514"
+   },
+   "mano": "main",
+   "en": "cea6514",
+   "commits": [
+    "6778901",
+    "5bc05f4",
+    "cea6514"
+   ],
+   "sinNombre": [
+    "5bc05f4"
+   ],
+   "archivos": {
+    "comprueba.py": "\"\"\"Comprueba la receta. Si algo falla, lo dice y termina con un 1.\n\n    python3 comprueba.py cantidades\n    python3 comprueba.py enlaces\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nfallos = []\n\nif sys.argv[1] == \"cantidades\":\n    lineas = pathlib.Path(\"receta.txt\").read_text(\"utf-8\").splitlines()\n    # la línea 1 es el título\n    for n, linea in enumerate(lineas[1:], start=2):\n        if linea != \"sal\" and not linea[:1].isdigit():\n            fallos.append(f\"receta.txt, línea {n}: «{linea}» no dice cuánto\")\n\nif sys.argv[1] == \"enlaces\":\n    texto = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # lo que va entre paréntesis en [así](aquí)\n    for destino in re.findall(r\"\\]\\((.+?)\\)\", texto):\n        if not pathlib.Path(destino).exists():\n            fallos.append(f\"README.md enlaza a {destino}, que no existe\")\n\nprint(\"\\n\".join(fallos) or \"Todo bien\")\nsys.exit(1 if fallos else 0)\n",
+    "receta.txt": "Tortilla\n4 huevos\n5 patatas\n200 ml de aceite\nsal\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

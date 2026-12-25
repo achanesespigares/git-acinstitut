@@ -65,7 +65,7 @@ shutil.rmtree(SAL / "datos", ignore_errors=True)
 for c in ("widgets", "datos"): shutil.copytree(RAIZ / c, SAL / c, dirs_exist_ok=True)
 (SAL / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Git y GitHub · partes I a III</title>
+<title>Git y GitHub · partes I a IV</title>
 <meta name="claude:search" content="Partes I a III de un libro de Git y GitHub en español: commits, ramas, conflictos, deshacer, README, enviar y traer, pull requests, issues, Actions, Pages, versiones y secretos. Cada historia se mueve orden a orden con lo que Git hizo de verdad, con modo predicción, ejercicios y solucionario.">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Arimo:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
