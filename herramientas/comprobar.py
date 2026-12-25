@@ -28,7 +28,8 @@ for f in indice:
             if re.search(r"(grafo|viaje|zonas|accion)\.mjs$", w) and pasos and notas and len(pasos) != len(notas): dice(f"{a} tiene {len(pasos)} pasos y {len(notas)} notas")
     for a in re.findall(r"^```\{literalinclude\} (\S+)", t, re.M):
         if not (p.parent / a).exists(): dice(f"falta {a}")
-    for a in re.findall(r"\]\(([^)\s:#]+\.md)", t):
+    prosa = re.sub(r"`[^`\n]*`", "", re.sub(r"^```.*?^```", "", t, flags=re.S | re.M))  # lo que está escrito como código no es un enlace
+    for a in re.findall(r"\]\(([^)\s:#]+\.md)", prosa):
         n["enlaces"] += 1
         if not (p.parent / a).exists(): dice(f"enlaza a {a}, que no existe")
 for a in sorted((RAIZ / "datos").rglob("*.json")):

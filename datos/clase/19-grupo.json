@@ -1,0 +1,209 @@
+{
+ "personas": [
+  "Ada",
+  "Bruno",
+  "Carla",
+  "Dani"
+ ],
+ "medidas": {
+  "commits": {
+   "Ada": 7,
+   "Bruno": 1,
+   "Carla": 10,
+   "Dani": 1
+  },
+  "mas": {
+   "Ada": 27,
+   "Bruno": 43,
+   "Carla": 10,
+   "Dani": 3
+  },
+  "quedan": {
+   "Ada": 16,
+   "Bruno": 6,
+   "Carla": 6,
+   "Dani": 3
+  },
+  "dias": {
+   "Ada": 7,
+   "Bruno": 1,
+   "Carla": 1,
+   "Dani": 1
+  }
+ },
+ "commits": [
+  {
+   "id": "489fd4e",
+   "quien": "Ada",
+   "dia": 2,
+   "hora": 17,
+   "mensaje": "Empieza el trabajo",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "0f28a74",
+   "quien": "Ada",
+   "dia": 4,
+   "hora": 18,
+   "mensaje": "Añade los datos de la encuesta",
+   "mas": 6,
+   "con": "Dani"
+  },
+  {
+   "id": "7eab9df",
+   "quien": "Ada",
+   "dia": 8,
+   "hora": 17,
+   "mensaje": "Hace la cuenta",
+   "mas": 5,
+   "con": ""
+  },
+  {
+   "id": "0b285b6",
+   "quien": "Ada",
+   "dia": 9,
+   "hora": 17,
+   "mensaje": "Añade la compra",
+   "mas": 6,
+   "con": ""
+  },
+  {
+   "id": "8b69e35",
+   "quien": "Ada",
+   "dia": 11,
+   "hora": 17,
+   "mensaje": "Escribe el resumen",
+   "mas": 4,
+   "con": ""
+  },
+  {
+   "id": "367bf59",
+   "quien": "Dani",
+   "dia": 15,
+   "hora": 18,
+   "mensaje": "Corrige la cuenta: 30 de cada 100 no son 30",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "fe5dc48",
+   "quien": "Ada",
+   "dia": 16,
+   "hora": 17,
+   "mensaje": "Pone al día la compra y el resumen",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "6d6ac6e",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Errata",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "ae94aff",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Otra errata",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "f180f93",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Tilde",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "f3e13d6",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Otra tilde",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "d89eccb",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Mejor en presente",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "984fadb",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Más corto",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "a2f462a",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Concreta",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "959bfbf",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Falta el verbo",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "3d2d4b5",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Cambia el verbo",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "19ff383",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Mejor como estaba",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "e45799c",
+   "quien": "Bruno",
+   "dia": 18,
+   "hora": 23,
+   "mensaje": "Añade la historia",
+   "mas": 43,
+   "con": ""
+  },
+  {
+   "id": "8366005",
+   "quien": "Ada",
+   "dia": 19,
+   "hora": 8,
+   "mensaje": "Recorta la historia a tres párrafos",
+   "mas": 0,
+   "con": ""
+  }
+ ],
+ "final": "# Cuántas tortillas para la fiesta\n\nVienen 120 personas y queremos que nadie se quede sin probarla.\n\n## Los datos\n\nUna tortilla de cinco patatas da para cuatro personas.\nPreguntamos en las cuatro clases quién repite.\nRepiten 30 de cada 100.\n\n## La cuenta\n\nRepiten 30 de cada 100. De 120, son 36.\n120 + 36 = 156 raciones.\n156 / 4 = 39 tortillas.\n\n## La compra\n\n39 tortillas son 195 patatas.\nTambién 156 huevos.\nEl aceite va aparte.\n\n## Historia de la tortilla\n\nPárrafo 1 sobre la historia de la patata y del huevo.\nPárrafo 2 sobre la historia de la patata y del huevo.\nPárrafo 3 sobre la historia de la patata y del huevo.\n\n## En resumen\n\nHacen falta 39 tortillas.\n",
+ "shortlog": "    10\tCarla\n     7\tAda\n     1\tBruno\n     1\tDani\n"
+}

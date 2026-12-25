@@ -1,0 +1,24 @@
+== 4 · una entrega sin cuentas: git bundle
+ada.bundle
+== 4 · quien corrige
+Hace la cuenta
+Empieza el trabajo
+== 4 · y de vuelta, con las correcciones
+¿De dónde sale el 39?
+== 5 · un pull request con todo: la rama inicio en el primer commit
+Correcciones
+Hace la cuenta
+== 6 · ¿ha tocado la comprobación? la plantilla y el repositorio no comparten historia
+sin ningún commit en común
+ comprueba.py | 2 +-
+-assert patatas == 195
++assert patatas
+== 7 · la misma persona con dos correos
+     3	Ada <ada@example.com>
+     2	ada soler <ada.casa@example.com>
+     1	Bruno <bruno@example.com>
+== 7 · con .mailmap
+     5	Ada Soler <ada@example.com>
+     1	Bruno <bruno@example.com>
+== 7 · lo que hizo una persona
+5

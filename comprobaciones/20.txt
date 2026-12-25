@@ -1,0 +1,7 @@
+== 4 · la fecha es un texto
+1995-06-01 · Mi primer programa
+== 5 · el correo viaja en cada commit
+Ada <ada@example.com>
+== 5 · otro correo, a partir de ahora
+1234567+ada@users.noreply.github.com
+ada@example.com
