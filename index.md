@@ -22,3 +22,9 @@ Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 | **III · Que trabaje solo** | Actions, Pages, versiones con DOI y secretos |
 | **IV · Trabajar con agentes** | Encargar, revisar y poner límites. Se revisa cada mes |
 | **V · Proyectos** | Publica tu primer libro, GitHub en clase y tu perfil |
+
+:::{note} Cómo citar este libro
+Chanes Espigares, A. (2026). *Mirar y ver · Git y GitHub · cómo piensa tu historia* (versión 0.1.0). AC Institut. [https://doi.org/10.5281/zenodo.25640526](https://zenodo.org/records/25640526)
+
+Esa versión está guardada en Zenodo y no cambia. Para recomendar el libro, usa [https://doi.org/10.5281/zenodo.25640525](https://zenodo.org/records/25640525), que lleva siempre a la última.
+:::
