@@ -1,0 +1,2 @@
+<span>Tu semana, desde fuera</span><span>hoy, el último</span>⟹<span>Your week, from outside</span><span>today is the last one</span>
+"El cuadro de hoy está vacío" : "El cuadro de hoy está verde"⟹"Today's square is empty" : "Today's square is green"

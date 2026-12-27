@@ -1,0 +1,222 @@
+{
+ "historia": "02-zonas-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c7db921"
+   },
+   "mano": "main",
+   "en": "c7db921",
+   "commits": [
+    "c7db921"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "recipe.txt",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c7db921"
+   },
+   "mano": "main",
+   "en": "c7db921",
+   "commits": [
+    "c7db921"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status",
+   "sale": "On branch main\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   recipe.txt\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c7db921"
+   },
+   "mano": "main",
+   "en": "c7db921",
+   "commits": [
+    "c7db921"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add recipe.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c7db921"
+   },
+   "mano": "main",
+   "en": "c7db921",
+   "commits": [
+    "c7db921"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status",
+   "sale": "On branch main\nChanges to be committed:\n  (use \"git restore --staged <file>...\" to unstage)\n\tmodified:   recipe.txt",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "c7db921"
+   },
+   "mano": "main",
+   "en": "c7db921",
+   "commits": [
+    "c7db921"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"More potatoes\"",
+   "sale": "[main 187d2ec] More potatoes\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status",
+   "sale": "On branch main\nnothing to commit, working tree clean",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

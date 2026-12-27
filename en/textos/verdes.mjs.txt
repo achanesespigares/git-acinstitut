@@ -1,0 +1,3 @@
+["Lo que te cuenta", "Lo que dice la comprobación", "Qué archivos ha tocado", "Qué ha cambiado"]⟹["What it tells you", "What the check says", "Which files it touched", "What it changed"]
+<span>La entrega ⟹<span>Submission 
+>Sin destapar</span>⟹>Not uncovered yet</span>

@@ -1,0 +1,19 @@
+name: Check the recipe
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  recipe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: The amounts
+        run: python3 check.py amounts
+      - name: The links
+        run: python3 check.py links

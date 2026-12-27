@@ -1,0 +1,180 @@
+{
+ "historia": "08-viaja-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3dc8778",
+   "padres": [],
+   "mensaje": "First recipe",
+   "de": "Ada"
+  },
+  {
+   "id": "91980ee",
+   "padres": [
+    "3dc8778"
+   ],
+   "mensaje": "More potatoes",
+   "de": "Ada"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {},
+    "remotas": {},
+    "mano": null,
+    "commits": [],
+    "archivos": {},
+    "pendiente": false
+   },
+   "bruno": null,
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git remote add origin https://github.com/ada/tortilla.git",
+   "sale": "",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {},
+    "remotas": {},
+    "mano": null,
+    "commits": [],
+    "archivos": {},
+    "pendiente": false
+   },
+   "bruno": null,
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git push -u origin main",
+   "sale": "To https://github.com/ada/tortilla.git\n * [new branch]      main -> main\nbranch 'main' set up to track 'origin/main'.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": null,
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git clone https://github.com/ada/tortilla.git",
+   "sale": "Cloning into 'tortilla'...",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  }
+ ]
+}

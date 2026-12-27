@@ -1,0 +1,15 @@
+"<em>✎ cambias " + esc(p.archivo) + " en el editor</em>"⟹"<em>✎ you change " + esc(p.archivo) + " in the editor</em>"
+Nada. En Git suele ser buena señal.⟹Nothing. In Git that's usually a good sign.
+aria-label="Paso anterior"⟹aria-label="Previous step"
+Paso ▶⟹Step ▶
+palabra = "Paso"⟹palabra = "Step"
+title="Di tú qué va a pasar antes de verlo">Predicción⟹title="Say what will happen before you see it">Prediction
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+aria-label="Qué va a pasar"⟹aria-label="What will happen"
+"**Dilo tú.** "⟹"**Your turn.** "
+"«" + O[x] + "»"⟹"“" + O[x] + "”"
+"**Casi.** " + (falta.length ? "Faltaba " + f(falta) + ". " : "") + (sobra.length ? "Sobraba " + f(sobra) + ". " : "") : "**Justo.** "⟹"**Almost.** " + (falta.length ? "You missed " + f(falta) + ". " : "") + (sobra.length ? "Not this time: " + f(sobra) + ". " : "") : "**Exactly.** "
+" de " + n⟹" of " + n
+"Comprobar"⟹"Check"
+Cargando el visualizador…⟹Loading the viewer…
+No se ha podido cargar el visualizador: ⟹The viewer could not be loaded: 

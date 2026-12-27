@@ -1,0 +1,5 @@
+aria-label="Lo que dices en el encargo"⟹aria-label="What you say in the brief"
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+<span>El encargo</span>⟹<span>The brief</span>
+"La rechazas por «" + falla.map(k => C.piezas[k].nombre).join("» y «") + "»" : "Cumple lo que pediste"⟹"You reject it because of “" + falla.map(k => C.piezas[k].nombre).join("” and “") + "”" : "Does what you asked"
+"Solo una cumple el encargo. Es la que querías." : md(bien + " de " + D.entregas.length + " cumplen el encargo. No podrías decir que ninguna de esas está mal.")⟹"Only one does what the brief asks. It's the one you wanted." : md(bien + " of " + D.entregas.length + " do what the brief asks. You couldn't say that any of those is wrong.")

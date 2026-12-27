@@ -1,0 +1,91 @@
+{
+ "historia": "09-revisa",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3bfc3e6",
+   "padres": [],
+   "mensaje": "Recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "af8e6f1",
+     "texto": "Potato tortilla\nServes 4\n4 eggs\n5 potatoes\n1 onion\noil\nsalt\nFry for 20 minutes\nCook 3 minutes per side\n"
+    }
+   },
+   "crudo": "tree d326b1ee8c495fbb6379f4203ddc6d099987e8f3\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nRecipe"
+  },
+  {
+   "id": "041477c",
+   "padres": [
+    "3bfc3e6"
+   ],
+   "mensaje": "For six, with bell pepper",
+   "rama": "six",
+   "archivos": {
+    "recipe.txt": {
+     "id": "412fc0d",
+     "texto": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+    }
+   },
+   "crudo": "tree bccb91dabe6f417b56ba988325039ac641766904\nparent 3bfc3e68e667f2068f5779ad7b6f3f85d49d53aa\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nFor six, with bell pepper"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "historia": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "3bfc3e6",
+    "six": "041477c"
+   },
+   "mano": "six",
+   "en": "041477c",
+   "commits": [
+    "3bfc3e6",
+    "041477c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git diff main...six",
+   "sale": "diff --git a/recipe.txt b/recipe.txt\nindex af8e6f1..412fc0d 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,9 +1,9 @@\n Potato tortilla\n-Serves 4\n-4 eggs\n+Serves 6\n+6 eggs\n 5 potatoes\n 1 onion\n+1 bell pepper\n oil\n-salt\n-Fry for 20 minutes\n+Fry for 200 minutes\n Cook 3 minutes per side",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "historia": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "3bfc3e6",
+    "six": "041477c"
+   },
+   "mano": "six",
+   "en": "041477c",
+   "commits": [
+    "3bfc3e6",
+    "041477c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Potato tortilla\nServes 6\n6 eggs\n5 potatoes\n1 onion\n1 bell pepper\noil\nFry for 200 minutes\nCook 3 minutes per side\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

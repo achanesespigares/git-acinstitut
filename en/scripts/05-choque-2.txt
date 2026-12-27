@@ -1,0 +1,15 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 3 potatoes | salt
+$ git add recipe.txt
+$ git commit -m "First recipe"
+> recipe.txt: 3 potatoes => 5 potatoes
+$ git commit -am "More potatoes"
+$ git switch -c onion
+> recipe.txt: 5 potatoes => 3 potatoes and 1 onion
+$ git commit -am "With onion"
+$ git switch main
+> recipe.txt: 5 potatoes => 6 potatoes
+$ git commit -am "Six potatoes"
+---
+$ git merge onion
+$ git merge --abort

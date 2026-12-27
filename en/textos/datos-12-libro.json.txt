@@ -1,0 +1,26 @@
+# El registro real de la publicación de este libro. Se traducen los comentarios, los nombres de los pasos y lo que escribe el
+# programa del libro; las cifras, los tiempos y lo que contestan GitHub y MyST quedan como se grabaron. El capítulo 12 lo dice.
+"# Publica el libro en GitHub Pages en cada push a main."⟹"# Publishes the book on GitHub Pages at every push to main."
+"# Activa Pages en el repositorio: Settings → Pages → Source: GitHub Actions."⟹"# Turn on Pages in the repository: Settings → Pages → Source: GitHub Actions."
+"name: Publicar libro"⟹"name: Publish book"
+"  construir:"⟹"  build:"
+"  publicar:"⟹"  publish:"
+"    needs: construir"⟹"    needs: build"
+      # La web vive en la raíz de git.antonychanes.com (dominio propio en Settings → Pages),⟹      # The site lives at the root of git.antonychanes.com (own domain in Settings → Pages),
+      # así que no hay BASE_URL. (En github.io sin dominio propio sería BASE_URL=/git-acinstitut.)⟹      # so there is no BASE_URL. (On github.io without its own domain it would be BASE_URL=/git-acinstitut.)
+      SITIO: https⟹      SITE: https
+      # Si algo no está en su sitio, el flujo se para aquí y la web se queda como estaba.⟹      # If something is out of place, the workflow stops here and the site stays as it was.
+Comprobar el libro⟹Check the book
+Instalar MyST (versión fijada en package.json)⟹Install MyST (version pinned in package.json)
+Construir el libro⟹Build the book
+Copiar los datos⟹Copy the data
+          # los datos que leen los visualizadores (herramientas/graba.py)⟹          # the data the viewers read (herramientas/graba.py)
+          # los visualizadores importan base.mjs, y MyST solo copia los que se citan en los capítulos⟹          # the viewers import base.mjs, and MyST only copies the ones cited in the chapters
+  # Publicar en un trabajo aparte, como en la plantilla oficial de GitHub: con la subida y la⟹  # Publish in a separate job, as in GitHub's official template: with the upload and the
+  # publicación en el mismo trabajo, deploy-pages a veces no encontraba el artefacto recién subido.⟹  # publishing in the same job, deploy-pages sometimes couldn't find the artifact just uploaded.
+"trabajo": "construir"⟹"trabajo": "build"
+"trabajo": "publicar"⟹"trabajo": "publish"
+"construir": 13⟹"build": 13
+"publicar": 11⟹"publish": 11
+El libro se comprueba antes de publicarse, y las acciones, al día⟹The book is checked before it is published, and the actions are up to date
+Todo bien: 12 capitulos, 64 visualizadores, 41 datos, 4 enlaces⟹All good: 12 chapters, 64 viewers, 41 data files, 4 links

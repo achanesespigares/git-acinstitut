@@ -1,0 +1,14 @@
+<span>Por detrás</span>⟹<span>On the back</span>
+<span>La foto</span>⟹<span>The photo</span>
+"Nada nuevo"⟹"Nothing new"
+"El commit siguiente es «" + S[k].mensaje + "». ¿Qué contenido tendrá que guardar Git por primera vez?"⟹"The next commit is “" + S[k].mensaje + "”. What content will Git have to store for the first time?"
+<dt>Identificador</dt>⟹<dt>Identifier</dt>
+<dt>Quién</dt>⟹<dt>Who</dt>
+<dt>Cuándo</dt>⟹<dt>When</dt>
+"es-ES"⟹"en-US"
+<dt>Qué ha pasado</dt>⟹<dt>What happened</dt>
+<dt>Va detrás de</dt>⟹<dt>Comes after</dt>
+">Nadie: es el primero"⟹">Nothing: it's the first one"
+(N === 1 ? " archivo" : " archivos")⟹(N === 1 ? " file" : " files")
+"Ya estaba, desde " + v.id⟹"Already there, since " + v.id
+"Contenido nuevo: <b>"⟹"New content: <b>"

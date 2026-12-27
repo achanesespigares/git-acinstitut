@@ -1,0 +1,8 @@
+# «tu» y «agente» son claves de los datos, no se ven. Las carpetas sí: salen en lo que contesta Git.
+QUIEN = {"tu": "cocina", "agente": "agente"}⟹QUIEN = {"tu": "kitchen", "agente": "agent"}
+(d / "cocina").mkdir()⟹(d / "kitchen").mkdir()
+donde="cocina"⟹donde="kitchen"
+"receta.txt"⟹"recipe.txt"
+corre("git --version", "cocina")⟹corre("git --version", "kitchen")
+=falla lo previo
+=HA CAMBIADO

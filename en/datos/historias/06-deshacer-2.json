@@ -1,0 +1,152 @@
+{
+ "historia": "06-deshacer-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "b5796b6",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "Forty eggs",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "b05071e",
+     "texto": "Tortilla\n40 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 06240b418be4086819720dbddfef0ef6e983becc\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nForty eggs"
+  },
+  {
+   "id": "4a81957",
+   "padres": [
+    "b5796b6"
+   ],
+   "mensaje": "Revert \"Forty eggs\"",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent b5796b6e147443c1a38c86921c3f4d96aaf1553c\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nRevert \"Forty eggs\"\n\nThis reverts commit b5796b6e147443c1a38c86921c3f4d96aaf1553c."
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n40 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n40 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b5796b6"
+   },
+   "mano": "main",
+   "en": "b5796b6",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "b5796b6"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n40 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git revert --no-edit HEAD",
+   "sale": "[main 4a81957] Revert \"Forty eggs\"\n Date: Mon Jan 11 03:00:00 2027 +0100\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "4a81957"
+   },
+   "mano": "main",
+   "en": "4a81957",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "b5796b6",
+    "4a81957"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline",
+   "sale": "4a81957 (HEAD -> main) Revert \"Forty eggs\"\nb5796b6 Forty eggs\n187d2ec More potatoes\nc7db921 First recipe",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "4a81957"
+   },
+   "mano": "main",
+   "en": "4a81957",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "b5796b6",
+    "4a81957"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

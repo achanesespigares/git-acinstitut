@@ -1,0 +1,245 @@
+{
+ "historia": "14-etiqueta",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "cb160dd",
+   "padres": [],
+   "mensaje": "Check recipes",
+   "rama": "main",
+   "archivos": {
+    "check.txt": {
+     "id": "23b653a",
+     "texto": "1. Read the recipe\n2. Check the amounts\n"
+    }
+   },
+   "crudo": "tree f1a3af84b94f402e046d76825aada41da9473c37\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nCheck recipes"
+  },
+  {
+   "id": "eea2164",
+   "padres": [
+    "cb160dd"
+   ],
+   "mensaje": "Various fixes",
+   "rama": "main",
+   "archivos": {
+    "check.txt": {
+     "id": "34594a6",
+     "texto": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+    }
+   },
+   "crudo": "tree 264bf7d0f413629a7fce7bac8a6e2d656b4a0f71\nparent cb160dd0c95f1a29683c134f490f914b1f0ff486\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nVarious fixes"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "etiquetas": {
+    "v1": "cb160dd"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cb160dd"
+   },
+   "mano": "main",
+   "en": "cb160dd",
+   "commits": [
+    "cb160dd"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show v1:check.txt",
+   "sale": "1. Read the recipe\n2. Check the amounts",
+   "mal": false,
+   "etiquetas": {
+    "v1": "cb160dd"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cb160dd"
+   },
+   "mano": "main",
+   "en": "cb160dd",
+   "commits": [
+    "cb160dd"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "check.txt",
+   "etiquetas": {
+    "v1": "cb160dd"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "cb160dd"
+   },
+   "mano": "main",
+   "en": "cb160dd",
+   "commits": [
+    "cb160dd"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Various fixes\"",
+   "sale": "[main eea2164] Various fixes\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "etiquetas": {
+    "v1": "cb160dd"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "eea2164"
+   },
+   "mano": "main",
+   "en": "eea2164",
+   "commits": [
+    "cb160dd",
+    "eea2164"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git tag -f v1",
+   "sale": "Updated tag 'v1' (was cb160dd)",
+   "mal": false,
+   "etiquetas": {
+    "v1": "eea2164"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "eea2164"
+   },
+   "mano": "main",
+   "en": "eea2164",
+   "commits": [
+    "cb160dd",
+    "eea2164"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show v1:check.txt",
+   "sale": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else",
+   "mal": false,
+   "etiquetas": {
+    "v1": "eea2164"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "eea2164"
+   },
+   "mano": "main",
+   "en": "eea2164",
+   "commits": [
+    "cb160dd",
+    "eea2164"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show cb160dd:check.txt",
+   "sale": "1. Read the recipe\n2. Check the amounts",
+   "mal": false,
+   "etiquetas": {
+    "v1": "eea2164"
+   },
+   "indice": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "historia": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "eea2164"
+   },
+   "mano": "main",
+   "en": "eea2164",
+   "commits": [
+    "cb160dd",
+    "eea2164"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.txt": "1. Read the recipe\n2. Check the amounts\n3. Send the keys somewhere else\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

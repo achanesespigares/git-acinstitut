@@ -1,0 +1,93 @@
+{
+ "myst": "v1.15.0",
+ "pasos": [
+  {
+   "archivo": "index.md",
+   "antes": "",
+   "texto": "# Home recipes\n\nThe ones we make on Sundays.\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📚 Built 1 page for project."
+   ]
+  },
+  {
+   "archivo": "tortilla.md",
+   "antes": "",
+   "texto": "# Tortilla\n\nFour eggs, five potatoes and salt.\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📖 Built tortilla.md.",
+    "📚 Built 2 pages for project."
+   ]
+  },
+  {
+   "archivo": "croquettes.md",
+   "antes": "",
+   "texto": "# Croquettes\n\nGrandma's. Makes thirty.\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📖 Built croquettes.md.",
+    "📖 Built tortilla.md.",
+    "📚 Built 3 pages for project."
+   ]
+  },
+  {
+   "archivo": "myst.yml",
+   "antes": "# See docs at: https://mystmd.org/guide/frontmatter\nversion: 1\nproject:\n  id: 74076c14-65da-44b2-9719-cfbd4b8f34e6\n  # title:\n  # description:\n  # keywords: []\n  # authors: []\n  # github:\n  # To autogenerate a Table of Contents, run \"myst init --write-toc\"\nsite:\n  template: book-theme\n  # options:\n  #   favicon: favicon.ico\n  #   logo: site_logo.png\n",
+   "texto": "version: 1\nproject:\n  title: Home recipes\n  toc:\n    - file: index.md\n    - file: tortilla.md\n    - file: croquettes.md\nsite:\n  template: book-theme\n  options:\n    logo_text: Home recipes\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📖 Built tortilla.md.",
+    "📖 Built croquettes.md.",
+    "📚 Built 3 pages for project."
+   ]
+  },
+  {
+   "archivo": "tortilla.md",
+   "antes": "# Tortilla\n\nFour eggs, five potatoes and salt.\n",
+   "texto": "# Tortilla\n\n:::{note} Before you start\nServes four. The salt goes in last.\n:::\n\nFor $n$ people you need $\\frac{5n}{4}$ potatoes.\n\n| What | How much |\n|---|---|\n| eggs | 4 |\n| potatoes | 5 |\n\n```{figure} tortilla.svg\n:width: 220px\nFresh from the pan.\n```\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📖 Built tortilla.md.",
+    "📖 Built croquettes.md.",
+    "📚 Built 3 pages for project."
+   ]
+  },
+  {
+   "archivo": "myst.yml",
+   "antes": "version: 1\nproject:\n  title: Home recipes\n  toc:\n    - file: index.md\n    - file: tortilla.md\n    - file: croquettes.md\nsite:\n  template: book-theme\n  options:\n    logo_text: Home recipes\n",
+   "texto": "version: 1\nproject:\n  title: Home recipes\n  authors:\n    - name: Ada Soler\n  license: CC-BY-4.0\n  toc:\n    - file: index.md\n    - file: tortilla.md\n    - file: croquettes.md\nsite:\n  template: book-theme\n  options:\n    logo_text: Home recipes\n",
+   "sale": [
+    "📖 Built index.md.",
+    "📖 Built tortilla.md.",
+    "📖 Built croquettes.md.",
+    "📚 Built 3 pages for project."
+   ]
+  }
+ ],
+ "roto": [
+  {
+   "orden": "myst build --html",
+   "sale": [
+    "📖 Built index.md",
+    "📖 Built tortilla.md",
+    "📖 Built croquettes.md",
+    "📚 Built 3 pages for project"
+   ],
+   "codigo": 0
+  },
+  {
+   "orden": "myst build --html --strict --check-links",
+   "sale": [
+    "📖 Built index.md",
+    "📖 Built tortilla.md",
+    "📖 Built croquettes.md",
+    "🔗 Checking 1 link in index.md",
+    "🔗 Checked 1 link in index.md",
+    "📚 Built 3 pages for project",
+    "⛔️ index.md:5 Link for \"tortila.md\" did not resolve."
+   ],
+   "codigo": 1
+  }
+ ]
+}

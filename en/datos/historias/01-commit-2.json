@@ -1,0 +1,141 @@
+{
+ "historia": "01-commit-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "90fe9e5",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "tortilla.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 0fb1816b471b4fdc1c534458cb348456e8a7e6ad\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "3cec1a3",
+   "padres": [
+    "90fe9e5"
+   ],
+   "mensaje": "Add the gazpacho",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "f9f3928",
+     "texto": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n"
+    },
+    "tortilla.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 88a20eeb2b815525efc7ca1263b3a43a72ea2454\nparent 90fe9e5bd0f167d954c76699565d99bfdafa120c\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nAdd the gazpacho"
+  },
+  {
+   "id": "ffea057",
+   "padres": [
+    "3cec1a3"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "f9f3928",
+     "texto": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n"
+    },
+    "tortilla.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 61eae9cb50e0d0232de6c57b19f0c50bb09aba6a\nparent 3cec1a390f8af10f5b073763ad1f5364769fb527\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "dfbfe73",
+   "padres": [
+    "ffea057"
+   ],
+   "mensaje": "Back to three",
+   "rama": "main",
+   "archivos": {
+    "gazpacho.txt": {
+     "id": "f9f3928",
+     "texto": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n"
+    },
+    "tortilla.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 88a20eeb2b815525efc7ca1263b3a43a72ea2454\nparent ffea0571b950e8037254e4b96924c4f3b9e16642\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nBack to three"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "dfbfe73"
+   },
+   "mano": "main",
+   "en": "dfbfe73",
+   "commits": [
+    "90fe9e5",
+    "3cec1a3",
+    "ffea057",
+    "dfbfe73"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status",
+   "sale": "On branch main\nnothing to commit, working tree clean",
+   "mal": false,
+   "indice": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "dfbfe73"
+   },
+   "mano": "main",
+   "en": "dfbfe73",
+   "commits": [
+    "90fe9e5",
+    "3cec1a3",
+    "ffea057",
+    "dfbfe73"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "gazpacho.txt": "Gazpacho\n1 kg of tomatoes\n1 cucumber\noil\n",
+    "tortilla.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

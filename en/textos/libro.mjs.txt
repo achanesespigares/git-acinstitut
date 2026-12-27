@@ -1,0 +1,5 @@
+palabra: "Etapa"⟹palabra: "Stage"
+<span>lo que escribes</span>⟹<span>what you write</span>
+<h6>Lo que contesta <code>⟹<h6>What <code>
+</code></h6><pre></pre></div></div><div class="mv-caja"><div class="mv-barra"><span>La página</span><span>foto real</span>⟹</code> answers</h6><pre></pre></div></div><div class="mv-caja"><div class="mv-barra"><span>The page</span><span>real screenshot</span>
+content:"Dilo antes de verlo"⟹content:"Say it before you see it"

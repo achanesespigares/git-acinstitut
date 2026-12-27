@@ -1,0 +1,12 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 5 potatoes | salt
+$ git add recipe.txt
+$ git commit -m "First recipe"
+> draft.tmp: = with tuna, maybe?
+> wifi-password.txt: = tortilla1234
+---
+$ git status --short
+> .gitignore: = *.tmp | wifi-password.txt
+$ git status --short
+$ git add .
+$ git commit -m "What not to upload"

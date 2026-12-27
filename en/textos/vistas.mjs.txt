@@ -1,0 +1,4 @@
+aria-label="Quién mira"⟹aria-label="Who is looking"
+>Lo que ves tú<⟹>What you see<
+>Lo que lee el agente<⟹>What the agent reads<
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present

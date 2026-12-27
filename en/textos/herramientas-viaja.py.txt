@@ -1,0 +1,9 @@
+# viaja.py · lo que ve el lector es lo que contesta Git; los avisos para quien mantiene el libro se quedan.
+# En la carpeta de GitHub no hay nada que traducir: se llama como el repositorio de Ada.
+=Hace de git-remote-https
+=falla lo previo
+=no entiendo
+=»
+=HA CAMBIADO
+=· grabado con
+=falla en el servidor

@@ -1,0 +1,190 @@
+{
+ "historia": "09-une-3",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8abab09",
+   "padres": [],
+   "mensaje": "Recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nRecipe"
+  },
+  {
+   "id": "2d2aa43",
+   "padres": [
+    "8abab09"
+   ],
+   "mensaje": "With bell pepper",
+   "rama": "pepper",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5723f3d",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    }
+   },
+   "crudo": "tree 4a3fa85ad277e269d87562ad5fac9c554047da9f\nparent 8abab09974bec64328249feec0828bbfd44ec996\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nWith bell pepper"
+  },
+  {
+   "id": "e0f68eb",
+   "padres": [
+    "2d2aa43"
+   ],
+   "mensaje": "Just half",
+   "rama": "pepper",
+   "archivos": {
+    "recipe.txt": {
+     "id": "4e96721",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    }
+   },
+   "crudo": "tree 79f23a2c401d87428869f78e497b251e4b8beccb\nparent 2d2aa43807ae5b96c4c3369ed68a82f3edc4b6cd\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nJust half"
+  },
+  {
+   "id": "22d6df1",
+   "padres": [
+    "8abab09"
+   ],
+   "mensaje": "More eggs",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "722761a",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 42ee691cf78798f55b4815a6d35c3a282c6bc126\nparent 8abab09974bec64328249feec0828bbfd44ec996\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMore eggs"
+  },
+  {
+   "id": "aa5f1b9",
+   "padres": [
+    "22d6df1"
+   ],
+   "mensaje": "With bell pepper",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "26588bd",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    }
+   },
+   "crudo": "tree 985cfda1afff5d848d28940324d4d58acac28af3\nparent 22d6df1fd7c535da45a6a25caa6f4d932a9bf87c\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nWith bell pepper"
+  },
+  {
+   "id": "733b09c",
+   "padres": [
+    "aa5f1b9"
+   ],
+   "mensaje": "Just half",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a56d0ea",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    }
+   },
+   "crudo": "tree 2fd93676d6ec084636b38f712a9ffa5ef156ee11\nparent aa5f1b93e2481933ca19394373bba880fa771d1b\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nJust half"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "22d6df1",
+    "pepper": "e0f68eb"
+   },
+   "mano": "main",
+   "en": "22d6df1",
+   "commits": [
+    "8abab09",
+    "2d2aa43",
+    "e0f68eb",
+    "22d6df1"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git cherry-pick main..pepper",
+   "sale": "Auto-merging recipe.txt\n[main aa5f1b9] With bell pepper\n Date: Mon Jan 11 02:00:00 2027 +0100\n 1 file changed, 1 insertion(+)\nAuto-merging recipe.txt\n[main 733b09c] Just half\n Date: Mon Jan 11 03:00:00 2027 +0100\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "733b09c",
+    "pepper": "e0f68eb"
+   },
+   "mano": "main",
+   "en": "733b09c",
+   "commits": [
+    "8abab09",
+    "2d2aa43",
+    "e0f68eb",
+    "22d6df1",
+    "aa5f1b9",
+    "733b09c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d pepper",
+   "sale": "error: the branch 'pepper' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D pepper'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
+   "mal": true,
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "733b09c",
+    "pepper": "e0f68eb"
+   },
+   "mano": "main",
+   "en": "733b09c",
+   "commits": [
+    "8abab09",
+    "2d2aa43",
+    "e0f68eb",
+    "22d6df1",
+    "aa5f1b9",
+    "733b09c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

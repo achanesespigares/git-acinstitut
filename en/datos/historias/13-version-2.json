@@ -1,0 +1,244 @@
+{
+ "historia": "13-version-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "bd5845c",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "More eggs",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "722761a",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 42ee691cf78798f55b4815a6d35c3a282c6bc126\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nMore eggs"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "etiquetas": {
+    "v1.0.0": "187d2ec"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git describe",
+   "sale": "v1.0.0-1-gbd5845c",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "187d2ec"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git tag -a v2.0.0 -m \"For six\"",
+   "sale": "",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "187d2ec",
+    "v2.0.0": "bd5845c"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git describe",
+   "sale": "v2.0.0",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "187d2ec",
+    "v2.0.0": "bd5845c"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show --no-patch v2.0.0",
+   "sale": "tag v2.0.0\nTagger: Ada <ada@example.com>\nDate:   Mon Jan 11 03:00:00 2027 +0100\n\nFor six\n\ncommit bd5845c085b2acb5d80171a134feb927f242df33\nAuthor: Ada <ada@example.com>\nDate:   Mon Jan 11 03:00:00 2027 +0100\n\n    More eggs",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "187d2ec",
+    "v2.0.0": "bd5845c"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git diff v1.0.0 v2.0.0",
+   "sale": "diff --git a/recipe.txt b/recipe.txt\nindex 5e02424..722761a 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,4 +1,4 @@\n Tortilla\n-4 eggs\n+6 eggs\n 5 potatoes\n salt",
+   "mal": false,
+   "etiquetas": {
+    "v1.0.0": "187d2ec",
+    "v2.0.0": "bd5845c"
+   },
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "bd5845c"
+   },
+   "mano": "main",
+   "en": "bd5845c",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "bd5845c"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

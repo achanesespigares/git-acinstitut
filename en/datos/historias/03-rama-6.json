@@ -1,0 +1,220 @@
+{
+ "historia": "03-rama-6",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "056bac6",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "With parsley",
+   "rama": "HEAD",
+   "archivos": {
+    "recipe.txt": {
+     "id": "2034360",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\nparsley\n"
+    }
+   },
+   "crudo": "tree f86826d5166e5db9c9de42d83966326a42b09f57\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nWith parsley"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch --detach c7db921",
+   "sale": "HEAD is now at c7db921 First recipe",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": null,
+   "en": "c7db921",
+   "commits": [
+    "c7db921",
+    "187d2ec"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "recipe.txt",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": null,
+   "en": "c7db921",
+   "commits": [
+    "c7db921",
+    "187d2ec"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\nparsley\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"With parsley\"",
+   "sale": "[detached HEAD 056bac6] With parsley\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\nparsley\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\nparsley\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": null,
+   "en": "056bac6",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "056bac6"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n3 potatoes\nsalt\nparsley\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git switch main",
+   "sale": "Warning: you are leaving 1 commit behind, not connected to\nany of your branches:\n\n  056bac6 With parsley\n\nIf you want to keep it by creating a new branch, this may be a good time\nto do so with:\n\n git branch <new-branch-name> 056bac6\n\nSwitched to branch 'main'",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "056bac6"
+   ],
+   "sinNombre": [
+    "056bac6"
+   ],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch parsley 056bac6",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec",
+    "parsley": "056bac6"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "056bac6"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+== 1 · cuántos commits y dónde está cada nombre
+* f8e6493 (HEAD -> x) C
+| * f313098 (main) B
+|/  
+* c7b53d3 A
+== 2 · un solo paso
+Switched to a new branch 'no-salt'
+  main
+* no-salt
+== 4 · leer el dibujo
+* ae9b0f3 (main) Fix the table of contents
+| * 5471e37 (HEAD -> photos) Photos
+|/  
+* b73f58e Table of contents
+* 41ccdb0 Cover
+== 8 · contar hacia atrás
+main~1 = b73f58e Table of contents
+photos~1 = b73f58e Table of contents
+main~2 = 41ccdb0 Cover
+photos~2 = 41ccdb0 Cover
+== 5 · commit en main que iba en otra rama
+* 077da29 (HEAD -> section) New section
+* f313098 (main) B
+* c7b53d3 A
+== 5 · con la rama en la mano no se puede mover
+fatal: cannot force update the branch 'section' used by worktree at '…/r'
+== 6c · dos nombres, un commit
+c7b53d3
+c7b53d3
+== 6a · lo que ocupa una rama
+41
+== 7 · sin rama
+[]
+HEAD detached at refs/heads/main
+c7b53d312cd0b3cc4091ea0f9e42c0d4edc51be6
+== cambiar de rama con cambios que chocan
+error: Your local changes to the following files would be overwritten by checkout:
+	notes.txt
+Please commit your changes or stash them before you switch branches.
+Aborting
+== apartado 7 · como en Git 3.0 (hace falta 2.45 o posterior)
+ref: refs/heads/.invalid
+this repository uses the reftable format
+
+refs/heads/main
+097517891742d3df17fa0e154a3e494f0ff3581445074295fb95fde953662f68
+0975178

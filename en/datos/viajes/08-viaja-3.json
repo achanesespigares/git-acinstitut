@@ -1,0 +1,416 @@
+{
+ "historia": "08-viaja-3",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3dc8778",
+   "padres": [],
+   "mensaje": "First recipe",
+   "de": "Ada"
+  },
+  {
+   "id": "91980ee",
+   "padres": [
+    "3dc8778"
+   ],
+   "mensaje": "More potatoes",
+   "de": "Ada"
+  },
+  {
+   "id": "e68bdd8",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "More eggs",
+   "de": "Ada"
+  },
+  {
+   "id": "6ebada1",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "With onion",
+   "de": "Bruno"
+  },
+  {
+   "id": "ccb7b90",
+   "padres": [
+    "6ebada1",
+    "e68bdd8"
+   ],
+   "mensaje": "Merge branch 'main' of https://github.com/ada/tortilla",
+   "de": "Bruno"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6ebada1"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push",
+   "sale": "To https://github.com/ada/tortilla.git\n ! [rejected]        main -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/ada/tortilla.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repository pushing to\nhint: the same ref. If you want to integrate the remote changes, use\nhint: 'git pull' before pushing again.\nhint: See the 'Note about fast-forwards' in 'git push --help' for details.",
+   "mal": true,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6ebada1"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull",
+   "sale": "From https://github.com/ada/tortilla\n   91980ee..e68bdd8  main       -> origin/main\nhint: You have divergent branches and need to specify how to reconcile them.\nhint: You can do so by running one of the following commands sometime before\nhint: your next pull:\nhint:\nhint:   git config pull.rebase false  # merge\nhint:   git config pull.rebase true   # rebase\nhint:   git config pull.ff only       # fast-forward only\nhint:\nhint: You can replace \"git config\" with \"git config --global\" to set a default\nhint: preference for all repositories. You can also pass --rebase, --no-rebase,\nhint: or --ff-only on the command line to override the configured default per\nhint: invocation.\nfatal: Need to specify how to reconcile divergent branches.",
+   "mal": true,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6ebada1"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8",
+     "6ebada1"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull --no-rebase --no-edit",
+   "sale": "Auto-merging recipe.txt\nMerge made by the 'ort' strategy.\n recipe.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push",
+   "sale": "To https://github.com/ada/tortilla.git\n   e68bdd8..ccb7b90  main -> main",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {
+     "origin/main": "ccb7b90"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git pull",
+   "sale": "From https://github.com/ada/tortilla\n   e68bdd8..ccb7b90  main       -> origin/main\nUpdating e68bdd8..ccb7b90\nFast-forward\n recipe.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {
+     "origin/main": "ccb7b90"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "ccb7b90"
+    },
+    "remotas": {
+     "origin/main": "ccb7b90"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1",
+     "e68bdd8",
+     "ccb7b90"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  }
+ ]
+}

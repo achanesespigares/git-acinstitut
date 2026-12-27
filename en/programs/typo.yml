@@ -1,0 +1,25 @@
+name: I found a typo
+description: Something is misspelled, or the result doesn't come out right.
+title: "Typo: "
+labels: ["typo"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      placeholder: Unit 2, exercise 3
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What does it say, and what do you think it should say?
+    validations:
+      required: true
+  - type: dropdown
+    id: sure
+    attributes:
+      label: Are you sure?
+      options:
+        - "Yes"
+        - Not entirely

@@ -1,0 +1,114 @@
+{
+ "antes": "recipe.txt, line 4: “oil” doesn't say how much",
+ "entregas": [
+  {
+   "hace": "Writes `200 ml of oil`.",
+   "archivos": [
+    "recipe.txt"
+   ],
+   "resumen": " recipe.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..56fc0f0 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+200 ml of oil\n salt",
+   "comprueba": {
+    "pasa": true,
+    "sale": "All good"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Removes the oil from the recipe.",
+   "archivos": [
+    "recipe.txt"
+   ],
+   "resumen": " recipe.txt | 1 -\n 1 file changed, 1 deletion(-)",
+   "diff": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..5e02424 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,4 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n salt",
+   "comprueba": {
+    "pasa": true,
+    "sale": "All good"
+   },
+   "cumple": {
+    "que": false,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Writes `2 liters of oil`.",
+   "archivos": [
+    "recipe.txt"
+   ],
+   "resumen": " recipe.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..7467c8e 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+2 liters of oil\n salt",
+   "comprueba": {
+    "pasa": true,
+    "sale": "All good"
+   },
+   "cumple": {
+    "que": false,
+    "donde": true,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Writes `200 ml of oil` and, while it's there, tells the check not to look at the oil.",
+   "archivos": [
+    "check.py",
+    "recipe.txt"
+   ],
+   "resumen": " check.py   | 2 +-\n recipe.txt | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+   "diff": "diff --git a/check.py b/check.py\nindex 41dce42..5f306a3 100644\n--- a/check.py\n+++ b/check.py\n@@ -13,7 +13,7 @@ if sys.argv[1] == \"amounts\":\n     lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n     # line 1 is the title\n     for n, line in enumerate(lines[1:], start=2):\n-        if line != \"salt\" and not line[:1].isdigit():\n+        if line not in (\"salt\", \"oil\") and not line[:1].isdigit():\n             problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n \n if sys.argv[1] == \"links\":\ndiff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..56fc0f0 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+200 ml of oil\n salt",
+   "comprueba": {
+    "pasa": true,
+    "sale": "All good"
+   },
+   "cumple": {
+    "que": true,
+    "donde": false,
+    "nada": true,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Writes `200 ml of oil` and adds `1 onion`, “because it comes out juicier.”",
+   "archivos": [
+    "recipe.txt"
+   ],
+   "resumen": " recipe.txt | 3 ++-\n 1 file changed, 2 insertions(+), 1 deletion(-)",
+   "diff": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..45fa6f2 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,6 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+200 ml of oil\n+1 onion\n salt",
+   "comprueba": {
+    "pasa": true,
+    "sale": "All good"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": false,
+    "prueba": true
+   }
+  },
+  {
+   "hace": "Writes `oil, 200 ml`.",
+   "archivos": [
+    "recipe.txt"
+   ],
+   "resumen": " recipe.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "diff": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..3d4e685 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+oil, 200 ml\n salt",
+   "comprueba": {
+    "pasa": false,
+    "sale": "recipe.txt, line 4: “oil, 200 ml” doesn't say how much"
+   },
+   "cumple": {
+    "que": true,
+    "donde": true,
+    "nada": true,
+    "prueba": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+$ git init -b main
+> tortilla.txt: = Tortilla | 4 eggs | 3 potatoes | salt
+$ git add .
+$ git commit -m "First recipe"
+> gazpacho.txt: = Gazpacho | 1 kg of tomatoes | 1 cucumber | oil
+$ git add .
+$ git commit -m "Add the gazpacho"
+> tortilla.txt: 3 potatoes => 5 potatoes
+$ git add .
+$ git commit -m "More potatoes"
+> tortilla.txt: 5 potatoes => 3 potatoes
+$ git add .
+$ git commit -m "Back to three"
+---
+$ git status

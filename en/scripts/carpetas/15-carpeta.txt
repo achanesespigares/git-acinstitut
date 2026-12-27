@@ -1,0 +1,15 @@
+tu$ git init -b main
+tu> recipe.txt: = Tortilla | 4 eggs | 5 potatoes | oil | salt
+tu$ git add recipe.txt
+tu$ git commit -m "First recipe"
+---
+tu> recipe.txt: 4 eggs => 6 eggs
+tu$ git worktree add ../agent -b agent/oil
+agente> recipe.txt: oil => 200 ml of oil
+agente$ git commit -am "Say how much oil"
+tu$ git log --oneline --all
+tu$ git diff main agent/oil
+tu$ git commit -am "Two more eggs"
+tu$ git merge agent/oil
+tu$ git worktree remove ../agent
+tu$ git branch -d agent/oil

@@ -1,0 +1,200 @@
+{
+ "historia": "03-rama-5",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "4369e42",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "With onion",
+   "rama": "onion",
+   "archivos": {
+    "recipe.txt": {
+     "id": "83a95b0",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    }
+   },
+   "crudo": "tree c02a6eee0357522022304e042bc37455be19f865\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nWith onion"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d onion",
+   "sale": "error: the branch 'onion' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D onion'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
+   "mal": true,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -D onion",
+   "sale": "Deleted branch onion (was 4369e42).",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42"
+   ],
+   "sinNombre": [
+    "4369e42"
+   ],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --all",
+   "sale": "187d2ec (HEAD -> main) More potatoes\nc7db921 First recipe",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42"
+   ],
+   "sinNombre": [
+    "4369e42"
+   ],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch onion 4369e42",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "187d2ec",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "187d2ec",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

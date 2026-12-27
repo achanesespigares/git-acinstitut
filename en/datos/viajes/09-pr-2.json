@@ -1,0 +1,525 @@
+{
+ "historia": "09-pr-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3dc8778",
+   "padres": [],
+   "mensaje": "First recipe",
+   "de": "Ada"
+  },
+  {
+   "id": "91980ee",
+   "padres": [
+    "3dc8778"
+   ],
+   "mensaje": "More potatoes",
+   "de": "Ada"
+  },
+  {
+   "id": "a691fd2",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "With bell pepper",
+   "de": "Bruno"
+  },
+  {
+   "id": "12ffca0",
+   "padres": [
+    "a691fd2"
+   ],
+   "mensaje": "Just half",
+   "de": "Bruno"
+  },
+  {
+   "id": "6b6ee7d",
+   "padres": [
+    "91980ee",
+    "12ffca0"
+   ],
+   "mensaje": "Merge pull request #1 from ada/pepper",
+   "de": "Ada"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Approved"
+   }
+  },
+  {
+   "tipo": "web",
+   "texto": "Ada clicks “Merge pull request”",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d",
+     "pepper": "12ffca0"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  },
+  {
+   "tipo": "web",
+   "texto": "Ada clicks “Delete branch”",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "ada",
+   "orden": "git pull",
+   "sale": "From https://github.com/ada/tortilla\n   91980ee..6b6ee7d  main       -> origin/main\nUpdating 91980ee..6b6ee7d\nFast-forward\n recipe.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git switch main",
+   "sale": "Switched to branch 'main'\nYour branch is up to date with 'origin/main'.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull --prune",
+   "sale": "From https://github.com/ada/tortilla\n - [deleted]         (none)     -> origin/pepper\n   91980ee..6b6ee7d  main       -> origin/main\nUpdating 91980ee..6b6ee7d\nFast-forward\n recipe.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6b6ee7d",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git branch -d pepper",
+   "sale": "Deleted branch pepper (was 12ffca0).",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6b6ee7d"
+    },
+    "remotas": {
+     "origin/main": "6b6ee7d"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0",
+     "6b6ee7d"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Merged"
+   }
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "commits": [
+  {
+   "id": "08be794",
+   "mensaje": "Two more eggs",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "f1da3c2",
+   "mensaje": "One egg less",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "0c91d20",
+   "mensaje": "Half a potato more",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "89dd3ba",
+   "mensaje": "Add onion",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "27d40ea",
+   "mensaje": "More onion",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "b8a1958",
+   "mensaje": "Add bell pepper",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "d984934",
+   "mensaje": "Less oil",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "1712a82",
+   "mensaje": "Onion just right",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "81c2375",
+   "mensaje": "Add parsley",
+   "pasa": true,
+   "sale": "All good"
+  },
+  {
+   "id": "201aafa",
+   "mensaje": "Put the ingredients in order",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “bell pepper” doesn't say how much"
+  },
+  {
+   "id": "f154dd8",
+   "mensaje": "One more potato",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “bell pepper” doesn't say how much"
+  },
+  {
+   "id": "00b5a9c",
+   "mensaje": "More bell pepper",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “red bell pepper” doesn't say how much"
+  },
+  {
+   "id": "c589cd3",
+   "mensaje": "One more egg",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “red bell pepper” doesn't say how much"
+  },
+  {
+   "id": "5301afd",
+   "mensaje": "Oil, as before",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “red bell pepper” doesn't say how much"
+  },
+  {
+   "id": "a4bf8ab",
+   "mensaje": "Less parsley",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “red bell pepper” doesn't say how much"
+  },
+  {
+   "id": "6aa2672",
+   "mensaje": "Final touches",
+   "pasa": false,
+   "sale": "recipe.txt, line 6: “red bell pepper” doesn't say how much"
+  }
+ ],
+ "git": [
+  "1712a82",
+  "00b5a9c",
+  "201aafa",
+  "81c2375"
+ ],
+ "culpable": "201aafa",
+ "sale": "running 'python3' 'check.py' 'amounts'\nAll good\nBisecting: 3 revisions left to test after this (roughly 2 steps)\n[00b5a9c6b2371a426499522e13587bae8f47e53d] More bell pepper\nrunning 'python3' 'check.py' 'amounts'\nrecipe.txt, line 6: “red bell pepper” doesn't say how much\nBisecting: 1 revision left to test after this (roughly 1 step)\n[201aafa2894930d14a4c7501f4a76901e4c1201e] Put the ingredients in order\nrunning 'python3' 'check.py' 'amounts'\nrecipe.txt, line 6: “bell pepper” doesn't say how much\nBisecting: 0 revisions left to test after this (roughly 0 steps)\n[81c2375de7ba045e48eee9209752414406aa745f] Add parsley\nrunning 'python3' 'check.py' 'amounts'\nAll good\n201aafa2894930d14a4c7501f4a76901e4c1201e is the first 'bad' commit\ncommit 201aafa2894930d14a4c7501f4a76901e4c1201e\nAuthor: Ada <ada@example.com>\nDate:   Wed Jan 13 00:11:00 2027 +0100\n\n    Put the ingredients in order\n\n recipe.txt | 6 +++---\n 1 file changed, 3 insertions(+), 3 deletions(-)\nbisect found first 'bad' commit"
+}

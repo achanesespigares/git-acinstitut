@@ -1,0 +1,256 @@
+{
+ "historia": "16-rescata",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "96d8d3f",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "check.py": {
+     "id": "41dce42",
+     "texto": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n"
+    },
+    "recipe.txt": {
+     "id": "bfbf77e",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+    }
+   },
+   "crudo": "tree 0bf99b25657a1dd79576cb9b1b0c4efbe097a044\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "e1b2b20",
+   "padres": [
+    "96d8d3f"
+   ],
+   "mensaje": "Fix the oil",
+   "rama": "agent/oil",
+   "archivos": {
+    "check.py": {
+     "id": "5f306a3",
+     "texto": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line not in (\"salt\", \"oil\") and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n"
+    },
+    "recipe.txt": {
+     "id": "56fc0f0",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+    }
+   },
+   "crudo": "tree 4295c0d1e13e8d8ac7fd358b245711362052830c\nparent 96d8d3f0c6abdf5f23993d09fd7c86ef2216f109\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nFix the oil"
+  },
+  {
+   "id": "a0c31c7",
+   "padres": [
+    "96d8d3f"
+   ],
+   "mensaje": "Say how much oil",
+   "rama": "main",
+   "archivos": {
+    "check.py": {
+     "id": "41dce42",
+     "texto": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n"
+    },
+    "recipe.txt": {
+     "id": "56fc0f0",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+    }
+   },
+   "crudo": "tree d8d2b6c0556a9607e514b90f5e485c1a07a67724\nparent 96d8d3f0c6abdf5f23993d09fd7c86ef2216f109\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nSay how much oil"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agent/oil": "e1b2b20",
+    "main": "96d8d3f"
+   },
+   "mano": "main",
+   "en": "96d8d3f",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git diff --stat main...agent/oil",
+   "sale": " check.py   | 2 +-\n recipe.txt | 2 +-\n 2 files changed, 2 insertions(+), 2 deletions(-)",
+   "mal": false,
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agent/oil": "e1b2b20",
+    "main": "96d8d3f"
+   },
+   "mano": "main",
+   "en": "96d8d3f",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git restore --source=agent/oil recipe.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agent/oil": "e1b2b20",
+    "main": "96d8d3f"
+   },
+   "mano": "main",
+   "en": "96d8d3f",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -am \"Say how much oil\"",
+   "sale": "[main a0c31c7] Say how much oil\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agent/oil": "e1b2b20",
+    "main": "a0c31c7"
+   },
+   "mano": "main",
+   "en": "a0c31c7",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20",
+    "a0c31c7"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d agent/oil",
+   "sale": "error: the branch 'agent/oil' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D agent/oil'\nhint: Disable this message with \"git config set --global advice.forceDeleteBranch false\"",
+   "mal": true,
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "agent/oil": "e1b2b20",
+    "main": "a0c31c7"
+   },
+   "mano": "main",
+   "en": "a0c31c7",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20",
+    "a0c31c7"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -D agent/oil",
+   "sale": "Deleted branch agent/oil (was e1b2b20).",
+   "mal": false,
+   "indice": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "historia": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "a0c31c7"
+   },
+   "mano": "main",
+   "en": "a0c31c7",
+   "commits": [
+    "96d8d3f",
+    "e1b2b20",
+    "a0c31c7"
+   ],
+   "sinNombre": [
+    "e1b2b20"
+   ],
+   "archivos": {
+    "check.py": "\"\"\"Checks the recipe. If something is wrong, it says so and exits with a 1.\n\n    python3 check.py amounts\n    python3 check.py links\n\"\"\"\nimport pathlib\nimport re\nimport sys\n\nproblems = []\n\nif sys.argv[1] == \"amounts\":\n    lines = pathlib.Path(\"recipe.txt\").read_text(\"utf-8\").splitlines()\n    # line 1 is the title\n    for n, line in enumerate(lines[1:], start=2):\n        if line != \"salt\" and not line[:1].isdigit():\n            problems.append(f\"recipe.txt, line {n}: “{line}” doesn't say how much\")\n\nif sys.argv[1] == \"links\":\n    text = pathlib.Path(\"README.md\").read_text(\"utf-8\")\n    # what goes between parentheses in [like this](here)\n    for target in re.findall(r\"\\]\\((.+?)\\)\", text):\n        if not pathlib.Path(target).exists():\n            problems.append(f\"README.md links to {target}, which doesn't exist\")\n\nprint(\"\\n\".join(problems) or \"All good\")\nsys.exit(1 if problems else 0)\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

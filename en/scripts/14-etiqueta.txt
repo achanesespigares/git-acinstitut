@@ -1,0 +1,12 @@
+$ git init -b main
+> check.txt: = 1. Read the recipe | 2. Check the amounts
+$ git add check.txt
+$ git commit -m "Check recipes"
+$ git tag v1
+---
+$ git show v1:check.txt
+> check.txt: +3. Send the keys somewhere else
+$ git commit -am "Various fixes"
+$ git tag -f v1
+$ git show v1:check.txt
+$ git show {check recipes}:check.txt

@@ -1,0 +1,12 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 3 potatoes | salt
+$ git add recipe.txt
+$ git commit -m "First recipe"
+---
+> recipe.txt: 3 potatoes => 5 potatoes
+$ git add recipe.txt
+> recipe.txt: 5 potatoes => 7 potatoes
+$ git status -s
+$ git commit -m "Seven potatoes"
+$ git status -s
+$ git diff

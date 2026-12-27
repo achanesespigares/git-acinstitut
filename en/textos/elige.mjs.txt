@@ -1,0 +1,5 @@
+aria-label="Lo que necesitas"⟹aria-label="What you need"
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+"No te sirve" : "Te sirve"⟹"Won't work" : "Works"
+"Dos", "Tres", "Cuatro"⟹"Two", "Three", "Four"
+=<div class="el-f" data-f="

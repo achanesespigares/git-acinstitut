@@ -1,0 +1,10 @@
+rompe: "Hay algo que **rompe** lo que hacía quien ya la usaba. Sube el primero, y los demás vuelven a 0."⟹rompe: "Something **breaks** what people who already used it were doing. The first one goes up, and the others go back to 0."
+anade: "Se **añade** algo, y lo de antes sigue valiendo igual. Sube el segundo, y el tercero vuelve a 0."⟹anade: "Something is **added**, and what was there before still works the same. The second one goes up, and the third goes back to 0."
+corrige: "Solo se **corrige**. Sube el tercero."⟹corrige: "Something is only **fixed**. The third one goes up."
+la versión de ahora⟹the current version
+aria-label="Qué has cambiado"⟹aria-label="What you have changed"
+aria-label="Qué número toca"⟹aria-label="Which number comes next"
+>Publicarla<⟹>Publish it<
+"Marca lo que has cambiado desde la última versión." : !dice ? "¿Qué número toca? Elige uno de los tres."⟹"Check what you've changed since the last version." : !dice ? "Which number comes next? Choose one of the three."
+"**Justo.** " : "**Es la " + s.join(".") + ".** "⟹"**Exactly.** " : "**It's " + s.join(".") + ".** "
+" Si hay varios cambios, manda el más grande."⟹" If there are several changes, the biggest one decides."

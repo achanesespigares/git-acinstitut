@@ -1,0 +1,4 @@
+aria-label="Ejemplos"⟹aria-label="Examples"
+aria-label="El mensaje del commit o la descripción del pull request"⟹aria-label="The commit message or the description of the pull request"
+"Al unirlo en main, cierra <b>" + c.map(esc).join(" y ") + "</b>." : "No cierra ninguno."⟹"When it's merged into main, it closes <b>" + c.map(esc).join(" and ") + "</b>." : "It closes none."
+" Solo nombra " + cita.map(esc).join(" y ") + "."⟹" It only mentions " + cita.map(esc).join(" and ") + "."

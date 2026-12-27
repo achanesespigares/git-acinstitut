@@ -1,0 +1,296 @@
+{
+ "historia": "07-ignora-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "9c5d9d4",
+   "padres": [],
+   "mensaje": "Everything in",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "wifi-password.txt": {
+     "id": "5f8545d",
+     "texto": "tortilla1234\n"
+    }
+   },
+   "crudo": "tree bc9120380f4f6981d667654eb33e58a8ded180ea\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nEverything in"
+  },
+  {
+   "id": "edf65e1",
+   "padres": [
+    "9c5d9d4"
+   ],
+   "mensaje": "What not to upload",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "a3048d1",
+     "texto": "wifi-password.txt\n"
+    },
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "wifi-password.txt": {
+     "id": "5f8545d",
+     "texto": "tortilla1234\n"
+    }
+   },
+   "crudo": "tree be68a38ccfa070a768fff676163e2da3876bbdbf\nparent 9c5d9d4fc42b523b8ec9e11b748a38ae4034c4b2\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nWhat not to upload"
+  },
+  {
+   "id": "b086b40",
+   "padres": [
+    "edf65e1"
+   ],
+   "mensaje": "Take out the password",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "a3048d1",
+     "texto": "wifi-password.txt\n"
+    },
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree e2c87224e4bbda560917897f3adb3e139ab79a63\nparent edf65e1a5545098a6140de955032327d330576f1\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nTake out the password"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "edf65e1"
+   },
+   "mano": "main",
+   "en": "edf65e1",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "editar",
+   "archivo": "wifi-password.txt",
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "edf65e1"
+   },
+   "mano": "main",
+   "en": "edf65e1",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": " M wifi-password.txt",
+   "mal": false,
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "edf65e1"
+   },
+   "mano": "main",
+   "en": "edf65e1",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git rm --cached wifi-password.txt",
+   "sale": "rm 'wifi-password.txt'",
+   "mal": false,
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "edf65e1"
+   },
+   "mano": "main",
+   "en": "edf65e1",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"Take out the password\"",
+   "sale": "[main b086b40] Take out the password\n 1 file changed, 1 deletion(-)\n delete mode 100644 wifi-password.txt",
+   "mal": false,
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b086b40"
+   },
+   "mano": "main",
+   "en": "b086b40",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1",
+    "b086b40"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b086b40"
+   },
+   "mano": "main",
+   "en": "b086b40",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1",
+    "b086b40"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git show HEAD~1:wifi-password.txt",
+   "sale": "tortilla1234",
+   "mal": false,
+   "indice": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b086b40"
+   },
+   "mano": "main",
+   "en": "b086b40",
+   "commits": [
+    "9c5d9d4",
+    "edf65e1",
+    "b086b40"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "wifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "potato5678\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

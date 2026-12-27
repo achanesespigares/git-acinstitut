@@ -1,0 +1,4 @@
+"Lo que citaste<small>la " + esc(c) + "</small>" : v === "nada" ? "Nada<small>la página no existe</small>" : "Otra cosa<small>" + esc(v) + "</small>"⟹"What you cited<small>" + esc(c) + "</small>" : v === "nothing" ? "Nothing<small>the page doesn't exist</small>" : "Something else<small>" + esc(v) + "</small>"
+v === c ? "" : v === "nada" ? "nada" : "otra"⟹v === c ? "" : v === "nothing" ? "nada" : "otra"
+nada: "Ninguna"⟹nada: "None"
+"¿Con qué enlaces se sigue viendo lo que citaste?"⟹"Which links still show what you cited?"

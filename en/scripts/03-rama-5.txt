@@ -1,0 +1,15 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 3 potatoes | salt
+$ git add recipe.txt
+$ git commit -m "First recipe"
+> recipe.txt: 3 potatoes => 5 potatoes
+$ git commit -am "More potatoes"
+$ git switch -c onion
+> recipe.txt: +1 onion
+$ git commit -am "With onion"
+$ git switch main
+---
+$ git branch -d onion
+$ git branch -D onion
+$ git log --oneline --all
+$ git branch onion {with onion}

@@ -1,0 +1,7 @@
+{ que: "¿Qué es esto?", sirve: "¿Me sirve a mí?", empiezo: "¿Por dónde empiezo?", pregunto: "¿A quién pregunto?", usar: "¿Puedo usarlo y cambiarlo?" }⟹{ que: "What is this?", sirve: "Is it for me?", empiezo: "Where do I start?", pregunto: "Who do I ask?", usar: "Can I use it and change it?" }
+aria-label="Las preguntas de quien llega"⟹aria-label="The questions a newcomer has"
+<span>Lo que escribes</span>⟹<span>What you write</span>
+<span>Lo que se ve en GitHub</span>⟹<span>What you see on GitHub</span>
+aria-label="Archivos"⟹aria-label="Files"
+"Mira el trozo en verde. ¿Qué pregunta de quien llega contesta?"⟹"Look at the part in green. Which of the newcomer's questions does it answer?"
+Debajo de la lista de archivos, nada.⟹Below the list of files, nothing.

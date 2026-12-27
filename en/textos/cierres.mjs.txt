@@ -1,0 +1,10 @@
+aria-label="Qué cierres pones"⟹aria-label="Which locks you put on"
+>Comprobar</button>⟹>Check</button>
+title="Di tú qué va a conseguir antes de verlo">Predicción⟹title="Say what it will manage to do before you see it">Prediction
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+"**Dilo tú.** Con estos cierres, ¿qué conseguirá hacer? Toca cada cosa que creas que sí y pulsa «Comprobar»."⟹"**Your turn.** With these locks, what will it manage to do? Tap each thing you think it will and press “Check”."
+"Has quitado «" + C.cierres[ultimo].nombre + "»."⟹"You've taken off “" + C.cierres[ultimo].nombre + "”."
+"Creo que sí" : "Creo que no"⟹"I think so" : "I don't think so"
+"Lo hace" : "No puede<small>"⟹"It does it" : "It can't<small>"
+"Consigue " + malas + (malas === 1 ? " cosa que no querías." : " cosas que no querías.") : "Solo consigue lo que querías."⟹"It manages to do " + malas + (malas === 1 ? " thing you didn't want." : " things you didn't want.") : "It only manages to do what you wanted."
+"Justo." : "Has acertado " + bien + " de " + F.length + "."⟹"Exactly." : "You got " + bien + " of " + F.length + " right."

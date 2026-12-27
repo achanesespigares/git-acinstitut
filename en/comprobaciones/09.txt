@@ -1,0 +1,19 @@
+== 5 · la misma receta con las tres maneras, y cuántos commits enseña main
+Auto-merging recipe.txt
+merge:  a56d0ea · 5 commits · padres de la punta: 2
+Automatic merge went well; stopped before committing as requested
+squash: a56d0ea · 3 commits · padres de la punta: 1
+rebase: a56d0ea · 4 commits · padres de la punta: 1
+== 3 · main...rama: lo que ha hecho la rama desde que se separó, no lo que ha cambiado main
+tres puntos:
++half a bell pepper
+dos puntos:
+-6 eggs
++4 eggs
++half a bell pepper
+== ejercicio 7 · seguir en la rama después de un squash: main no sabe que ya tiene esos commits
+Automatic merge went well; stopped before committing as requested
+e0f68eb Just half
+2d2aa43 With bell pepper
+CONFLICT (content): Merge conflict in recipe.txt
+Automatic merge failed; fix conflicts and then commit the result.

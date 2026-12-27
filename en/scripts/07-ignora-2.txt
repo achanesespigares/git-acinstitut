@@ -1,0 +1,15 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 5 potatoes | salt
+> wifi-password.txt: = tortilla1234
+$ git add .
+$ git commit -m "Everything in"
+> .gitignore: = wifi-password.txt
+$ git add .gitignore
+$ git commit -m "What not to upload"
+---
+> wifi-password.txt: tortilla1234 => potato5678
+$ git status --short
+$ git rm --cached wifi-password.txt
+$ git commit -m "Take out the password"
+$ git status --short
+$ git show HEAD~1:wifi-password.txt

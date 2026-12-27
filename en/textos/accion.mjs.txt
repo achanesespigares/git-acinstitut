@@ -1,0 +1,13 @@
+{ bien: "Acaba bien", mal: "Falla", no: "No se llega a hacer" }⟹{ bien: "It succeeds", mal: "It fails", no: "It never gets done" }
+{ bien: "bien", mal: "falla", no: "no se hace" }⟹{ bien: "ok", mal: "failed", no: "not done" }
+"menos de 1 s"⟹"less than 1 s"
+aria-label="Qué caso"⟹aria-label="Which case"
+"El commit <code>" + E.commit + "</code> llega a <code>"⟹"Commit <code>" + E.commit + "</code> reaches <code>"
+"«" + esc(E.mensaje) + '»</small>⟹"“" + esc(E.mensaje) + '”</small>
+"Los ordenadores de GitHub" : "El ordenador de GitHub"⟹"GitHub's computers" : "GitHub's computer"
+ en total</i>⟹ in all</i>
+<h6>Lo que escribe</h6>⟹<h6>What it prints</h6>
+"¿Qué pasará con «" + P[k - 1].nombre + "»?"⟹"What will happen with “" + P[k - 1].nombre + "”?"
+"✕ Ha fallado" : todo ? "✓ Todo bien" : hecho ? "En marcha…" : "Se pone en marcha"⟹"✕ It failed" : todo ? "✓ All good" : hecho ? "Running…" : "Starting up"
+"Todavía nada."⟹"Nothing yet."
+"Nada: el paso anterior ha fallado." : "Nada que destacar."⟹"Nothing: the previous step failed." : "Nothing worth noting."

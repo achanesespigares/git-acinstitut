@@ -1,0 +1,17 @@
+n: "El nuestro"⟹n: "Ours"
+n: "Sin decir la rama"⟹n: "Without naming the branch"
+n: "Cada lunes"⟹n: "Every Monday"
+n: "Con un botón"⟹n: "With a button"
+"Ada envía un commit a `main`"⟹"Ada pushes a commit to `main`"
+"Bruno envía un commit a su rama `cebolla`, sin *pull request*", { push: "cebolla" }⟹"Bruno pushes a commit to his branch `onion`, with no *pull request*", { push: "onion" }
+"Bruno abre un *pull request* de `cebolla` a `main`"⟹"Bruno opens a *pull request* from `onion` to `main`"
+"Bruno envía otro commit a `cebolla`, con el *pull request* abierto", { push: "cebolla"⟹"Bruno pushes another commit to `onion`, with the *pull request* open", { push: "onion"
+"Ada pulsa «Merge pull request»"⟹"Ada clicks “Merge pull request”"
+"Es lunes, a las 7:37"⟹"It's Monday, 7:37 in the morning"
+"Ada pulsa «Run workflow»"⟹"Ada clicks “Run workflow”"
+"Alguien abre un *issue*"⟹"Somebody opens an *issue*"
+["No", "Sí", "Dos veces"]⟹["No", "Yes", "Twice"]
+aria-label="Qué dice el archivo"⟹aria-label="What the file says"
+>Verlas todas<⟹>See them all<
+"¿Arranca?"⟹"Does it start?"
+"En total, " + (t === 1 ? "una vez" : t + " veces")⟹"In all, " + (t === 1 ? "once" : t === 2 ? "twice" : t + " times")

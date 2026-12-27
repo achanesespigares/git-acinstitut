@@ -1,0 +1,91 @@
+== 5 · dos líneas seguidas también chocan
+CONFLICT (content): Merge conflict in recipe.txt
+Tortilla
+<<<<<<< HEAD
+6 eggs
+5 potatoes
+=======
+4 eggs
+3 potatoes
+>>>>>>> other
+salt
+== 5 · con una línea sin tocar en medio, no
+Merge made by the 'ort' strategy.
+Tortilla
+6 eggs
+milk
+3 potatoes
+salt
+== 8 · con la de antes a la vista
+Tortilla
+<<<<<<< HEAD
+6 eggs
+5 potatoes
+||||||| bf77f67
+4 eggs
+5 potatoes
+=======
+4 eggs
+3 potatoes
+>>>>>>> other
+salt
+== ej 1
+Auto-merging dinner.txt
+CONFLICT (content): Merge conflict in dinner.txt
+Automatic merge failed; fix conflicts and then commit the result.
+Christmas dinner
+<<<<<<< HEAD
+at 9
+=======
+at Ana's place
+>>>>>>> ana
+bring dessert
+== ej 2 · a archivos distintos
+Merge made by the 'ort' strategy.
+== ej 2 · b mismo archivo, líneas lejanas
+Merge made by the 'ort' strategy.
+== ej 2 · c la misma línea, el mismo cambio
+Merge made by the 'ort' strategy.
+== ej 2 · d la misma línea, cambios distintos
+CONFLICT (content): Merge conflict in f
+== ej 3 · Git deja guardar las marcas
+f:2: leftover conflict marker
+f:4: leftover conflict marker
+f:6: leftover conflict marker
+1
+<<<<<<< HEAD
+II
+=======
+two
+>>>>>>> other
+3
+2:<<<<<<< HEAD
+4:=======
+6:>>>>>>> other
+== ej 6 b · a medio unir, la historia no ha cambiado
+e72993b
+Auto-merging recipe.txt
+CONFLICT (content): Merge conflict in recipe.txt
+Automatic merge failed; fix conflicts and then commit the result.
+e72993b
+== ej 8 · uno borra y el another cambia
+CONFLICT (modify/delete): gazpacho.txt deleted in HEAD and modified in other.  Version other of gazpacho.txt left in tree.
+Automatic merge failed; fix conflicts and then commit the result.
+On branch main
+You have unmerged paths.
+  (fix conflicts and run "git merge --continue")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add/rm <file>..." as appropriate to mark resolution)
+	deleted by us:   gazpacho.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+== 8 · una foto no se puede mezclar
+warning: Cannot merge binary files: photo.png (HEAD vs. other)
+Auto-merging photo.png
+CONFLICT (content): Merge conflict in photo.png
+Automatic merge failed; fix conflicts and then commit the result.
+a-d
+a-c
+[main 330dff5] Merge branch 'other'

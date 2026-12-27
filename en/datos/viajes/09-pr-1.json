@@ -1,0 +1,651 @@
+{
+ "historia": "09-pr-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3dc8778",
+   "padres": [],
+   "mensaje": "First recipe",
+   "de": "Ada"
+  },
+  {
+   "id": "91980ee",
+   "padres": [
+    "3dc8778"
+   ],
+   "mensaje": "More potatoes",
+   "de": "Ada"
+  },
+  {
+   "id": "a691fd2",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "With bell pepper",
+   "de": "Bruno"
+  },
+  {
+   "id": "12ffca0",
+   "padres": [
+    "a691fd2"
+   ],
+   "mensaje": "Just half",
+   "de": "Bruno"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git switch -c pepper",
+   "sale": "Switched to a new branch 'pepper'",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "editar",
+   "quien": "bruno",
+   "archivo": "recipe.txt",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    },
+    "pendiente": true
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git commit -am \"With bell pepper\"",
+   "sale": "[pepper a691fd2] With bell pepper\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push -u origin pepper",
+   "sale": "To https://github.com/ada/tortilla.git\n * [new branch]      pepper -> pepper\nbranch 'pepper' set up to track 'origin/pepper'.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "a691fd2"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "web",
+   "texto": "Bruno opens pull request #1: “merge pepper into main”",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "a691fd2"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Open"
+   }
+  },
+  {
+   "tipo": "web",
+   "texto": "Ada reads it and asks for a change: “What about half a bell pepper?”",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "a691fd2"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Changes requested"
+   }
+  },
+  {
+   "tipo": "editar",
+   "quien": "bruno",
+   "archivo": "recipe.txt",
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "a691fd2"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": true
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Changes requested"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git commit -am \"Just half\"",
+   "sale": "[pepper 12ffca0] Just half\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "a691fd2"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "a691fd2"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Changes requested"
+   }
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push",
+   "sale": "To https://github.com/ada/tortilla.git\n   a691fd2..12ffca0  pepper -> pepper",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "91980ee"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "91980ee",
+     "pepper": "12ffca0"
+    },
+    "remotas": {
+     "origin/main": "91980ee",
+     "origin/pepper": "12ffca0"
+    },
+    "mano": "pepper",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "a691fd2",
+     "12ffca0"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\nhalf a bell pepper\n"
+    },
+    "pendiente": false
+   },
+   "pr": {
+    "n": 1,
+    "titulo": "With green pepper",
+    "estado": "Changes requested"
+   }
+  }
+ ]
+}

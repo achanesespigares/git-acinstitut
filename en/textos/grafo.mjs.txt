@@ -1,0 +1,26 @@
+{ commit: "Aparece un commit", nombre: "Aparece un nombre", mueve: "Un nombre cambia de sitio", borra: "Desaparece un nombre", etiqueta: "Se pone una etiqueta", mano: "Cambia el nombre que llevas en la mano", archivos: "Cambian los archivos de la carpeta", nada: "No cambia nada" }⟹{ commit: "A commit appears", nombre: "A name appears", mueve: "A name moves", borra: "A name disappears", etiqueta: "A tag is added", mano: "The name you're holding changes", archivos: "The files in the folder change", nada: "Nothing changes" }
+aria-label="Qué historia"⟹aria-label="Which history"
+aria-label="Paso anterior"⟹aria-label="Previous step"
+Paso ▶⟹Step ▶
+title="Di tú qué va a pasar antes de verlo">Predicción⟹title="Say what will happen before you see it">Prediction
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+aria-label="Qué va a pasar"⟹aria-label="What will happen"
+<span>La historia</span>⟹<span>The history</span>
+"sin rama"⟹"no branch"
+<span>La terminal</span>⟹<span>The terminal</span>
+<h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
+<span>Tu carpeta</span>⟹<span>Your folder</span>
+"El tiempo va hacia la derecha. En vino, el nombre que llevas en la mano." + (ETQ.length ? " En negro, las etiquetas." : "") + (P.some(p => p.sinNombre.length) ? " A trazos, un commit al que no llega ningún nombre." : "")⟹"Time runs to the right. In burgundy, the name you're holding." + (ETQ.length ? " In black, the tags." : "") + (P.some(p => p.sinNombre.length) ? " Dashed, a commit that no name leads to." : "")
+"Commit " + c.id + ", «" + c.mensaje + "»" + (c.padres.length ? ", detrás de " + c.padres.join(" y ") : "") + (m[c.id] ? ". Nombres: " + m[c.id].map(r => r + (r === p.mano ? " (en la mano)" : ""))⟹"Commit " + c.id + ", “" + c.mensaje + "”" + (c.padres.length ? ", after " + c.padres.join(" and ") : "") + (m[c.id] ? ". Names: " + m[c.id].map(r => r + (r === p.mano ? " (the one you're holding)" : ""))
+ES = "etiqueta "⟹ES = "tag "
+"**Dilo tú.** ¿Qué va a pasar con `" + s.orden + "`? Toca todo lo que creas y pulsa «Comprobar»."⟹"**Your turn.** What will `" + s.orden + "` do? Tap everything you think will happen and press “Check”."
+"«" + OPC[x] + "»"⟹"“" + OPC[x] + "”"
+"**Casi.** " + (falta.length ? "Faltaba " + f(falta) + ". " : "") + (sobra.length ? "Sobraba " + f(sobra) + ". " : "") : "**Justo.** "⟹"**Almost.** " + (falta.length ? "You missed " + f(falta) + ". " : "") + (sobra.length ? "Not this time: " + f(sobra) + ". " : "") : "**Exactly.** "
+"<em>✎ cambias " + esc(p.archivo) + " en el editor</em>"⟹"<em>✎ you change " + esc(p.archivo) + " in the editor</em>"
+Nada. En Git suele ser buena señal.⟹Nothing. In Git that's usually a good sign.
+>Vacía</span>⟹>Empty</span>
+"A medio unir: Git espera que decidas tú." : "Decidido. Falta el commit que une." : ve.pendiente ? "Has cambiado el archivo, pero la historia todavía no lo sabe." : "La historia lo tiene guardado."⟹"Half merged: Git is waiting for you to decide." : "Decided. All that's missing is the merge commit." : ve.pendiente ? "You've changed the file, but the history doesn't know yet." : "The history has it saved."
+"Paso " + (k + 1) + " de " + P.length⟹"Step " + (k + 1) + " of " + P.length
+"Comprobar"⟹"Check"
+Cargando el visualizador…⟹Loading the viewer…
+No se ha podido cargar el visualizador: ⟹The viewer could not be loaded: 

@@ -1,0 +1,5 @@
+[i, "La #" + i]⟹[i, "#" + i]
+nada: "Ninguna"⟹nada: "None"
+"¿Qué tarjetas cambian de columna?"⟹"Which cards change columns?"
+"Así empieza"⟹"How it starts"
+"Cerrado" : "Abierto"⟹"Closed" : "Open"

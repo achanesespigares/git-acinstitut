@@ -1,0 +1,16 @@
+$ git init -b main
+> check.py: @programs/check.py
+> recipe.txt: = Tortilla | 4 eggs | 5 potatoes | oil | salt
+$ git add .
+$ git commit -m "First recipe"
+$ git switch -c agent/oil
+> recipe.txt: oil => 200 ml of oil
+> check.py:         if line != "salt" and not line[:1].isdigit(): =>         if line not in ("salt", "oil") and not line[:1].isdigit():
+$ git commit -am "Fix the oil"
+$ git switch main
+---
+$ git diff --stat main...agent/oil
+$ git restore --source=agent/oil recipe.txt
+$ git commit -am "Say how much oil"
+$ git branch -d agent/oil
+$ git branch -D agent/oil

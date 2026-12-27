@@ -1,0 +1,9 @@
+$ git init -b main
+> recipe.txt: = Potato tortilla | Serves 4 | 4 eggs | 5 potatoes | 1 onion | oil | salt | Fry for 20 minutes | Cook 3 minutes per side
+$ git add recipe.txt
+$ git commit -m "Recipe"
+$ git switch -c six
+> recipe.txt: = Potato tortilla | Serves 6 | 6 eggs | 5 potatoes | 1 onion | 1 bell pepper | oil | Fry for 200 minutes | Cook 3 minutes per side
+$ git commit -am "For six, with bell pepper"
+---
+$ git diff main...six

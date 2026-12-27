@@ -1,0 +1,198 @@
+{
+ "archivo": ".github/workflows/check.yml",
+ "yaml": [
+  "name: Check the recipe",
+  "",
+  "on:",
+  "  push:",
+  "    branches: [main]",
+  "  pull_request:",
+  "",
+  "permissions:",
+  "  contents: read",
+  "",
+  "jobs:",
+  "  recipe:",
+  "    runs-on: ubuntu-latest",
+  "    steps:",
+  "      - uses: actions/checkout@v7",
+  "      - name: The amounts",
+  "        run: python3 check.py amounts",
+  "      - name: The links",
+  "        run: python3 check.py links"
+ ],
+ "ejecuciones": [
+  {
+   "quien": "Ada",
+   "hace": "pushes a commit to `main`",
+   "rama": "main",
+   "commit": "bcacf50",
+   "mensaje": "More potatoes",
+   "pasos": [
+    {
+     "trabajo": "recipe",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Files: .github README.md check.py photo.txt recipe.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The amounts",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "All good",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The links",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "bien",
+     "sale": "All good",
+     "codigo": 0
+    }
+   ],
+   "bien": true
+  },
+  {
+   "quien": "Bruno",
+   "hace": "opens *pull request* #2",
+   "rama": "onion",
+   "commit": "8e6587f",
+   "mensaje": "With onion",
+   "pasos": [
+    {
+     "trabajo": "recipe",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Files: .github README.md check.py photo.txt recipe.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The amounts",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "mal",
+     "sale": "recipe.txt, line 4: “onion” doesn't say how much",
+     "codigo": 1
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The links",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "no",
+     "sale": "",
+     "codigo": null
+    }
+   ],
+   "bien": false
+  },
+  {
+   "quien": "Bruno",
+   "hace": "fixes it and pushes another commit",
+   "rama": "onion",
+   "commit": "daaac81",
+   "mensaje": "Say how much onion",
+   "pasos": [
+    {
+     "trabajo": "recipe",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Files: .github README.md check.py photo.txt recipe.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The amounts",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "All good",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The links",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "bien",
+     "sale": "All good",
+     "codigo": 0
+    }
+   ],
+   "bien": true
+  },
+  {
+   "quien": "Ada",
+   "hace": "opens *pull request* #3",
+   "rama": "name",
+   "commit": "b210dab",
+   "mensaje": "Rename the photo file",
+   "pasos": [
+    {
+     "trabajo": "recipe",
+     "nombre": "actions/checkout@v7",
+     "lineas": [
+      15,
+      15
+     ],
+     "estado": "bien",
+     "sale": "Files: .github README.md check.py recipe.txt tortilla.txt",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The amounts",
+     "lineas": [
+      16,
+      17
+     ],
+     "estado": "bien",
+     "sale": "All good",
+     "codigo": 0
+    },
+    {
+     "trabajo": "recipe",
+     "nombre": "The links",
+     "lineas": [
+      18,
+      19
+     ],
+     "estado": "mal",
+     "sale": "README.md links to photo.txt, which doesn't exist",
+     "codigo": 1
+    }
+   ],
+   "bien": false
+  }
+ ]
+}

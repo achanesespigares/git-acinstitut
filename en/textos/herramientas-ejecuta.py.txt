@@ -1,0 +1,15 @@
+("Ada", "envía un commit a `main`", "main", "Más patatas", {"receta.txt": "Tortilla\n4 huevos\n5 patatas\nsal\n"})⟹("Ada", "pushes a commit to `main`", "main", "More potatoes", {"recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"})
+("Bruno", "abre el *pull request* #2", "cebolla", "Con cebolla", {"receta.txt": "Tortilla\n4 huevos\n5 patatas\ncebolla\nsal\n"})⟹("Bruno", "opens *pull request* #2", "onion", "With onion", {"recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nonion\nsalt\n"})
+("Bruno", "corrige y envía otro commit", "cebolla", "Dice cuánta cebolla", {"receta.txt": "Tortilla\n4 huevos\n5 patatas\n1 cebolla\nsal\n"})⟹("Bruno", "fixes it and pushes another commit", "onion", "Say how much onion", {"recipe.txt": "Tortilla\n4 eggs\n5 potatoes\n1 onion\nsalt\n"})
+("Ada", "abre el *pull request* #3", "nombre", "Cambia el nombre del archivo de la foto", {"foto.txt": None, "tortilla.txt": "(una foto)\n"})⟹("Ada", "opens *pull request* #3", "name", "Rename the photo file", {"photo.txt": None, "tortilla.txt": "(a photo)\n"})
+RAIZ / "programas/comprobar.yml"⟹RAIZ / "programs/check.yml"
+casa = d / "cocina"⟹casa = d / "kitchen"
+(casa / ".github/workflows/comprobar.yml")⟹(casa / ".github/workflows/check.yml")
+(casa / "comprueba.py").write_text((RAIZ / "programas/comprueba.py")⟹(casa / "check.py").write_text((RAIZ / "programs/check.py")
+(casa / "receta.txt").write_text("Tortilla\n4 huevos\n3 patatas\nsal\n")⟹(casa / "recipe.txt").write_text("Tortilla\n4 eggs\n3 potatoes\nsalt\n")
+"# Tortilla\n\n[La receta](receta.txt) y [la foto](foto.txt).\n"⟹"# Tortilla\n\n[The recipe](recipe.txt) and [the photo](photo.txt).\n"
+(casa / "foto.txt").write_text("(una foto)\n")⟹(casa / "photo.txt").write_text("(a photo)\n")
+"-qm", "Primera receta"⟹"-qm", "First recipe"
+"Archivos: " +⟹"Files: " +
+dict(archivo=".github/workflows/comprobar.yml"⟹dict(archivo=".github/workflows/check.yml"
+=HA CAMBIADO

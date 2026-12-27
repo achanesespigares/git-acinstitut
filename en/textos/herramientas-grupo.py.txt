@@ -1,0 +1,21 @@
+F("# Cuántas tortillas para la fiesta", "", "Vendrán 120 persnas y queremos que nadie se quede sin probarla.")⟹F("# How many tortillas for the party", "", "There will be 120 poeple coming and we want everyone to get a taste.")
+F("## Los datos", "", "Una tortilla de cinco patatas da para cuatro persnas.", "Hemos preguntado en clase quien repite.", "Repiten 30 de cada 100.")⟹F("## The data", "", "A five-potato tortilla is enough for four poeple.", "We have asked in class whose having seconds.", "Out of every 100, 30 have seconds.")
+"cuenta": F("## La cuenta", "", "120 + 30 = 150 raciones.", "150 / 4 = 37,5 tortillas.")⟹"cuenta": F("## The math", "", "120 + 30 = 150 servings.", "150 / 4 = 37.5 tortillas.")
+F("## La compra", "", "38 tortillas son 190 patatas.", "Tambien 152 huevos.", "El aceite, aparte.")⟹F("## The shopping", "", "38 tortillas take 190 potatoes.", "Allso 152 eggs.", "The oil, separately.")
+F("## En resumen", "", "Hacen falta 38 tortillas.")⟹F("## In short", "", "We need 38 tortillas.")
+c = d / "trabajo"⟹c = d / "project"
+(c / "trabajo.md").write_text⟹(c / "project.md").write_text
+"Empieza el trabajo"⟹"Start the project"
+"Añade los datos de la encuesta"⟹"Add the survey data"
+"Hace la cuenta"⟹"Do the math"
+"Añade la compra"⟹"Add the shopping"
+"Escribe el resumen"⟹"Write the summary"
+F("## La cuenta", "", "Repiten 30 de cada 100. De 120, son 36.", "120 + 36 = 156 raciones.", "156 / 4 = 39 tortillas."); guarda("Dani", 15, 18, "Corrige la cuenta: 30 de cada 100 no son 30")⟹F("## The math", "", "30 out of every 100 have seconds. Out of 120, that's 36.", "120 + 36 = 156 servings.", "156 / 4 = 39 tortillas."); guarda("Dani", 15, 18, "Fix the math: 30 out of every 100 isn't 30")
+cambia("compra", "38 tortillas son 190", "39 tortillas son 195")⟹cambia("compra", "38 tortillas take 190", "39 tortillas take 195")
+"Pone al día la compra y el resumen"⟹"Update the shopping and the summary"
+[("intro", "persnas", "personas", "Errata"), ("datos", "persnas", "personas", "Otra errata"), ("datos", "quien repite", "quién repite", "Tilde"), ("compra", "Tambien", "También", "Otra tilde"), ("intro", "Vendrán", "Vienen", "Mejor en presente"), ("datos", "Hemos preguntado", "Preguntamos", "Más corto"), ("datos", "Preguntamos en clase", "Preguntamos en las cuatro clases", "Concreta"), ("compra", "El aceite, aparte.", "El aceite va aparte.", "Falta el verbo"), ("final", "Hacen falta", "Se necesitan", "Cambia el verbo"), ("final", "Se necesitan", "Hacen falta", "Mejor como estaba")]⟹[("intro", "poeple", "people", "Typo"), ("datos", "poeple", "people", "Another typo"), ("datos", "whose having", "who's having", "Apostrophe"), ("compra", "Allso", "Also", "One more typo"), ("intro", "There will be 120 people coming", "120 people are coming", "Better in the present"), ("datos", "We have asked", "We asked", "Shorter"), ("datos", "We asked in class", "We asked all four classes", "More specific"), ("compra", "The oil, separately.", "The oil goes separately.", "Missing verb"), ("final", "We need", "We'll need", "Change the verb"), ("final", "We'll need", "We need", "Better the way it was")]
+F("## Historia de la tortilla", "") + [f"Párrafo {i} sobre la historia de la patata y del huevo." for i in range(1, 41)]; guarda("Bruno", 18, 23, "Añade la historia")⟹F("## History of the tortilla", "") + [f"Paragraph {i} on the history of the potato and the egg." for i in range(1, 41)]; guarda("Bruno", 18, 23, "Add the history")
+"Recorta la historia a tres párrafos"⟹"Cut the history down to three paragraphs"
+git("blame", "--line-porcelain", "trabajo.md")⟹git("blame", "--line-porcelain", "project.md")
+(c / "trabajo.md").read_text("utf-8")⟹(c / "project.md").read_text("utf-8")
+=HA CAMBIADO

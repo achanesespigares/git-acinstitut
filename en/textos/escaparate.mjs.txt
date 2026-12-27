@@ -1,0 +1,8 @@
+aria-label="Tus repositorios"⟹aria-label="Your repositories"
+<i>Sin descripción</i>⟹<i>No description</i>
+>Vaciar</button>⟹>Clear</button>
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+<span>Lo que se lleva quien entra</span>⟹<span>What a visitor comes away with</span>
+>No se sabe</span>⟹>No way to know</span>
+S.size + " de " + N + " sitios"⟹S.size + " of " + N + " spots"
+content:" · fijado"⟹content:" · pinned"

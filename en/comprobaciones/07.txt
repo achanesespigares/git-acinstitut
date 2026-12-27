@@ -1,0 +1,37 @@
+== 1 · marcar el README en GitHub cuando ya tienes historia: dos principios distintos
+To GITHUB
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'GITHUB'
+fatal: refusing to merge unrelated histories
+== 3 y ejercicio 3 · qué dejan pasar los patrones
+recipe.pdf: ignored
+syllabus.pdf: visible
+drafts/idea.txt: ignored
+notes/class.pdf: ignored
+recipe.txt: visible
+== 8 · por qué no me hace caso
+.gitignore:1:*.pdf	notes/class.pdf
+.gitignore:3:!syllabus.pdf	syllabus.pdf
+?? .gitignore
+?? recipe.txt
+?? syllabus.pdf
+!! drafts/
+!! notes/
+!! recipe.pdf
+== 4 · .gitignore no afecta a lo que ya está dentro, y no borra nada
+ M password.txt
+password.txt
+(nada)
+f811e7d Out
+532d061 In
+one
+   quien la recibe después: la clave está en la historia y no en la carpeta
+.git
+.gitignore
+one
+   y a quien ya la tenía, al traer el cambio se le borra de la carpeta
+password.txt
+(vacía)
+== ejercicio 7 · la excepción dentro de una carpeta ignorada
+con drafts/:  ?? .gitignore 
+con drafts/*: ?? .gitignore ?? drafts/good.txt 

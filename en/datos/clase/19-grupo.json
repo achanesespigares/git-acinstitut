@@ -1,0 +1,209 @@
+{
+ "personas": [
+  "Ada",
+  "Bruno",
+  "Carla",
+  "Dani"
+ ],
+ "medidas": {
+  "commits": {
+   "Ada": 7,
+   "Bruno": 1,
+   "Carla": 10,
+   "Dani": 1
+  },
+  "mas": {
+   "Ada": 27,
+   "Bruno": 43,
+   "Carla": 10,
+   "Dani": 3
+  },
+  "quedan": {
+   "Ada": 16,
+   "Bruno": 6,
+   "Carla": 6,
+   "Dani": 3
+  },
+  "dias": {
+   "Ada": 7,
+   "Bruno": 1,
+   "Carla": 1,
+   "Dani": 1
+  }
+ },
+ "commits": [
+  {
+   "id": "d7b88b0",
+   "quien": "Ada",
+   "dia": 2,
+   "hora": 17,
+   "mensaje": "Start the project",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "15e5d5a",
+   "quien": "Ada",
+   "dia": 4,
+   "hora": 18,
+   "mensaje": "Add the survey data",
+   "mas": 6,
+   "con": "Dani"
+  },
+  {
+   "id": "1d09a10",
+   "quien": "Ada",
+   "dia": 8,
+   "hora": 17,
+   "mensaje": "Do the math",
+   "mas": 5,
+   "con": ""
+  },
+  {
+   "id": "1a2e6a8",
+   "quien": "Ada",
+   "dia": 9,
+   "hora": 17,
+   "mensaje": "Add the shopping",
+   "mas": 6,
+   "con": ""
+  },
+  {
+   "id": "74d1eb1",
+   "quien": "Ada",
+   "dia": 11,
+   "hora": 17,
+   "mensaje": "Write the summary",
+   "mas": 4,
+   "con": ""
+  },
+  {
+   "id": "c14db2a",
+   "quien": "Dani",
+   "dia": 15,
+   "hora": 18,
+   "mensaje": "Fix the math: 30 out of every 100 isn't 30",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "1b6e2ed",
+   "quien": "Ada",
+   "dia": 16,
+   "hora": 17,
+   "mensaje": "Update the shopping and the summary",
+   "mas": 3,
+   "con": ""
+  },
+  {
+   "id": "e5c5c3b",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Typo",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "54edd1d",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Another typo",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "de7fcdb",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Apostrophe",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "fd9835e",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "One more typo",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "c0edb1e",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Better in the present",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "6be8518",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Shorter",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "48a86a3",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "More specific",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "465215d",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Missing verb",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "267d96e",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Change the verb",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "67c0f1e",
+   "quien": "Carla",
+   "dia": 17,
+   "hora": 19,
+   "mensaje": "Better the way it was",
+   "mas": 1,
+   "con": ""
+  },
+  {
+   "id": "aaf601d",
+   "quien": "Bruno",
+   "dia": 18,
+   "hora": 23,
+   "mensaje": "Add the history",
+   "mas": 43,
+   "con": ""
+  },
+  {
+   "id": "0331d94",
+   "quien": "Ada",
+   "dia": 19,
+   "hora": 8,
+   "mensaje": "Cut the history down to three paragraphs",
+   "mas": 0,
+   "con": ""
+  }
+ ],
+ "final": "# How many tortillas for the party\n\n120 people are coming and we want everyone to get a taste.\n\n## The data\n\nA five-potato tortilla is enough for four people.\nWe asked all four classes who's having seconds.\nOut of every 100, 30 have seconds.\n\n## The math\n\n30 out of every 100 have seconds. Out of 120, that's 36.\n120 + 36 = 156 servings.\n156 / 4 = 39 tortillas.\n\n## The shopping\n\n39 tortillas take 195 potatoes.\nAlso 156 eggs.\nThe oil goes separately.\n\n## History of the tortilla\n\nParagraph 1 on the history of the potato and the egg.\nParagraph 2 on the history of the potato and the egg.\nParagraph 3 on the history of the potato and the egg.\n\n## In short\n\nWe need 39 tortillas.\n",
+ "shortlog": "    10\tCarla\n     7\tAda\n     1\tBruno\n     1\tDani\n"
+}

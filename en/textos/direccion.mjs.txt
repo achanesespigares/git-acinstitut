@@ -1,0 +1,7 @@
+["foto.jpg", "/foto.jpg",⟹["photo.jpg", "/photo.jpg",
+<label>Tu usuario<⟹<label>Your username<
+<label>El repositorio<⟹<label>The repository<
+<label>Dominio propio, si tienes<⟹<label>Your own domain, if you have one<
+placeholder="ninguno"⟹placeholder="none"
+<span>En la página pone</span><span>El navegador va a</span>⟹<span>The page says</span><span>The browser goes to</span>
+"Otra web" : bien ? "La encuentra" : "No está ahí"⟹"Another site" : bien ? "Finds it" : "It's not there"

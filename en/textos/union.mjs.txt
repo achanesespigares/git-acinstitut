@@ -1,0 +1,11 @@
+(f.antes === null ? "Antes no estaba. Solo la ha puesto `" + r + "`" : f.res === null ? "Antes estaba. Solo la ha quitado `" + r + "`" : "Antes, «" + f.antes + "». Solo la ha cambiado `" + r + "`") + ", así que **gana su cambio**" + (f.res === null ? ": la línea se va." : ": «" + f.res + "».")⟹(f.antes === null ? "It wasn't there before. Only `" + r + "` added it" : f.res === null ? "It was there before. Only `" + r + "` removed it" : "Before, “" + f.antes + "”. Only `" + r + "` changed it") + ", so **its change wins**" + (f.res === null ? ": the line goes." : ": “" + f.res + "”.")
+{ nadie: "Se queda como estaba", una: "Gana el cambio de " + u, otra: "Gana el cambio de " + o, igual: "Los dos dicen lo mismo", choca: "Git no puede decidir" }⟹{ nadie: "It stays as it was", una: "The change from " + u + " wins", otra: "The change from " + o + " wins", igual: "Both say the same", choca: "Git can't decide" }
+"Tres listas. La primera es la del último commit que comparten las dos ramas. Avanza línea a línea y decide con ella delante."⟹"Three lists. The first is the one from the last commit the two branches share. Go line by line and decide with it in front of you."
+"Nadie ha tocado esta línea. Se queda."⟹"Nobody has touched this line. It stays."
+"Los dos han hecho el mismo cambio. No hay nada que decidir."⟹"Both made the same change. There's nothing to decide."
+"Han cambiado los dos, y cada uno dice una cosa. **Git no puede saber cuál quieres, y pregunta.**"⟹"Both changed it, and each says something different. **Git can't know which one you want, so it asks.**"
+"Mira la línea marcada. ¿Qué hace Git con ella?"⟹"Look at the highlighted line. What does Git do with it?"
+>Antes</span>⟹>Before</span>
+>Unido</span>⟹>Merged</span>
+"(no estaba)"⟹"(not there)"
+"¿?"⟹"?"

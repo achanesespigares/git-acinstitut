@@ -1,0 +1,8 @@
+{ archivos: "Tu carpeta", indice: "Lo preparado", historia: "El último commit" }⟹{ archivos: "Your folder", indice: "What's staged", historia: "The last commit" }
+aria-label="Qué orden"⟹aria-label="Which command"
+En verde, lo que no está en la zona de su derecha.⟹In green, what is not in the area to its right.
+<span>La terminal</span>⟹<span>The terminal</span>
+<h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
+"Ninguna: solo mira"⟹"None: it only looks"
+"¿En qué zonas cambia algo con `" + P[k].orden + "`? Toca todas las que creas."⟹"In which areas does `" + P[k].orden + "` change something? Tap every one you think does."
+>Vacío</span>⟹>Empty</span>

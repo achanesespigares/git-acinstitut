@@ -1,0 +1,14 @@
+{ ah: "La historia de Ada", ac: "La carpeta de Ada", g: "GitHub", bh: "La historia de Bruno", bc: "La carpeta de Bruno", nada: "En ningún sitio" }⟹{ ah: "Ada's history", ac: "Ada's folder", g: "GitHub", bh: "Bruno's history", bc: "Bruno's folder", nada: "Nowhere" }
+"<em>✎ cambia " + esc(p.archivo) + "</em>"⟹"<em>✎ changes " + esc(p.archivo) + "</em>"
+El tiempo va hacia abajo. Un círculo a trazos: ese sitio no tiene ese commit. En verde, lo que acaba de llegar.⟹Time runs downward. A dashed circle: that place does not have that commit. In green, what has just arrived.
+<span>La terminal</span>⟹<span>The terminal</span>
+<h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
+"¿Dónde cambia algo cuando " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " escribe `" + P[k].orden + "`") + "? Toca todos los sitios que creas."⟹"Where does something change when " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " types `" + P[k].orden + "`") + "? Tap every place you think does."
+p.pr.estado === "Unido"⟹p.pr.estado === "Merged"
+["receta.txt"]⟹["recipe.txt"]
+"Lo que enseña la web" : "Su carpeta"⟹"What the site shows" : "Their folder"
+<p>Todavía no tiene copia.</p>⟹<p>No copy yet.</p>
+<p>Nada: está vacío.</p>⟹<p>Nothing: it's empty.</p>
+"sin commits"⟹"no commits"
+Nada. En Git suele ser buena señal.⟹Nothing. In Git that's usually a good sign.
+"Esto pasa en la web, no en la terminal."⟹"This happens on the website, not in the terminal."

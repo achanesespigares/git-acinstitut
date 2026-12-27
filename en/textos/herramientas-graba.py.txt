@@ -1,0 +1,5 @@
+# graba.py · lo único que ve el lector es lo que contesta Git; la carpeta se llama «kitchen» porque sale en algún mensaje.
+/ "cocina"⟹/ "kitchen"
+={f.name}: falla lo previo
+=HA CAMBIADO
+=· grabado con

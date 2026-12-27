@@ -1,0 +1,6 @@
+{ commits: "Commits", mas: "Líneas escritas", quedan: "Líneas que quedan", dias: "Días", leer: "Leer los commits" }⟹{ commits: "Commits", mas: "Lines written", quedan: "Lines that remain", dias: "Days", leer: "Read the commits" }
+aria-label="Qué se mide"⟹aria-label="What is measured"
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+<span>el mismo trabajo</span>⟹<span>the same project</span>
+"<li><span>día " + c.dia⟹"<li><span>day " + c.dia
+<em>· con ⟹<em>· with 

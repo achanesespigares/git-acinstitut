@@ -1,0 +1,11 @@
+Que pruebe Git ▶⟹Let Git try ▶
+>Empezar otra vez<⟹>Start again<
+title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
+aria-label="Los commits, del más antiguo al más nuevo"⟹aria-label="The commits, from oldest to newest"
+", pasa" : ", falla" : sabe ? ", ya no hace falta probarlo" : ", sin probar"⟹", passes" : ", fails" : sabe ? ", no need to test it anymore" : ", not tested"
+"Antes del 1 iba bien. En el 16 falla: `" + L[N - 1].sale + "`. **Toca un número para probarlo.**" : "El " + (u + 1) + ", «" + L[u].mensaje + "», " + (L[u].pasa ? "pasa. Los de antes también pasaban, así que **no hace falta mirarlos**." : "falla: `" + L[u].sale + "`. El fallo está ahí o antes.")⟹"Before number 1 it was fine. At number 16 it fails: `" + L[N - 1].sale + "`. **Tap a number to test it.**" : "Number " + (u + 1) + ", “" + L[u].mensaje + "”, " + (L[u].pasa ? "passes. The earlier ones passed too, so **there's no need to look at them**." : "fails: `" + L[u].sale + "`. The problem is there or earlier.")
+"**Es el " + (b + 1) + ": «" + L[b].mensaje + "».** " + (git ? "Git lo ha encontrado con " : "Lo has encontrado con ") + n + (n === 1 ? " prueba" : " pruebas") + ". "⟹"**It's number " + (b + 1) + ": “" + L[b].mensaje + "”.** " + (git ? "Git found it with " : "You found it with ") + n + (n === 1 ? " test" : " tests") + ". "
+"Este es el camino de `git bisect run`: el " + G.map(i => i + 1).join(", el ") + "."⟹"This is the path `git bisect run` took: " + G.map(i => i + 1).join(", ") + "."
+"Git lo encuentra con " + G.length + ". Mira cómo." : n < G.length ? "Has tenido suerte. Partiendo por la mitad nunca hacen falta más de " + G.length + "." : "Las mismas que Git."⟹"Git finds it with " + G.length + ". See how." : n < G.length ? "You got lucky. By halving, you never need more than " + G.length + "." : "As many as Git."
+" Quedan **" + (b - a) + "** sospechosos."⟹" **" + (b - a) + "** suspects left."
+n + (n === 1 ? " prueba" : " pruebas"); q(⟹n + (n === 1 ? " test" : " tests"); q(

@@ -1,0 +1,225 @@
+{
+ "historia": "08-viaja-4",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "3dc8778",
+   "padres": [],
+   "mensaje": "First recipe",
+   "de": "Ada"
+  },
+  {
+   "id": "91980ee",
+   "padres": [
+    "3dc8778"
+   ],
+   "mensaje": "More potatoes",
+   "de": "Ada"
+  },
+  {
+   "id": "e68bdd8",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "More eggs",
+   "de": "Ada"
+  },
+  {
+   "id": "6ebada1",
+   "padres": [
+    "91980ee"
+   ],
+   "mensaje": "With onion",
+   "de": "Bruno"
+  },
+  {
+   "id": "a05c5a8",
+   "padres": [
+    "e68bdd8"
+   ],
+   "mensaje": "With onion",
+   "de": "Bruno"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "6ebada1"
+    },
+    "remotas": {
+     "origin/main": "91980ee"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "6ebada1"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git pull --rebase",
+   "sale": "From https://github.com/ada/tortilla\n   91980ee..e68bdd8  main       -> origin/main\nRebasing (1/1)\nSuccessfully rebased and updated refs/heads/main.",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "a05c5a8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8",
+     "a05c5a8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  },
+  {
+   "tipo": "orden",
+   "quien": "bruno",
+   "orden": "git push",
+   "sale": "To https://github.com/ada/tortilla.git\n   e68bdd8..a05c5a8  main -> main",
+   "mal": false,
+   "ada": {
+    "ramas": {
+     "main": "e68bdd8"
+    },
+    "remotas": {
+     "origin/main": "e68bdd8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    },
+    "pendiente": false
+   },
+   "github": {
+    "ramas": {
+     "main": "a05c5a8"
+    },
+    "remotas": {},
+    "mano": null,
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8",
+     "a05c5a8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "bruno": {
+    "ramas": {
+     "main": "a05c5a8"
+    },
+    "remotas": {
+     "origin/main": "a05c5a8"
+    },
+    "mano": "main",
+    "commits": [
+     "3dc8778",
+     "91980ee",
+     "e68bdd8",
+     "a05c5a8"
+    ],
+    "archivos": {
+     "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    },
+    "pendiente": false
+   },
+   "pr": null
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "historia": "05-choque-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "c265949",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "With onion",
+   "rama": "onion",
+   "archivos": {
+    "recipe.txt": {
+     "id": "07855ab",
+     "texto": "Tortilla\n4 eggs\n3 potatoes and 1 onion\nsalt\n"
+    }
+   },
+   "crudo": "tree c790c90bafd0e66104c5df0c7ccf6b423c3c8f05\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nWith onion"
+  },
+  {
+   "id": "1cb1364",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "Six potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "e434dab",
+     "texto": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 1bbf02a97abde03f5f17a77efa6a1289b8782a98\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nSix potatoes"
+  },
+  {
+   "id": "b4c855b",
+   "padres": [
+    "1cb1364",
+    "c265949"
+   ],
+   "mensaje": "Merge branch 'onion'",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "78acf0e",
+     "texto": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+    }
+   },
+   "crudo": "tree e259e6213b2c71fc2a44ff3060d79236c1f95c41\nparent 1cb1364783a594ce48e78858646637dd31cba21a\nparent c26594928e5d2b7a58d350662223d1c5690876d2\nauthor Ada <ada@example.com> 1799640000 +0100\ncommitter Ada <ada@example.com> 1799640000 +0100\n\nMerge branch 'onion'\n\n# Conflicts:\n#\trecipe.txt"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "1cb1364",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "1cb1364",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git merge onion",
+   "sale": "Auto-merging recipe.txt\nCONFLICT (content): Merge conflict in recipe.txt\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "mal": true,
+   "indice": {},
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "chocan": [
+    "recipe.txt"
+   ],
+   "uniendo": true,
+   "ramas": {
+    "main": "1cb1364",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "1cb1364",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n<<<<<<< HEAD\n6 potatoes\n=======\n3 potatoes and 1 onion\n>>>>>>> onion\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status",
+   "sale": "On branch main\nYou have unmerged paths.\n  (fix conflicts and run \"git merge --continue\")\n  (use \"git merge --abort\" to abort the merge)\n\nUnmerged paths:\n  (use \"git add <file>...\" to mark resolution)\n\tboth modified:   recipe.txt\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")",
+   "mal": false,
+   "indice": {},
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "chocan": [
+    "recipe.txt"
+   ],
+   "uniendo": true,
+   "ramas": {
+    "main": "1cb1364",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "1cb1364",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n<<<<<<< HEAD\n6 potatoes\n=======\n3 potatoes and 1 onion\n>>>>>>> onion\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "editar",
+   "archivo": "recipe.txt",
+   "indice": {},
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "chocan": [
+    "recipe.txt"
+   ],
+   "uniendo": true,
+   "ramas": {
+    "main": "1cb1364",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "1cb1364",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add recipe.txt",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n6 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": true,
+   "ramas": {
+    "main": "1cb1364",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "1cb1364",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit --no-edit",
+   "sale": "[main b4c855b] Merge branch 'onion'",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b4c855b",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "b4c855b",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364",
+    "b4c855b"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --graph",
+   "sale": "*   b4c855b (HEAD -> main) Merge branch 'onion'\n|\\  \n| * c265949 (onion) With onion\n* | 1cb1364 Six potatoes\n|/  \n* 187d2ec More potatoes\n* c7db921 First recipe",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b4c855b",
+    "onion": "c265949"
+   },
+   "mano": "main",
+   "en": "b4c855b",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "c265949",
+    "1cb1364",
+    "b4c855b"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n4 eggs\n4 potatoes and 1 onion\nsalt\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

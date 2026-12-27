@@ -1,0 +1,304 @@
+{
+ "historia": "15-carpeta",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "8dd6c6b",
+   "padres": [],
+   "mensaje": "First recipe"
+  },
+  {
+   "id": "0d57bd8",
+   "padres": [
+    "8dd6c6b"
+   ],
+   "mensaje": "Say how much oil"
+  },
+  {
+   "id": "399534a",
+   "padres": [
+    "8dd6c6b"
+   ],
+   "mensaje": "Two more eggs"
+  },
+  {
+   "id": "1177969",
+   "padres": [
+    "399534a",
+    "0d57bd8"
+   ],
+   "mensaje": "Merge branch 'agent/oil'"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b"
+   ]
+  },
+  {
+   "tipo": "editar",
+   "quien": "tu",
+   "archivo": "recipe.txt",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    }
+   },
+   "ramas": {
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git worktree add ../agent -b agent/oil",
+   "sale": "Preparing worktree (new branch 'agent/oil')\nHEAD is now at 8dd6c6b First recipe",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "8dd6c6b",
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b"
+   ]
+  },
+  {
+   "tipo": "editar",
+   "quien": "agente",
+   "archivo": "recipe.txt",
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": true
+    }
+   },
+   "ramas": {
+    "agent/oil": "8dd6c6b",
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "agente",
+   "orden": "git commit -am \"Say how much oil\"",
+   "sale": "[agent/oil 0d57bd8] Say how much oil\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git log --oneline --all",
+   "sale": "0d57bd8 (agent/oil) Say how much oil\n8dd6c6b (HEAD -> main) First recipe",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git diff main agent/oil",
+   "sale": "diff --git a/recipe.txt b/recipe.txt\nindex bfbf77e..56fc0f0 100644\n--- a/recipe.txt\n+++ b/recipe.txt\n@@ -1,5 +1,5 @@\n Tortilla\n 4 eggs\n 5 potatoes\n-oil\n+200 ml of oil\n salt",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": true
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "8dd6c6b"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git commit -am \"Two more eggs\"",
+   "sale": "[main 399534a] Two more eggs\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\noil\nsalt\n",
+     "pendiente": false
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "399534a"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8",
+    "399534a"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git merge agent/oil",
+   "sale": "Auto-merging recipe.txt\nMerge made by the 'ort' strategy.\n recipe.txt | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    },
+    "agente": {
+     "rama": "agent/oil",
+     "archivo": "Tortilla\n4 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "1177969"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8",
+    "399534a",
+    "1177969"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git worktree remove ../agent",
+   "sale": "",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "agent/oil": "0d57bd8",
+    "main": "1177969"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8",
+    "399534a",
+    "1177969"
+   ]
+  },
+  {
+   "tipo": "orden",
+   "quien": "tu",
+   "orden": "git branch -d agent/oil",
+   "sale": "Deleted branch agent/oil (was 0d57bd8).",
+   "mal": false,
+   "carpetas": {
+    "tu": {
+     "rama": "main",
+     "archivo": "Tortilla\n6 eggs\n5 potatoes\n200 ml of oil\nsalt\n",
+     "pendiente": false
+    }
+   },
+   "ramas": {
+    "main": "1177969"
+   },
+   "commits": [
+    "8dd6c6b",
+    "0d57bd8",
+    "399534a",
+    "1177969"
+   ]
+  }
+ ]
+}

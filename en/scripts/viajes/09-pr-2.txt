@@ -1,0 +1,24 @@
+ada$ git init -q -b main
+ada> recipe.txt: = Tortilla | 4 eggs | 3 potatoes | salt
+ada$ git add recipe.txt
+ada$ git commit -m "First recipe"
+ada> recipe.txt: 3 potatoes => 5 potatoes
+ada$ git commit -am "More potatoes"
+ada$ git remote add origin https://github.com/ada/tortilla.git
+ada$ git push -u origin main
+bruno$ git clone https://github.com/ada/tortilla.git
+bruno$ git switch -c pepper
+bruno> recipe.txt: +1 bell pepper
+bruno$ git commit -am "With bell pepper"
+bruno> recipe.txt: 1 bell pepper => half a bell pepper
+bruno$ git commit -am "Just half"
+bruno$ git push -u origin pepper
+pr: 1 | With green pepper | Approved
+---
+web: Ada clicks “Merge pull request” || git merge --no-ff -m "Merge pull request #1 from ada/pepper" origin/pepper || git push -q origin main
+pr: 1 | With green pepper | Merged
+web: Ada clicks “Delete branch” || git push -q origin --delete pepper
+ada$ git pull
+bruno$ git switch main
+bruno$ git pull --prune
+bruno$ git branch -d pepper

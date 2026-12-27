@@ -1,0 +1,205 @@
+{
+ "historia": "04-unir-2",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "c7db921",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "a3a1cd5",
+     "texto": "Tortilla\n4 eggs\n3 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 2b6bbf5babf205ac4d38a4099825697b36097204\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "187d2ec",
+   "padres": [
+    "c7db921"
+   ],
+   "mensaje": "More potatoes",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nparent c7db92155cb5685b5387dd7bd22eba585d2d173f\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nMore potatoes"
+  },
+  {
+   "id": "4369e42",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "With onion",
+   "rama": "onion",
+   "archivos": {
+    "recipe.txt": {
+     "id": "83a95b0",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n1 onion\n"
+    }
+   },
+   "crudo": "tree c02a6eee0357522022304e042bc37455be19f865\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799632800 +0100\ncommitter Ada <ada@example.com> 1799632800 +0100\n\nWith onion"
+  },
+  {
+   "id": "830acb4",
+   "padres": [
+    "187d2ec"
+   ],
+   "mensaje": "More eggs",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "722761a",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree 42ee691cf78798f55b4815a6d35c3a282c6bc126\nparent 187d2ec58a55b5a5d78bf0f3f6d47697352d0479\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMore eggs"
+  },
+  {
+   "id": "2d83704",
+   "padres": [
+    "830acb4",
+    "4369e42"
+   ],
+   "mensaje": "Merge branch 'onion'",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "cb5768b",
+     "texto": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+    }
+   },
+   "crudo": "tree 1359346721af19e62cd498dfc5be5acd9d51f0f5\nparent 830acb4aa446da311c7b10bbaf73259281b7510a\nparent 4369e426d421ce4e83f1f41acd70bae3f669253a\nauthor Ada <ada@example.com> 1799636400 +0100\ncommitter Ada <ada@example.com> 1799636400 +0100\n\nMerge branch 'onion'"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "830acb4",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "830acb4",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42",
+    "830acb4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git merge --no-edit onion",
+   "sale": "Auto-merging recipe.txt\nMerge made by the 'ort' strategy.\n recipe.txt | 1 +\n 1 file changed, 1 insertion(+)",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2d83704",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "2d83704",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42",
+    "830acb4",
+    "2d83704"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git log --oneline --graph",
+   "sale": "*   2d83704 (HEAD -> main) Merge branch 'onion'\n|\\  \n| * 4369e42 (onion) With onion\n* | 830acb4 More eggs\n|/  \n* 187d2ec More potatoes\n* c7db921 First recipe",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2d83704",
+    "onion": "4369e42"
+   },
+   "mano": "main",
+   "en": "2d83704",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42",
+    "830acb4",
+    "2d83704"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "pendiente": false
+  },
+  {
+   "tipo": "orden",
+   "orden": "git branch -d onion",
+   "sale": "Deleted branch onion (was 4369e42).",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "2d83704"
+   },
+   "mano": "main",
+   "en": "2d83704",
+   "commits": [
+    "c7db921",
+    "187d2ec",
+    "4369e42",
+    "830acb4",
+    "2d83704"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "recipe.txt": "Tortilla\n6 eggs\n5 potatoes\nsalt\n1 onion\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{ tu: "Tú", agente: "El agente" }⟹{ tu: "You", agente: "The agent" }
+"cambia " + esc(p.archivo) + " en el editor"⟹(p.quien === "tu" ? "change " : "changes ") + esc(p.archivo) + " in the editor"
+<h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
+"Tu carpeta" : "La del agente"⟹"Your folder" : "The agent's"
+<span>La historia, una para las dos</span>⟹<span>The history, one for both</span>
+"Unir")⟹"Merge")
+{ tu: "Los archivos de tu carpeta", agente: "Los archivos de la del agente", commit: "Aparece un commit", nada: "Nada de eso" }⟹{ tu: "The files in your folder", agente: "The files in the agent's folder", commit: "A commit appears", nada: "None of that" }
+"¿Qué cambia con `" + P[k].orden + "`?"⟹"What does `" + P[k].orden + "` change?"
+"Así empieza"⟹"How it starts"
+>No existe.</span>⟹>It does not exist.</span>
+"Hay un cambio sin guardar." : "Todo guardado en la historia."⟹"There's a change that isn't saved." : "Everything is saved in the history."
+r + " está en «" + D.commits.find(c => c.id === h).mensaje + "»"⟹r + " is at “" + D.commits.find(c => c.id === h).mensaje + "”"

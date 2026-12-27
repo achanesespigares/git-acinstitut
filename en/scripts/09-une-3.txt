@@ -1,0 +1,15 @@
+$ git init -b main
+> recipe.txt: = Tortilla | 4 eggs | 5 potatoes | salt
+$ git add recipe.txt
+$ git commit -m "Recipe"
+$ git switch -c pepper
+> recipe.txt: +1 bell pepper
+$ git commit -am "With bell pepper"
+> recipe.txt: 1 bell pepper => half a bell pepper
+$ git commit -am "Just half"
+$ git switch main
+> recipe.txt: 4 eggs => 6 eggs
+$ git commit -am "More eggs"
+---
+$ git cherry-pick main..pepper
+$ git branch -d pepper

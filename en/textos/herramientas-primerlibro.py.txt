@@ -1,0 +1,15 @@
+"# Recetas de casa\n\nLas que hacemos los domingos.\n"⟹"# Home recipes\n\nThe ones we make on Sundays.\n"
+"# Tortilla\n\nCuatro huevos, cinco patatas y sal.\n"⟹"# Tortilla\n\nFour eggs, five potatoes and salt.\n"
+"# Croquetas\n\nLas de la abuela. Salen treinta.\n"⟹"# Croquettes\n\nGrandma's. Makes thirty.\n"
+:::{note} Antes de empezar⟹:::{note} Before you start
+Para cuatro personas. La sal, al final.⟹Serves four. The salt goes in last.
+Para $n$ personas hacen falta $\\frac{5n}{4}$ patatas.⟹For $n$ people you need $\\frac{5n}{4}$ potatoes.
+| Qué | Cuánto |⟹| What | How much |
+| huevos | 4 |⟹| eggs | 4 |
+| patatas | 5 |⟹| potatoes | 5 |
+Recién hecha.⟹Fresh from the pan.
+"version: 1\nproject:\n  title: Recetas de casa\n" + extra + "  toc:\n    - file: index.md\n    - file: tortilla.md\n    - file: croquetas.md\nsite:\n  template: book-theme\n  options:\n    logo_text: Recetas de casa\n"⟹"version: 1\nproject:\n  title: Home recipes\n" + extra + "  toc:\n    - file: index.md\n    - file: tortilla.md\n    - file: croquettes.md\nsite:\n  template: book-theme\n  options:\n    logo_text: Home recipes\n"
+("croquetas.md", CROQUETAS,⟹("croquettes.md", CROQUETAS,
+/ "recetas"; c.mkdir()⟹/ "recipes"; c.mkdir()
+"\nEmpieza por la [tortilla](tortila.md).\n"⟹"\nStart with the [tortilla](tortila.md).\n"
+b = p.chromium.launch(channel="chrome")⟹b = p.chromium.launch()

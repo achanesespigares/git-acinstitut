@@ -1,0 +1,217 @@
+{
+ "historia": "07-ignora-1",
+ "git": "2.98.0",
+ "commits": [
+  {
+   "id": "b2cf7c4",
+   "padres": [],
+   "mensaje": "First recipe",
+   "rama": "main",
+   "archivos": {
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree fcaf1d1d824e5721c2c94ebcccbdaa9c47e7de2b\nauthor Ada <ada@example.com> 1799625600 +0100\ncommitter Ada <ada@example.com> 1799625600 +0100\n\nFirst recipe"
+  },
+  {
+   "id": "75c6777",
+   "padres": [
+    "b2cf7c4"
+   ],
+   "mensaje": "What not to upload",
+   "rama": "main",
+   "archivos": {
+    ".gitignore": {
+     "id": "ebf8ced",
+     "texto": "*.tmp\nwifi-password.txt\n"
+    },
+    "recipe.txt": {
+     "id": "5e02424",
+     "texto": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+    }
+   },
+   "crudo": "tree a8d9d8a40b61bfc528b6a1ade401e998cd84f3e2\nparent b2cf7c486807e16a21bf207fcf54238553376818\nauthor Ada <ada@example.com> 1799629200 +0100\ncommitter Ada <ada@example.com> 1799629200 +0100\n\nWhat not to upload"
+  }
+ ],
+ "pasos": [
+  {
+   "tipo": "inicio",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b2cf7c4"
+   },
+   "mano": "main",
+   "en": "b2cf7c4",
+   "commits": [
+    "b2cf7c4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "?? draft.tmp\n?? wifi-password.txt",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b2cf7c4"
+   },
+   "mano": "main",
+   "en": "b2cf7c4",
+   "commits": [
+    "b2cf7c4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "editar",
+   "archivo": ".gitignore",
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b2cf7c4"
+   },
+   "mano": "main",
+   "en": "b2cf7c4",
+   "commits": [
+    "b2cf7c4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git status --short",
+   "sale": "?? .gitignore",
+   "mal": false,
+   "indice": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b2cf7c4"
+   },
+   "mano": "main",
+   "en": "b2cf7c4",
+   "commits": [
+    "b2cf7c4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git add .",
+   "sale": "",
+   "mal": false,
+   "indice": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "b2cf7c4"
+   },
+   "mano": "main",
+   "en": "b2cf7c4",
+   "commits": [
+    "b2cf7c4"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": true
+  },
+  {
+   "tipo": "orden",
+   "orden": "git commit -m \"What not to upload\"",
+   "sale": "[main 75c6777] What not to upload\n 1 file changed, 2 insertions(+)\n create mode 100644 .gitignore",
+   "mal": false,
+   "indice": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "historia": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n"
+   },
+   "chocan": [],
+   "uniendo": false,
+   "ramas": {
+    "main": "75c6777"
+   },
+   "mano": "main",
+   "en": "75c6777",
+   "commits": [
+    "b2cf7c4",
+    "75c6777"
+   ],
+   "sinNombre": [],
+   "archivos": {
+    ".gitignore": "*.tmp\nwifi-password.txt\n",
+    "draft.tmp": "with tuna, maybe?\n",
+    "recipe.txt": "Tortilla\n4 eggs\n5 potatoes\nsalt\n",
+    "wifi-password.txt": "tortilla1234\n"
+   },
+   "pendiente": false
+  }
+ ]
+}

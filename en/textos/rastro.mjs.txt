@@ -1,0 +1,4 @@
+aria-label="Qué buscas"⟹aria-label="What you are looking for"
+"Está aquí" : "No está"⟹"It's here" : "Not here"
+"Tu carpeta, ahora"⟹"Your folder, now"
+"Escribe algo y míralo en todos los commits." : (tiene(fin) ? "En tu carpeta: **sí está**. " : "En tu carpeta: **no está**. ") + "En la historia: " + (n ? "**está en " + n + (n === 1 ? " commit" : " commits") + "**." : "tampoco.")⟹"Type something and look for it in every commit." : (tiene(fin) ? "In your folder: **it's there**. " : "In your folder: **it isn't there**. ") + "In the history: " + (n ? "**it's in " + n + (n === 1 ? " commit" : " commits") + "**." : "it isn't there either.")
