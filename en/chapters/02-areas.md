@@ -146,7 +146,7 @@ You've staged a change you didn't want. Which of the two commands can make you l
 ```
 
 :::{warning} There's no way back from the second one
-`git restore recipe.txt` erases changes that Git has never stored. Git can't give them back to you, because it doesn't have them. Before you type it, look at `git diff`: that's exactly what you're going to lose.
+`git restore recipe.txt` erases the changes you haven't staged. Assume they won't come back. Before you type it, look at `git diff`: that's exactly what you're going to lose.
 :::
 
 ### 6 · The shortcut, and what it leaves out

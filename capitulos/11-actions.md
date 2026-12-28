@@ -117,7 +117,7 @@ Bruno propone «cebolla», sin decir cuánta. De los tres pasos, ¿cuántos acab
 
 En github.com lo verás en dos sitios. Al lado de cada commit, una marca verde o una cruz roja. Y en la pestaña *Actions*, cada ejecución con todo lo que escribió.
 
-Si sale rojo, no adivines. Pulsa la cruz, abre el paso que falla y **lee la última línea**.
+Si sale rojo, no adivines. Pulsa la cruz, abre el paso que falla y **lee las últimas líneas**.
 
 ### 3 · Cuándo arranca
 

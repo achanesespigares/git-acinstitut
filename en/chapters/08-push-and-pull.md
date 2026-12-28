@@ -112,7 +112,7 @@ What will GitHub do with Bruno's commit: accept it, merge it or reject it?
 "And Ada receives it. All three have the same again."]}
 ```
 
-The message is scary, but nothing is broken: it's what keeps you from trampling on someone else's work. It's always fixed the same way: **pull, merge, push**.
+The message is scary, but nothing is broken: that “no” is what keeps you from trampling on someone else's work. It's always fixed the same way: **pull, merge, push**.
 
 To keep `git pull` from stopping to ask, tell it once and for all:
 

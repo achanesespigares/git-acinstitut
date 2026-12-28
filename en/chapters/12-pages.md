@@ -59,7 +59,7 @@ It usually takes about a minute, and the page is at its address. Every time you 
 ### 2 · What address it gets
 
 :::{tip} Predict
-Ada's page says `src="/photo.jpg"`, with a slash in front. On her computer, with a local server, it shows up. What about once it's published?
+Ada's page says `src="/photo.jpg"`, with a slash in front. On her computer, with a local server (section 7), it shows up. What about once it's published?
 :::
 
 ```{anywidget} ../widgets/direccion.mjs

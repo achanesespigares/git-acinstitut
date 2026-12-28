@@ -97,7 +97,7 @@ De ahí salen dos ventajas:
 - Si alguien toca una versión antigua, se nota, porque deja de llamarse igual.
 - Si dos personas tienen un commit con el mismo identificador, tienen exactamente lo mismo. Y toda la historia de antes, también.
 
-El identificador entero tiene 40 cifras. Git enseña las primeras, las justas para no confundirlo con otro.
+El identificador entero tiene 40 caracteres. Git enseña los primeros, los justos para no confundirlo con otro.
 
 ### 4 · Lo que se escribe por detrás
 
@@ -150,7 +150,7 @@ git config --global user.name "Tu nombre"
 git config --global user.email "tu@correo.com"
 ```
 
-Si se te olvida, no pasa nada grave. Git se niega a guardar y te dice `Please tell me who you are`: «dime quién eres».
+Si se te olvida, no pasa nada grave. En algunos ordenadores, Git se niega a guardar y te dice `Please tell me who you are`: «dime quién eres». En otros, se inventa un nombre y un correo con los datos del equipo, y te avisa.
 
 | | En la terminal | En VS Code | En github.com |
 |---|---|---|---|
@@ -198,7 +198,7 @@ Son tres piezas, cada una con su identificador. El commit señala un árbol; el 
 
 ### 8 · La cuenta, en Python
 
-El identificador de un contenido se calcula así: se escribe `blob`, un espacio, cuántos bytes ocupa y un cero. Se pega el contenido detrás. Y a todo junto se le aplica una función que se llama SHA-1.
+El identificador de un contenido se calcula así: se escribe `blob`, un espacio, cuántos bytes ocupa y un byte cero. Se pega el contenido detrás. Y a todo junto se le aplica una función que se llama SHA-1.
 
 ```python
 import hashlib
@@ -207,7 +207,7 @@ print(hashlib.sha1(b"blob 5\0hola\n").hexdigest())
 
 Sale `5c1b14949828006ed75a3e8858957f86a2f7e2eb`, lo mismo que contesta `git hash-object` con un archivo que diga `hola`. El visualizador del apartado 3 hace esta cuenta en tu navegador.
 
-Git 3.0 usará otra función en los proyectos nuevos, SHA-256, y sus identificadores tendrán 64 cifras. La idea no cambia.
+Git 3.0 usará otra función en los proyectos nuevos, SHA-256, y sus identificadores tendrán 64 caracteres. La idea no cambia.
 
 ### 9 · ¿Y si un archivo grande cambia cien veces?
 
@@ -285,7 +285,7 @@ Son dos cosas, y tú quieres dos commits. Pero la foto es de **toda** la mesa.
 3. «Cambia el teléfono de contacto». Dice qué hace y es una sola cosa. El primero no dice nada. El tercero sí lo dice, pero con dos «y»: son tres commits.
 4. El más antiguo es el de abajo, `670827f`, «Portada». Para ver la corrección: `git show 4423274`.
 5. Los commits, **no**: en uno pone Ada y en el otro Bruno. Salen `c3c5aaa` y `5289d27`. El contenido, **sí**: `5c1b149` en los dos ordenadores.
-6. a) **Falso.** Guarda la carpeta entera. b) **Falso.** Guardar en el editor cambia tu carpeta; Git no se entera hasta el commit. c) **Verdadero.** El mensaje entra en la cuenta. d) **Falso.** Los commits no cambian nunca.
+6. a) **Falso.** Guarda la carpeta entera. b) **Falso.** Guardar en el editor cambia tu carpeta; Git no guarda nada hasta que se lo pides. c) **Verdadero.** El mensaje entra en la cuenta. d) **Falso.** Los commits no cambian nunca.
 
 ::::{div}
 :class: afondo

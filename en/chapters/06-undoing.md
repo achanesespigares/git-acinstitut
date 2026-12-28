@@ -227,7 +227,7 @@ Git cleans up from time to time, with `git gc`. These are the time limits if you
 
 A commit without a name lasts **at least** a month. If you need more time, give it a name: it's free.
 
-The `git stash` drawer is a commit too, but once you empty it, the *reflog* doesn't have it, and it can be gone in two weeks. When you empty it, Git prints its identifier, `Dropped refs/stash@{0} (66922c5…)`. If you change your mind, `git stash apply 66922c5` gives it back to you.
+The `git stash` drawer is a commit too, but what you take out of it isn't in the *reflog*: it can be gone two weeks after you set it aside. When you take it out, Git prints its identifier, `Dropped refs/stash@{0} (66922c5…)`. If you change your mind, `git stash apply 66922c5` gives it back to you.
 ::::
 
 ## Connections

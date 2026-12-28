@@ -13,9 +13,9 @@ bruno> recipe.txt: +1 bell pepper
 bruno$ git commit -am "With bell pepper"
 bruno$ git push -u origin pepper
 web: Bruno opens pull request #1: “merge pepper into main”
-pr: 1 | With green pepper | Open
+pr: 1 | With bell pepper | Open
 web: Ada reads it and asks for a change: “What about half a bell pepper?”
-pr: 1 | With green pepper | Changes requested
+pr: 1 | With bell pepper | Changes requested
 bruno> recipe.txt: 1 bell pepper => half a bell pepper
 bruno$ git commit -am "Just half"
 bruno$ git push

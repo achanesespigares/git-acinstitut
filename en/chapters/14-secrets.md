@@ -258,7 +258,7 @@ The two commits that were only about the key have disappeared. “More eggs” h
 
 All the problems come from there:
 
-- It has to be force-pushed, and **everyone** has to throw away their copy and clone again. If one person merges the old one in with `git pull` and does a `git push`, the data comes back.
+- It has to be force-pushed, and **everyone** has to throw away their copy and clone again. If one person runs `git pull` in the old one, merges the two histories and then pushes, the data comes back.
 - The old *pull requests* and the forks still have it.
 - GitHub may keep showing the old commit to anyone who knows its identifier. To remove it completely you have to write to their support team.
 

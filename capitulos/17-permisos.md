@@ -63,7 +63,7 @@ Empieza sin nada y pon «El cartel». ¿Cuántas de las cinco dejan de pasar?
 
 Prueba a dejar solo lo que querías. No se puede, y hay tres cosas que ver:
 
-- **Cada cierre para lo suyo.** Ninguno lo para todo, así que se ponen varios. Con tres ya quedan solo dos cosas.
+- **Cada cierre para lo suyo.** Ninguno lo para todo, así que se ponen varios. Con tres bien elegidos quedan solo dos cosas.
 - **Algunos se doblan.** Borrar la web lo impiden dos: no llegar a ella, o llegar con una clave que no puede. Si uno falla, queda el otro.
 - **A la última no la para ninguno.** Aflojar la comprobación en su rama es trabajar en su rama. Esa solo la ves tú, mirando. Es el capítulo 16.
 
@@ -146,7 +146,7 @@ Con esto basta para casi todo lo que vas a hacer:
 | ¿Está todo guardado? | `git status` | |
 | ¿Hay claves en la carpeta? | `ls -a`, y buscar `.env` | |
 | Proteger `main` | | *Settings*, *Rules*, *Rulesets* |
-| Una clave justa | | *Settings* de tu cuenta, *Developer settings*, *Fine-grained tokens* |
+| Una clave justa | | *Settings* de tu cuenta, *Developer settings*, *Personal access tokens*, *Fine-grained tokens* |
 
 ::::{div}
 :class: afondo

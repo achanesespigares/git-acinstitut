@@ -112,7 +112,7 @@ Ada envía «Más huevos». Bruno, que no lo sabe, hace «Con cebolla» y lo env
 "Y Ada lo recibe. Los tres vuelven a tener lo mismo."]}
 ```
 
-El mensaje asusta, y no es un error: es lo que impide que pises el trabajo de otro. Se arregla siempre igual: **traer, unir, enviar**.
+El mensaje asusta, pero no se ha roto nada: ese «no» es lo que impide que pises el trabajo de otro. Se arregla siempre igual: **traer, unir, enviar**.
 
 Para que `git pull` no se pare a preguntar, díselo una vez y para siempre:
 
@@ -203,7 +203,7 @@ Lo mismo que en tu carpeta oculta `.git`, y nada más. No hay nadie trabajando a
 
 Un repositorio así se llama *bare*, «desnudo», y lo puedes hacer tú con `git init --bare`. En los visualizadores de esta parte, GitHub es uno de esos, en nuestro ordenador. Las órdenes y las respuestas son las de verdad. Solo faltan unas líneas que añade el servidor de GitHub y que empiezan por `remote:`.
 
-Y `origin/main` es, otra vez, un nombre que señala un commit. Está escrito en `.git/refs/remotes/origin/main`.
+Y `origin/main` es, otra vez, un nombre que señala un commit. En el ordenador de Ada está escrito en `.git/refs/remotes/origin/main`.
 ::::
 
 ## Conexiones

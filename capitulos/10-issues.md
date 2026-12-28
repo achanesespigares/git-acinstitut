@@ -58,7 +58,7 @@ El **#2**. Los *issues* y los *pull requests* comparten la numeración. Escribir
 
 ### 2 · Ordenar sin pasarse
 
-A la derecha de cada *issue* hay casillas para clasificarlo. Con tres o cuatro notas no hacen falta. Con treinta, sí.
+A la derecha de cada *issue* hay casillas para clasificarlo, y debajo del texto, un botón para partirlo. Con tres o cuatro notas no hacen falta. Con treinta, sí.
 
 | | Para qué | Ejemplo |
 |---|---|---|
@@ -90,7 +90,7 @@ Tres cosas que hay que saber:
 
 - **Tiene que ser en inglés.** «Cierra #4» solo pone un enlace.
 - **Cada número, con su palabra.** «Fixes #2, #3» cierra el primero y nombra el segundo.
-- **Se cierra al llegar a la rama principal**, que suele ser `main`. Mientras el *pull request* esté abierto, no pasa nada.
+- **Se cierra al llegar a la rama principal**, la que GitHub llama *default* y suele ser `main`. Mientras el *pull request* esté abierto, no pasa nada.
 
 ### 4 · El tablero
 
@@ -125,7 +125,7 @@ Pulsa «Predicción». En cada paso, di qué tarjetas cambian de columna.
 
 Un proyecto nuevo trae puesta esa norma: lo que se cierra o se une, a *Done*. El resto lo arrastras tú, o lo activas en *Workflows*.
 
-El mismo proyecto se puede ver como tablero, como tabla o como calendario. Son los mismos *issues*, mirados de otra manera.
+El mismo proyecto se puede ver como tablero, como tabla o como hoja de ruta (*Roadmap*). Son los mismos *issues*, mirados de otra manera.
 
 :::{note} En pruebas, en diciembre de 2026
 GitHub está añadiendo a los *issues* un estado propio: *Backlog*, *Todo*, *In progress*, *In review*… Algunos cambian solos: al abrir un *pull request* con «Closes #4», el #4 pasa a *In review*. El tablero solo lo sigue si activas *Sync with issue status*, en *Workflows*. Puede cambiar.
@@ -144,7 +144,7 @@ Con esto ya tienes la parte II en una línea. Así viaja una idea, desde que se 
 | 5. Se propone: *pull request* #5, «Closes #4» | GitHub | 9 |
 | 6. Se revisa y se corrige | Los dos | 9 |
 | 7. Se une, y el #4 se cierra solo | GitHub | 9 y 10 |
-| 8. Se trae, y se borra la rama | De GitHub a todos los ordenadores | 8 |
+| 8. Se trae, y se borra la rama | De GitHub a todos los ordenadores | 8 y 9 |
 
 Dentro de un año, alguien verá una línea rara en la receta. `git blame` le dirá qué commit la escribió. Del commit irá al *pull request*, y de ahí al *issue* donde se explicaba **por qué**.
 

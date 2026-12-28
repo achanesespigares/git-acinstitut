@@ -44,10 +44,10 @@ Antes de tocar nada: si pones la nota según quién tiene más *commits*, ¿a qu
 
 ```{anywidget} ../widgets/grupo.mjs
 {"archivo":"datos/clase/19-grupo.json","titulo":"¿Quién ha trabajado más?","etiqueta":"1 · El mismo trabajo","idea":"Cuatro maneras de medir lo mismo. En vino, quién gana en cada una. Deja «Leer los commits» para el final.",
-"notas":{"commits":"Gana **Carla**, con diez. Es lo primero que enseña GitHub, y lo primero que se mira.","mas":"Gana **Bruno**, y de largo. Con un solo *commit*, el día antes de entregar, a las once de la noche.","quedan":"Gana **Ada**. Es lo que dice `git blame`: de quién es cada línea del documento **final**. De las 43 que escribió Bruno quedan seis.","dias":"Gana **Ada** otra vez: siete días distintos. Los demás, uno. O eso parece.","leer":"Los diez de Carla son erratas de una tarde, y dos se anulan entre sí. El de **Dani**, que no ganaba en nada, corrige la cuenta: sin él, el trabajo estaba mal. Y estuvo con Ada el día de los datos."}}
+"notas":{"commits":"Gana **Carla**, con diez. Es lo primero que enseña GitHub, y lo primero que se mira.","mas":"Gana **Bruno**, y de largo. Con un solo *commit*, el día antes de entregar, a las once de la noche.","quedan":"Gana **Ada**. Es lo que dice `git blame`: de quién es cada línea del documento **final**. De las 43 que escribió Bruno quedan seis.","dias":"Gana **Ada** otra vez: siete días distintos. Los demás, uno. O eso parece.","leer":"Los diez de Carla son retoques de una tarde, y dos se anulan entre sí. El de **Dani**, que no ganaba en nada, corrige la cuenta: sin él, el trabajo estaba mal. Y estuvo con Ada el día de los datos."}}
 ```
 
-Cada medida tiene un ganador, y ninguna ha visto a Dani. Su línea vale más que la página de Bruno, y para saberlo **hay que leerla**.
+Cada medida tiene un ganador, y ninguna ha visto a Dani. Su cambio vale más que la página de Bruno, y para saberlo **hay que leerlo**.
 
 Hay otra razón para no contar. En cuanto digas «miraré los *commits*», tendrás muchos *commits*. Lo que se mide se hincha, y deja de medir.
 
@@ -136,7 +136,7 @@ git push origin inicio
 gh pr create --base inicio --head main --title "Correcciones" --body ""
 ```
 
-Sale un *pull request* con **todo el trabajo**, de principio a fin. Crece solo con cada envío, y ahí comentas. No se une nunca: está para hablar.
+Sale un *pull request* con **todo lo que vino después del primer commit**. Crece solo con cada envío, y ahí comentas. No se une nunca: está para hablar.
 
 Y tres costumbres que cambian cómo se recibe:
 
@@ -292,5 +292,5 @@ Alguien que no sabe quién es pulsa en su nombre. Tiene dos minutos.
 ::::{div}
 :class: afondo
 7. Porque el repositorio que sale de una plantilla nace con un primer *commit* suyo, sin ninguno en común con el tuyo. Git no sabe desde dónde comparar. Una manera: un *issue* en cada uno que lo cuente. Otra: que el enunciado **no esté en la plantilla**, solo un enlace a un repositorio tuyo que sí puedes cambiar.
-8. Partes el trabajo en trozos y haces un *commit* de cada uno con `--date`. Queda perfecto. Te pillaría cualquier pregunta sobre el camino: «¿qué probaste antes de esto y no funcionó?». En una historia inventada **nadie se equivoca**.
+8. Partes el trabajo en trozos y haces un *commit* de cada uno con `--date`. En `git log` queda perfecto. Te pillaría cualquier pregunta sobre el camino: «¿qué probaste antes de esto y no funcionó?». En una historia inventada **nadie se equivoca**.
 ::::

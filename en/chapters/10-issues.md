@@ -144,7 +144,7 @@ With this you have all of part II on one line. This is how an idea travels, from
 | 5. It's proposed: *pull request* #5, “Closes #4” | GitHub | 9 |
 | 6. It's reviewed and corrected | Both | 9 |
 | 7. It's merged, and #4 closes by itself | GitHub | 9 and 10 |
-| 8. It's pulled, and the branch is deleted | From GitHub to all the computers | 8 |
+| 8. It's pulled, and the branch is deleted | From GitHub to all the computers | 8 and 9 |
 
 A year from now, someone will see an odd line in the recipe. `git blame` will tell them which commit wrote it. From the commit they'll go to the *pull request*, and from there to the *issue* that explained **why**.
 

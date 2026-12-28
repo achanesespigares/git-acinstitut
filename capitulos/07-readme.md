@@ -199,7 +199,7 @@ graph LR;
 ```
 ````
 
-Una lista con casillas, un aviso, una fórmula en LaTeX y un esquema dibujado a partir de texto. El esquema es Markdown como lo demás: si cambias una flecha, el cambio se ve en el commit.
+Una lista con casillas, un aviso, una fórmula en LaTeX y un esquema dibujado a partir de texto. El esquema es texto como lo demás: si cambias una flecha, el cambio se ve en el commit.
 
 Funcionan también en los *issues* y en los *pull requests*.
 

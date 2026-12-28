@@ -47,11 +47,12 @@ Hay que instalar el programa una vez, y preparar la carpeta otra:
 ```bash
 npm install -g mystmd      # o bien: pip install mystmd
 cd recetas
+git init -b main
 myst init
 myst start
 ```
 
-`myst init` crea dos archivos, `myst.yml` y `.gitignore`. `myst start` abre el libro en tu ordenador, en `http://localhost:3000`, y lo rehace cada vez que guardas.
+`myst init` crea dos archivos, `myst.yml` y `.gitignore`. El segundo, solo si la carpeta ya es un repositorio de Git: por eso va antes `git init`. `myst start` abre el libro en tu ordenador, en `http://localhost:3000`, y lo rehace cada vez que guardas.
 
 :::{tip} Predice
 Pulsa «Predicción» y ve paso a paso. En la tercera etapa Ada añade las croquetas la última. ¿Saldrán las últimas?
@@ -116,12 +117,12 @@ Que algo se construya no quiere decir que esté bien. Es la cruz roja del capít
 
 Lo has hecho ya, por partes: el repositorio en el capítulo 7, el flujo en el 11, Pages en el 12. Aquí va junto:
 
-1. En la carpeta: `git init -b main`, `git add .` y `git commit -m "Primera versión"`. El `.gitignore` que puso `myst init` deja fuera lo construido.
+1. En la carpeta: `git add .` y `git commit -m "Primera versión"`. (El `git init` ya lo hiciste al principio.) El `.gitignore` que puso `myst init` deja fuera lo construido.
 2. `myst init --gh-pages`. Escribe el flujo por ti, en `.github/workflows/deploy.yml`. Guárdalo con otro commit.
 3. En GitHub, crea el repositorio vacío y envía. **Con el plan gratuito, público**: Pages lo pide.
 4. En *Settings*, *Pages*, en *Source*, elige *GitHub Actions*.
 
-El primer envío puede haber fallado, porque Pages aún no estaba puesto. En *Actions*, *Re-run all jobs*. Al terminar, está en `https://ada.github.io/recetas/`.
+La primera ejecución puede haber fallado, porque Pages aún no estaba puesto. En *Actions*, *Re-run all jobs*. Al terminar, está en `https://ada.github.io/recetas/`.
 
 Desde ahí, publicar es enviar:
 

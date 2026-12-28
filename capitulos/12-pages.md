@@ -59,7 +59,7 @@ Suele ser cosa de un minuto, y la página está en su dirección. Cada vez que e
 ### 2 · En qué dirección sale
 
 :::{tip} Predice
-La página de Ada pone `src="/foto.jpg"`, con una barra delante. En su ordenador se ve. ¿Y publicada?
+La página de Ada pone `src="/foto.jpg"`, con una barra delante. La mira en su ordenador, con un servidor local (apartado 7), y se ve. ¿Y publicada?
 :::
 
 ```{anywidget} ../widgets/direccion.mjs

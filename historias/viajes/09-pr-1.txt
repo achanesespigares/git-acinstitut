@@ -13,9 +13,9 @@ bruno> receta.txt: +1 pimiento
 bruno$ git commit -am "Con pimiento"
 bruno$ git push -u origin verde
 web: Bruno abre el pull request #1: «unir verde en main»
-pr: 1 | Con pimiento verde | Abierto
+pr: 1 | Con pimiento | Abierto
 web: Ada lo lee y pide un cambio: «¿Y con medio pimiento?»
-pr: 1 | Con pimiento verde | Con cambios pedidos
+pr: 1 | Con pimiento | Con cambios pedidos
 bruno> receta.txt: 1 pimiento => medio pimiento
 bruno$ git commit -am "Solo medio"
 bruno$ git push

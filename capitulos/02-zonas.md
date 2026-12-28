@@ -131,7 +131,7 @@ Preparas la receta con cinco patatas. Te lo piensas mejor, la cambias a siete y 
 
 ### 5 · Devolver las cosas a su sitio
 
-Hay una orden para ir en sentido contrario: `git restore`.
+Hay una orden para ir en sentido contrario: `git restore`, con `--staged` o sin él.
 
 :::{tip} Predice
 Has preparado un cambio que no querías. ¿Cuál de las dos órdenes puede hacerte perder trabajo?
@@ -146,7 +146,7 @@ Has preparado un cambio que no querías. ¿Cuál de las dos órdenes puede hacer
 ```
 
 :::{warning} La segunda no tiene vuelta atrás
-`git restore receta.txt` borra cambios que nunca se han guardado. Git no puede devolvértelos, porque no los tiene. Antes de escribirla, mira `git diff`: es justo lo que vas a perder.
+`git restore receta.txt` borra los cambios que no has preparado. Da por hecho que no vuelven. Antes de escribirla, mira `git diff`: es justo lo que vas a perder.
 :::
 
 ### 6 · El atajo, y lo que se deja
@@ -265,7 +265,7 @@ Una sola fila de fotos no te sirve: cada una va detrás de la anterior.
 
    Si haces un commit ahora, ¿qué cambios entran? ¿Y cuáles se quedan fuera?
 
-3. **«Pero si lo corregí».** Un compañero escribe «Bienbenidos», hace `git add`, ve la errata, la corrige, guarda el archivo y hace el commit. En la historia sale «Bienbenidos». ¿Qué ha pasado? ¿Cómo lo arregla?
+3. **«Pero si lo corregí».** Un compañero escribe «Bienbenidos» en `web.txt`, hace `git add`, ve la errata, la corrige, guarda el archivo y hace el commit. En la historia sale «Bienbenidos». ¿Qué ha pasado? ¿Cómo lo arregla?
 
 4. **La orden exacta.** ¿Qué escribes para ver…
    - a) lo que has cambiado y todavía no has preparado?

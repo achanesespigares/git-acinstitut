@@ -235,9 +235,9 @@ Una rama mala se tira. Una foto borrada, no.
 
    ```text
     .github/workflows/publicar.yml | 4 ++--
-    portada.md                     | 2 +-
     capitulos/03.md                | 1 +
     package-lock.json              | 2 +-
+    portada.md                     | 2 +-
    ```
 
 3. **Escribe el comentario.** Devuelve la entrega B del apartado 1 en dos frases, para que la siguiente salga bien.

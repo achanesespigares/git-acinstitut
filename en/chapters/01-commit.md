@@ -150,7 +150,7 @@ git config --global user.name "Your name"
 git config --global user.email "you@example.com"
 ```
 
-If you forget, it's no big deal. Either Git refuses to commit and says `Please tell me who you are`, or it makes up a name and an address from your computer's, and tells you so.
+If you forget, it's no big deal. On some computers, Git refuses to commit and says `Please tell me who you are`. On others, it makes up a name and an email address from the computer's own, and lets you know.
 
 | | In the terminal | In VS Code | On github.com |
 |---|---|---|---|

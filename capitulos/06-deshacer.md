@@ -119,7 +119,7 @@ Las tres quitan el commit «Más patatas». ¿En cuál de ellas siguen las cinco
 La primera es ideal para juntar tres commits pequeños en uno: vuelves tres atrás con `--soft` y guardas de una vez.
 
 :::{warning} Antes de un `--hard`, `git status`
-Se lleva por delante cualquier cambio sin guardar, sin preguntar. El commit que quitas se puede recuperar. Lo que estabas escribiendo, no.
+Se lleva por delante, sin preguntar, cualquier cambio sin guardar de los archivos que Git ya conoce. El commit que quitas se puede recuperar. Lo que estabas escribiendo, no.
 :::
 
 ### 5 · Encontrar lo perdido
@@ -144,7 +144,7 @@ El *reflog* es la mejor red de seguridad de Git, y casi nadie la conoce. Cualqui
 
 Si no quieres mover `main`, ponle un nombre y míralo con calma: `git branch rescate 642c6bc`.
 
-Tiene dos límites. Es **solo de tu ordenador**: no viaja a GitHub ni aparece al copiar el proyecto. Y no es eterno: por defecto, Git conserva un mes lo que se ha quedado sin nombre.
+Tiene dos límites. Es **solo de tu ordenador**: no viaja a GitHub, y quien clona el proyecto no lo recibe. Y no es eterno: por defecto, Git conserva un mes lo que se ha quedado sin nombre.
 
 ### 6 · Apartar esto un momento
 
@@ -227,7 +227,7 @@ Git hace limpieza de vez en cuando, con `git gc`. Estos son los plazos si no los
 
 Un commit sin nombre dura **al menos** un mes. Si te hace falta más tiempo, ponle un nombre: es gratis.
 
-El cajón de `git stash` también es un commit. Al vaciarlo, Git escribe su identificador, `Dropped refs/stash@{0} (9ccc930…)`. Si te arrepientes, `git stash apply 9ccc930` te lo devuelve.
+El cajón de `git stash` también es un commit, pero lo que sacas de él no queda en el *reflog*: puede desaparecer cuando pasan dos semanas desde que lo apartaste. Al sacarlo, Git escribe su identificador, `Dropped refs/stash@{0} (9ccc930…)`. Si te arrepientes, `git stash apply 9ccc930` te lo devuelve.
 ::::
 
 ## Conexiones

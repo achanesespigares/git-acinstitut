@@ -210,7 +210,7 @@ Muchos programas lo escriben en su «Acerca de». Si alguien te manda un fallo d
 
 ### 8 · Que nadie la mueva
 
-En el paso 4 del visualizador, Ada movió una etiqueta sin querer. En los ajustes de un repositorio se puede activar ***Immutable releases***. A partir de ahí, en cada *release* que publiques, la etiqueta no se puede mover ni borrar, y los archivos adjuntos no se pueden cambiar. El título y las notas, sí.
+En el paso 4 de «Tu cita, con el tiempo», Ada movió una etiqueta sin querer. En los ajustes de un repositorio se puede activar ***Immutable releases***. A partir de ahí, en cada *release* que publiques, la etiqueta no se puede mover ni borrar, y los archivos adjuntos no se pueden cambiar. El título y las notas, sí.
 
 Conviene preparar la *release* como borrador, con todos sus archivos, y publicarla entonces. Después ya no se añade nada.
 

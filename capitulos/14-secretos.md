@@ -106,7 +106,7 @@ El valor llega de fuera, y depende de dónde se ejecute.
 | `.env` | `CLAVE_HORNO=` y el valor | **No.** Está en `.gitignore` |
 | `.env.example` | `CLAVE_HORNO=`, sin nada | Sí. Dice qué hace falta |
 
-Pon `.env` en `.gitignore` **antes** de crear el archivo. Después ya llega tarde: es lo que pasaba en el capítulo 7.
+Pon `.env` en `.gitignore` **antes** del siguiente `git add`. Si Git ya sigue el archivo, llegas tarde: es lo que pasaba en el capítulo 7.
 
 **En GitHub Actions**, en *Settings*, *Secrets and variables*, *Actions*, *New repository secret*. Se escribe una vez y ya no se puede volver a leer, ni siquiera tú. El flujo la pide por su nombre:
 
@@ -238,7 +238,7 @@ Por lo mismo, GitHub no da tus secretos a los *pull requests* que llegan de una 
 
 ### 9 · Limpiar la historia de verdad
 
-Para lo que no se puede anular. Se hace con un programa aparte, `git filter-repo`, que **vuelve a escribir** todos los commits sin ese archivo:
+Para lo que no se puede anular. Clona otra vez el repositorio y usa ahí un programa aparte, `git filter-repo`, que **vuelve a escribir** todos los commits sin ese archivo:
 
 ```bash
 git filter-repo --sensitive-data-removal --invert-paths --path clave.txt
@@ -258,7 +258,7 @@ Los dos commits que solo hablaban de la clave han desaparecido. «Más huevos» 
 
 De ahí vienen todos los problemas:
 
-- Hay que enviarlo a la fuerza, y **todos** tienen que tirar su copia y volver a clonar. Si uno hace `git pull` y `git push` con la vieja, el dato vuelve.
+- Hay que enviarlo a la fuerza, y **todos** tienen que tirar su copia y volver a clonar. Si uno hace `git pull` en la vieja, une las dos historias y después envía, el dato vuelve.
 - Los *pull requests* antiguos y las bifurcaciones lo siguen teniendo.
 - GitHub puede seguir enseñando el commit viejo a quien sepa su identificador. Para quitarlo del todo hay que escribir a su soporte.
 
@@ -335,5 +335,5 @@ De eso va la parte IV.
 ::::{div}
 :class: afondo
 7. a) **Sí**: el título lo escribe otra persona. b) **No**: es un identificador que calcula Git. c) **Sí**: el nombre de la rama también lo elige otra persona, y puede llevar una orden dentro.
-8. Si estaba en el último, cambia **uno**. Si estaba en el tercero, cambian **todos los que van detrás**: del tercero al décimo, ocho. Alguno puede incluso desaparecer, si no hacía nada más.
+8. Si estaba en el último, cambia **uno**. Si estaba en el tercero, cambian ese y **todos los que van detrás**: del tercero al décimo, ocho. Alguno puede incluso desaparecer, si no hacía nada más.
 ::::

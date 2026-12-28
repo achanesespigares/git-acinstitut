@@ -13,10 +13,10 @@ bruno$ git commit -am "With bell pepper"
 bruno> recipe.txt: 1 bell pepper => half a bell pepper
 bruno$ git commit -am "Just half"
 bruno$ git push -u origin pepper
-pr: 1 | With green pepper | Approved
+pr: 1 | With bell pepper | Approved
 ---
 web: Ada clicks “Merge pull request” || git merge --no-ff -m "Merge pull request #1 from ada/pepper" origin/pepper || git push -q origin main
-pr: 1 | With green pepper | Merged
+pr: 1 | With bell pepper | Merged
 web: Ada clicks “Delete branch” || git push -q origin --delete pepper
 ada$ git pull
 bruno$ git switch main

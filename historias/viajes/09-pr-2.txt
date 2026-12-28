@@ -13,10 +13,10 @@ bruno$ git commit -am "Con pimiento"
 bruno> receta.txt: 1 pimiento => medio pimiento
 bruno$ git commit -am "Solo medio"
 bruno$ git push -u origin verde
-pr: 1 | Con pimiento verde | Aprobado
+pr: 1 | Con pimiento | Aprobado
 ---
 web: Ada pulsa «Merge pull request» || git merge --no-ff -m "Merge pull request #1 from ada/verde" origin/verde || git push -q origin main
-pr: 1 | Con pimiento verde | Unido
+pr: 1 | Con pimiento | Unido
 web: Ada pulsa «Delete branch» || git push -q origin --delete verde
 ada$ git pull
 bruno$ git switch main

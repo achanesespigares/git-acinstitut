@@ -210,7 +210,7 @@ Many programs write it in their “About” box. If someone reports a bug in `v1
 
 ### 8 · So that nobody moves it
 
-In step 4 of the viewer about your citation, Ada moved a tag by accident. In a repository's settings you can turn on ***Immutable releases***. From then on, for each *release* you publish, the tag can't be moved or deleted, and the attached files can't be changed. The title and the notes can.
+In step 4 of “Your citation, over time”, Ada moved a tag by accident. In a repository's settings you can turn on ***Immutable releases***. From then on, for each *release* you publish, the tag can't be moved or deleted, and the attached files can't be changed. The title and the notes can.
 
 It's best to prepare the *release* as a draft, with all its files, and publish it then. After that, nothing more can be added.
 
