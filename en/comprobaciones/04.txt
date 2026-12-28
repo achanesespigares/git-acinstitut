@@ -17,9 +17,9 @@ cb5768b
 27.0
 7
 Merge made by the 'ort' strategy.
- till.py | 3 +++
+ register.py | 3 +++
  1 file changed, 3 insertions(+)
- create mode 100644 till.py
+ create mode 100644 register.py
 ImportError: cannot import name 'total' from 'sums' (/tmp/…/r/sums.py)
 == 8 · el último común
 d67fb89

@@ -11,7 +11,7 @@ subtitle: Why do you have to stage before you commit?
 
 A pastry shop has a kitchen, a display case and an album with photos of the display case.
 
-In the kitchen there's a bit of everything: flour on the floor, a half-made cake, three tests. Nobody takes photos in there.
+In the kitchen there's a bit of everything: flour on the floor, a half-made cake, three test cakes. Nobody takes photos in there.
 
 When something is ready, you put **a copy** in the display case. And when the display case looks the way you want, you take the photo.
 
@@ -19,7 +19,7 @@ After the photo, the display case stays as it is. Tomorrow you'll change one cak
 
 ## The question
 
-You've changed two recipes in the same morning. They're two separate matters, and you want two commits.
+You've changed two recipes in the same morning. They're two separate things, and you want two commits.
 
 A commit is a photo of the whole folder. How do you get one thing into the photo and not the other?
 
@@ -69,12 +69,12 @@ You've changed both recipes and you stage only the tortilla. When you commit, wh
 {"archivo":"datos/historias/02-zonas-2.json","titulo":"First one thing, then the other","etiqueta":"2 · Separating","idea":"`git status -s` is the short version: two letters per file.",
 "notas":[
 "You've touched both recipes.",
-"Two columns of letters. The **second** one is your folder: there's an `M`, for “modified”, on both files.",
-"Into the display case, only the tortilla.",
+"Two columns of letters. The **second** one is your folder: there's an `M`, for “modified”, next to both files.",
+"Only the tortilla goes into the display case.",
 "The tortilla's `M` has moved to the **first** column, the one for what's staged. The gazpacho's is still in the second.",
 "In the photo you see the tortilla changed and the gazpacho as it was. The garlic **is still in your folder**, waiting.",
 "Now it's the gazpacho's turn.",
-"Two matters, two commits. If one day you want to take out the garlic, you won't have to touch the eggs."]}
+"Two things, two commits. If one day you want to take out the garlic, you won't have to touch the eggs."]}
 ```
 
 Learn to read those two letters at a glance:
@@ -84,7 +84,7 @@ Learn to read those two letters at a glance:
 | | `M` | Changed in your folder, not staged |
 | `M` | | Staged: it will be in the photo |
 | `M` | `M` | One version staged and a newer one in your folder |
-| `?` | `?` | New file. Git doesn't know it yet |
+| `?` | `?` | New file. Git doesn't know about it yet |
 
 ### 3 · Looking before you commit
 
@@ -95,12 +95,12 @@ You stage a change with `git add`. If you now type `git diff`, will that change 
 :::
 
 ```{anywidget} ../widgets/zonas.mjs
-{"archivo":"datos/historias/02-zonas-3.json","titulo":"Two different questions","etiqueta":"3 · git diff","idea":"Look at which two areas the difference is between at each moment.",
+{"archivo":"datos/historias/02-zonas-3.json","titulo":"Two different questions","etiqueta":"3 · git diff","idea":"At each step, look at which two areas are being compared.",
 "notas":[
 "Six eggs in your folder, not staged.",
 "`git diff` compares **your folder with what's staged**. Here's the change.",
 "You stage it.",
-"And now `git diff` shows nothing. It isn't lost: your folder and the display case are the same.",
+"And now `git diff` shows nothing. The change isn't lost: your folder and the display case are the same.",
 "With `--staged` it compares **what's staged with the last commit**. It's the photo you're about to take."]}
 ```
 
@@ -117,21 +117,21 @@ You stage the recipe with five potatoes. You change your mind, make it seven and
 ```{anywidget} ../widgets/zonas.mjs
 {"archivo":"datos/historias/02-zonas-4.json","titulo":"The commit that saved the earlier version","etiqueta":"4 · The slip","idea":"Watch the area in the middle when you change the file for the second time.",
 "notas":[
-"All three areas, the same.",
+"All three areas are the same.",
 "Five potatoes in your folder.",
 "You stage that version.",
-"You change it to seven. **The display case doesn't find out**: it has the earlier copy.",
+"You change it to seven. **The display case doesn't notice**: it has the earlier copy.",
 "`MM`: there's something staged and, on top of that, something newer in your folder. That's the warning.",
 "The message says seven, and in the photo there are **five**. Git saved what was in the display case.",
 "The seven are still in your folder, not committed.",
 "And `git diff` shows you. You need another `git add` and another commit."]}
 ```
 
-`git add` doesn't mean “from now on, keep an eye on this file”. It means “**copy what's there right now**”. If you change it afterwards, you have to say so again.
+`git add` doesn't mean “from now on, keep an eye on this file”. It means “**copy what's there right now**”. If you change the file afterward, you have to run it again.
 
 ### 5 · Putting things back
 
-There's a command for going the other way: `git restore`.
+There's a command for going the other way: `git restore`, with or without `--staged`.
 
 :::{tip} Predict
 You've staged a change you didn't want. Which of the two commands can make you lose work?
@@ -145,15 +145,15 @@ You've staged a change you didn't want. Which of the two commands can make you l
 "Without `--staged` it overwrites your folder with what's in the display case. The nine potatoes are gone."]}
 ```
 
-:::{warning} The second one has no way back
-`git restore recipe.txt` erases changes that have never been saved. Git can't give them back to you, because it doesn't have them. Before you type it, look at `git diff`: that's exactly what you're going to lose.
+:::{warning} There's no way back from the second one
+`git restore recipe.txt` erases changes that Git has never stored. Git can't give them back to you, because it doesn't have them. Before you type it, look at `git diff`: that's exactly what you're going to lose.
 :::
 
 ### 6 · The shortcut, and what it leaves out
 
 `git commit -am "message"` stages and commits in one go. It's handy when you've done just one thing.
 
-But it only picks up the files Git **already knows**. With one recipe changed and another just created, this happens:
+But it only picks up the files Git **already knows about**. With one recipe changed and another just created, this happens:
 
 ```text
 $ git commit -am "Everything"
@@ -178,26 +178,26 @@ __pycache__/
 The `*` stands for any name. From then on, `git status` doesn't show them and `git add .` skips them.
 
 :::{warning} Do it before, not after
-`.gitignore` doesn't remove what's already in the history. If you've saved a password in a commit, it will still be in that commit even if you delete it later. Change it for another one. In chapter 14 we'll see how to avoid it.
+`.gitignore` doesn't remove what's already in the history. If you've saved a password in a commit, it will still be in that commit even if you delete it later. Change the password. In chapter 14 we'll see how to avoid it.
 :::
 
 ### 8 · Try it on your computer
 
 | | In the terminal | In VS Code |
 |---|---|---|
-| Where do things stand? | `git status` | The *Source Control* view: *Changes* is your folder, and *Staged Changes*, the display case |
+| Where do things stand? | `git status` | The *Source Control* view: *Changes* is your folder, and *Staged Changes* is the display case |
 | Stage | `git add recipe.txt` | The **+** next to the file |
 | Take out of the display case | `git restore --staged recipe.txt` | The **−** next to the file |
 | Throw away a change | `git restore recipe.txt` | *Discard Changes* |
 | See what has changed | `git diff` | Click the file |
 
-On github.com there's no display case. You change a file, press *Commit changes…* and that's already a commit.
+On github.com there's no display case. You change a file, click *Commit changes…* and that's already a commit.
 
 ::::{div}
 :class: afondo
 ### 9 · Half a file
 
-What if the two matters are in the same file? `git add -p` shows you the changes piece by piece and asks about each one.
+What if the two things are in the same file? `git add -p` shows you the changes piece by piece and asks about each one.
 
 In this recipe we've changed the eggs, at the top, and the salt, at the bottom. Git puts them together in one piece, and with `s` we ask it to split it:
 
@@ -206,7 +206,7 @@ In this recipe we've changed the eggs, at the top, and the salt, at the bottom. 
 Split into 2 hunks.
 ```
 
-Then it asks about each half. To the eggs we say `y`, yes; to the salt, `n`. And this is what's left:
+Then it asks about each half. We say `y`, yes, to the eggs and `n`, no, to the salt. And this is the result:
 
 ```text
 $ git status -s
@@ -232,8 +232,8 @@ Each name, with the identifier of its content. It's the list for the next photo,
 
 ## Connections
 
-- In Python, what you write to a file may not be on the disk until you close it. There, too, there's an in-between area between what you do and what's left.
-- Staging is editing. Whoever reviews your work will read your commits one by one, and will be glad that each one tells a single thing.
+- In Python, what you write to a file may not be on the disk until you close it. There, too, there's an in-between area, between what you do and what gets kept.
+- Staging is editing. Whoever reviews your work will read your commits one by one, and will be glad that each one is about a single thing.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
@@ -244,7 +244,7 @@ Each name, with the identifier of its content. It's the list for the next photo,
 
 ## What is still missing
 
-You want to try the tortilla with onion. You don't know if you'll like it, and you don't want to spoil the usual one.
+You want to try the tortilla with onion. You don't know if you'll like it, and you don't want to ruin the usual one.
 
 A single row of photos is no use: each one comes after the one before.
 
@@ -254,7 +254,7 @@ Do you make a copy of the folder?
 
 1. **What's in the photo?** You change `a.txt` and stage it. Then you change `b.txt`. What does `git status -s` print? If you commit now, what gets saved?
 
-2. **Reading the letters.** This came out of `git status -s`:
+2. **Reading the letters.** `git status -s` printed this:
 
    ```text
    MM photos.md
@@ -265,13 +265,13 @@ Do you make a copy of the folder?
 
    If you commit now, which changes go in? And which ones are left out?
 
-3. **“But I fixed it”.** A classmate writes “Welcom”, runs `git add`, sees the typo, fixes it, saves the file and commits. In the history it says “Welcom”. What happened? How do they fix it?
+3. **“But I fixed it”.** A classmate writes “Welcom” in `web.txt`, runs `git add`, sees the typo, fixes it, saves the file and commits. In the history it says “Welcom”. What happened? How do they fix it?
 
 4. **The exact command.** What do you type to see…
    - a) what you've changed and haven't staged yet?
    - b) what's going into the next commit?
 
-5. **Separating.** You've changed `chapter.md` and `figure.svg`, which go together, and a typo in `README.md`. Write the commands to leave it as two commits.
+5. **Separating.** You've changed `chapter.md` and `figure.svg`, which go together, and a typo in `README.md`. Write the commands that turn this into two commits.
 
 6. **True or false?**
    - a) `git add` saves the change in the history.
@@ -283,12 +283,12 @@ Do you make a copy of the folder?
 :class: afondo
 7. **A version that never existed.** With `git add -p` you've staged half the changes to a program. In your folder, the program works. Can you be sure the commit works?
 
-8. **Silence.** You've changed things, `git diff` shows nothing and you haven't made any commit. Give two possible reasons.
+8. **Silence.** You've changed things, `git diff` shows nothing and you haven't committed anything. Give two possible reasons.
 ::::
 
 ## Answers
 
-1. This comes out, with the `M` for `a.txt` in the first column and the one for `b.txt` in the second:
+1. You get this, with the `M` for `a.txt` in the first column and the one for `b.txt` in the second:
 
    ```text
    M  a.txt

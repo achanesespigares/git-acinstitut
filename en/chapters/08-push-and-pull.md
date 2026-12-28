@@ -50,17 +50,17 @@ When he clones, what will Bruno get: the files, or the whole history?
 "notas":[
 "Only Ada has the two commits. GitHub is empty.",
 "Nothing has traveled. Ada has only written down an address, and named it `origin`.",
-"**Now it has.** GitHub has the two commits and a `main`. And on Ada's computer `origin/main` has appeared: what she knows about GitHub.",
+"**Now they've traveled.** GitHub has the two commits and a `main`. And on Ada's computer `origin/main` has appeared: what she knows about GitHub.",
 "Bruno has **both commits**, the same names and the folder. He could already work without a connection."]}
 ```
 
 You only write `-u` the first time. It makes a note that your `main` goes with the one on GitHub, and from then on `git push` is enough.
 
-The first time you'll also be asked to sign in to your account. In the terminal, **your GitHub password doesn't work**: the browser opens, or you use a separate key. VS Code does it for you, and so does `gh auth login`. Keys belong to chapter 14.
+The first time you'll also be asked to sign in to your account. In the terminal, **your GitHub password doesn't work**: the browser opens, or you use a separate key. VS Code does it for you, and so does `gh auth login`. Keys come in chapter 14.
 
 For Bruno to be able to push, Ada has to have invited him.
 
-### 2 · Looking isn't bringing it in
+### 2 · Looking isn't pulling
 
 Ada improves the recipe and pushes it. We're back to the question from the beginning.
 
@@ -81,7 +81,7 @@ Bruno types `git fetch`. Will the recipe in his folder change?
 "And he merges it into his own, as in chapter 4. Now he has the six eggs."]}
 ```
 
-They're two different things: **finding out** and **merging it**. `git pull` does both in a row. It's what you'll use almost always.
+They're two different things: **finding out** and **merging**. `git pull` does both in a row. It's what you'll use almost always.
 
 `fetch` is for when you want to look before touching anything:
 
@@ -106,13 +106,13 @@ What will GitHub do with Bruno's commit: accept it, merge it or reject it?
 "notas":[
 "Two commits that grow from the same place. Bruno doesn't know anything about Ada's yet.",
 "**Rejected.** To put `main` on “With onion”, GitHub would have to let go of “More eggs”. It doesn't, and nothing has been lost.",
-"It has brought in Ada's commit, but it stops at the merge: there are two ways, and it wants to know how you put them together.",
+"It has brought in Ada's commit, but it stops at the merge: there are two paths, and it wants to know how to join them.",
 "`--no-rebase` means “with a merge commit”, as in chapter 4. Six eggs **and** onion.",
 "Now what Bruno has contains what Ada has. GitHub only has to move forward, and it accepts.",
 "And Ada receives it. All three have the same again."]}
 ```
 
-The message is scary, and it isn't an error: it's what keeps you from trampling on someone else's work. It's always fixed the same way: **pull, merge, push**.
+The message is scary, but nothing is broken: it's what keeps you from trampling on someone else's work. It's always fixed the same way: **pull, merge, push**.
 
 To keep `git pull` from stopping to ask, tell it once and for all:
 
@@ -137,13 +137,13 @@ None of that. A push carries **the commits on the branch you push, and its name*
 | The `git stash` drawer | It's yours alone |
 | The *reflog* and your configuration | They're yours alone |
 
-A file that's too big doesn't travel either. GitHub warns you from 50 MiB on and rejects anything over 100.
+A file that's too big doesn't travel either. GitHub warns you above 50 MiB and rejects anything over 100.
 
 “It's in Git” and “it's on GitHub” aren't the same thing. If your computer breaks, you'll have what you pushed, not what you committed.
 
 ### 5 · The habit
 
-Almost all the trouble in this part comes from going for days without talking to GitHub. Three gestures prevent it:
+Almost all the trouble in this part comes from going for days without talking to GitHub. Three habits prevent it:
 
 1. **When you start**, `git pull`.
 2. While you work, small commits.
@@ -158,7 +158,7 @@ That goes for working alone with two computers, too. The other computer is you, 
 | Copy a repository | `git clone` and the address | *Git: Clone* | The address is under the *Code* button |
 | Push a branch for the first time | `git push -u origin main` | *Publish Branch* | |
 | Push | `git push` | *Sync Changes*, which pulls first and then pushes | |
-| Find out without touching anything | `git fetch` | *Fetch*, in the three dots of *Source Control* | |
+| Find out without touching anything | `git fetch` | *Fetch*, under the three dots in *Source Control* | |
 | Bring in and merge | `git pull` | *Git: Pull* | |
 
 VS Code puts two numbers at the bottom, next to the name of the branch: the commits you have to pull and the ones you have to push.
@@ -179,7 +179,7 @@ The other way is to make your commits again on top of the ones that have arrived
 "A single line, and GitHub accepts it the first time."]}
 ```
 
-This doesn't break the rule from chapter 4: **nobody else had** the commit that Bruno makes again. That's why he can. To make it the normal thing, `git config --global pull.rebase true`.
+This doesn't break the rule from chapter 4: **nobody else had** the commit that Bruno makes again. That's why he can. To make that the default, `git config --global pull.rebase true`.
 
 ### 8 · Forcing
 
@@ -203,7 +203,7 @@ The same as in your hidden `.git` folder, and nothing else. Nobody is working th
 
 A repository like that is called *bare*, and you can make one yourself with `git init --bare`. In the viewers in this part, GitHub is one of those, on our computer. The commands and the answers are the real ones. The only thing missing is a few lines that GitHub's server adds and that start with `remote:`.
 
-And `origin/main` is, once again, a name that points to a commit. It's written in `.git/refs/remotes/origin/main`.
+And `origin/main` is, once again, a name that points to a commit. On Ada's computer, it's written in `.git/refs/remotes/origin/main`.
 ::::
 
 ## Connections
@@ -273,6 +273,6 @@ How do you suggest something without imposing it?
 
 ::::{div}
 :class: afondo
-7. E and F, the difference. It gets rejected because D is on GitHub and not in yours: if `main` moved to F, no name would lead to D.
+7. E and F, the difference. It gets rejected because D is on GitHub and not in your copy: if `main` moved to F, no name would lead to D.
 8. a) Yes, with `--force-with-lease`. b) **No.** The other three already have the old commit. Leave the commit as it is and correct it with another one.
 ::::

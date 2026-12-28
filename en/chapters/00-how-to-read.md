@@ -7,7 +7,7 @@ subtitle: What you need and what you're going to see
 
 For you, if you write something that changes every day: programs, notes, a book, a website. You don't need to know how to program.
 
-Hardly any of the examples contain code. They have a recipe for tortilla, which in Spain is a potato omelet and has nothing to do with the flatbread. The history of a four-line file fits in your head all at once. What happens to the recipe is what happens to a project with a thousand files.
+Hardly any of the examples contain code. They use a recipe for tortilla, because the history of a four-line file fits in your head all at once. (In Spain, a tortilla is a potato omelet: nothing to do with the flatbread.) What happens to the recipe is what happens to a project with a thousand files.
 
 ## Git and GitHub aren't the same thing
 

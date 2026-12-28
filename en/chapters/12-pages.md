@@ -56,10 +56,10 @@ It usually takes about a minute, and the page is at its address. Every time you 
 
 `index.html` is the name that's looked for when someone asks for an address without saying which file. If it isn't there, GitHub tries `index.md` and `README.md`, and turns them into a page. So a repository with a good README **is almost a website already**.
 
-### 2 · At which address it comes out
+### 2 · What address it gets
 
 :::{tip} Predict
-Ada's page says `src="/photo.jpg"`, with a slash in front. On her computer it shows up. What about once it's published?
+Ada's page says `src="/photo.jpg"`, with a slash in front. On her computer, with a local server, it shows up. What about once it's published?
 :::
 
 ```{anywidget} ../widgets/direccion.mjs
@@ -67,10 +67,10 @@ Ada's page says `src="/photo.jpg"`, with a slash in front. On her computer it sh
 ```
 
 - **Every repository has its folder.** Ada can have a hundred websites, one per repository.
-- **One is special.** If the repository is named like your address, `ada.github.io`, it comes out at the root, with nothing after it. Try it. It's the place for your personal page.
+- **One is special.** If the repository has the same name as your address, `ada.github.io`, its website is at the root, with nothing after it. Try it. It's the place for your personal page.
 - **The slash in front means “from the root”.** In `ada.github.io/tortilla/`, the root is `ada.github.io/`, and there's no photo there. Write the links **without the slash** and they'll work everywhere.
 
-It's the most common problem: “it shows up on my computer and not on the internet”. The second most common is capital letters. To a server, `Photo.jpg` and `photo.jpg` are two files.
+It's the most common problem: “it shows up on my computer but not on the internet”. The second most common is capital letters. To a server, `Photo.jpg` and `photo.jpg` are two files.
 
 ### 3 · When you have to cook
 
@@ -78,7 +78,7 @@ This book isn't written in HTML. It's made of Markdown files, like the ones in c
 
 You already know who. **Publishing is a workflow like the ones in chapter 11**, with two special steps at the end: saving the website and putting it in its place.
 
-This is the real one. It's the publication of this book's Spanish edition on December 25, 2026, with the seconds each step took and what it printed. The comments, the names of the steps and the book's own messages are translated here; everything else is as GitHub recorded it.
+This is the real one. It's the publication of this book's Spanish edition on December 25, 2026, with the seconds each step took and what it printed. The comments, the names of the jobs and steps, and the book's own messages are translated here; everything else is as GitHub recorded it.
 
 ```{anywidget} ../widgets/accion.mjs
 {"archivo":"datos/acciones/12-libro.json","titulo":"How this book was published","etiqueta":"3 · Build and publish","idea":"Two jobs, on two computers. The second one waits for the first.",
@@ -87,7 +87,7 @@ This is the real one. It's the publication of this book's Spanish edition on Dec
 "The computer is empty. The repository is cloned.",
 "The book's own check. If something is missing, the workflow stops **here**, and the website stays as it was.",
 "You need Node, a program that runs JavaScript. It already came with the computer, so it takes no time.",
-"MyST is installed, which is what turns the Markdown into pages.",
+"MyST is installed. It's what turns the Markdown into pages.",
 "**Cooking.** Out of 12 text files come 12 pages.",
 "The viewers' data is copied next to the pages.",
 "It asks GitHub how Pages is set up in this repository.",
@@ -126,7 +126,7 @@ And an advantage. If the website breaks, yesterday's can be made again. Everythi
 3. **Wait.** It usually takes minutes, and it can take up to a day.
 4. **Check *Enforce HTTPS*.** It's the padlock in the browser, and you don't pay for it.
 
-The order matters. If you point the domain to GitHub and nobody has asked for it there, someone else can ask for it.
+The order matters. If you point the domain to GitHub and nobody has claimed it there, someone else can claim it.
 
 This book's is done that way, and you can check it: `git.antonychanes.com` is a `CNAME` that points to `achanesespigares.github.io`. You **don't add the name of the repository** to the destination. GitHub knows which one it is from step 1.
 
@@ -158,7 +158,7 @@ Look at it on your phone. And open it in a private window: that way you see what
 :class: afondo
 ### 8 · The workflow, for you to copy
 
-This book's, without what only it needs. It publishes a folder called `web`:
+This book's, without the parts that only this book needs. It publishes a folder called `web`:
 
 ```{literalinclude} ../programs/publish.yml
 :language: yaml
@@ -170,11 +170,11 @@ Three things you can't see at first glance:
 - **`id-token: write`** lets the job prove who it is. `deploy-pages` asks for it, and without it, it fails.
 - **`concurrency`** puts the publications in line. If you push two commits in a row, they don't trample on each other.
 
-If your website has to be built, the steps go before `upload-pages-artifact`, and in `path` you put the folder where it's left.
+If your website has to be built, the steps go before `upload-pages-artifact`, and in `path` you put the folder where they leave the website.
 
 ### 9 · The program has to know where it's going to live
 
-Many website builders write the links with the slash in front. It's the problem from section 2, on a grand scale: the page comes out with no styles and no images.
+Many site generators write the links with the slash in front. It's the problem from section 2, on a grand scale: the page comes out with no styles and no images.
 
 You fix it by telling them the folder. In MyST and Jupyter Book, with a variable before you build:
 
@@ -184,20 +184,20 @@ You fix it by telling them the folder. In MyST and Jupyter Book, with a variable
           BASE_URL: /tortilla
 ```
 
-With your own domain, the website goes back to the root and **you have to remove it**. It's the first thing to look at when a website breaks on the very day it gets its new domain.
+With your own domain, the website goes back to the root and **you have to remove that line**. It's the first thing to look at when a website breaks on the very day it gets its new domain.
 
 ### 10 · So that nobody takes your domain
 
-You delete the repository and forget about the `CNAME` record. Your domain still points to GitHub, and nobody has it there anymore. Whoever asks for it will publish whatever they like **at your address**.
+You delete the repository and forget about the `CNAME` record. Your domain still points to GitHub, and nobody has it there anymore. Whoever claims it will publish whatever they like **at your address**.
 
 - When you take down a website, take down its record too.
-- **Verify the domain** in your account settings, under *Pages*, *Add a domain*. GitHub gives you a text to put in the domain. From then on, only you can use it, along with everything that hangs from it: if you verify `ada.com`, `recipes.ada.com` is covered.
+- **Verify the domain** in your account settings, under *Pages*, *Add a domain*. GitHub gives you some text to add to the domain's records. From then on, only you can use it, along with everything that hangs from it: if you verify `ada.com`, `recipes.ada.com` is covered.
 - Don't point “every name” to GitHub with `*.ada.com`. GitHub advises against it even when the domain is verified.
 ::::
 
 ## Connections
 
-- In Python, the `.py` file is what gets saved, and what gets run is made again when it changes. It's the same here: the source is saved, and the rest is manufactured.
+- In Python, the `.py` file is what gets saved, and what gets run is made again when it changes. It's the same here: the source is saved, and the rest is made from it.
 - In mathematics, you can get a thousand cases out of one proof. Nobody saves the cases: they save the proof.
 
 ```{anywidget} ../widgets/hilo.mjs
@@ -209,17 +209,17 @@ You delete the repository and forget about the `CNAME` record. Your domain still
 
 ## What is still missing
 
-Ada enters her page in a contest. On Monday one member of the jury reads it: four eggs.
+Ada enters her page in a contest. On Monday one of the judges reads it: four eggs.
 
 On Wednesday, Ada improves it: six eggs. The website updates itself, which is what we wanted.
 
-On Thursday another member of the jury reads it. **They argue, and they're both right.**
+On Thursday another judge reads it. **They argue, and they're both right.**
 
 A website shows the latest. Sometimes you need to be able to say “this one, and no other”.
 
 ## Exercises
 
-1. **Which address?** The username is `bruno`. Say where each repository's website comes out:
+1. **Which address?** The username is `bruno`. Say what address each repository's website gets:
    - a) `recipes`
    - b) `bruno.github.io`
    - c) `Notes-2027`
@@ -257,7 +257,7 @@ A website shows the latest. Sometimes you need to be able to say “this one, an
 1. a) `https://bruno.github.io/recipes/`. b) `https://bruno.github.io/`. c) `https://bruno.github.io/Notes-2027/`.
 2. a) **Yes.** b) **No**: it looks in `bruno.github.io/soup.jpg`. c) **No**: the capital letter makes it another file. d) **Yes**, but it will stop showing up if the repository is renamed or you give it a domain.
 3. a) **Yes.** b) **No**: someone has to store what people write, and there's no program of yours there. c) **Yes**: the reader's browser does the work. d) **No, never.** It's public.
-4. That the website was built again from the original file, where the mistake still was. That's where you correct it.
+4. The website was built again from the original file, where the mistake still was. That's where you correct it.
 5. The `/recipes` shouldn't be there. A `CNAME` points to a name, without folders: `bruno.github.io`.
 6. a) **False.** b) **False.** Nothing new is published, and the earlier one stays. c) **True**: it tries `index.md` and `README.md`.
 

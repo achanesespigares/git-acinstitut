@@ -15,3 +15,23 @@
 19-classroom.md | texto | La ley y la edad siguen siendo las de España, y se dice. La segunda viñeta y la tercera empiezan por «In Spain».
 20-profile.md | texto | «Tecnología de 2.º» y «Física de 2.º de Bachillerato» → «Technology project, year 2» y «High school physics, year 2».
 index.md | texto | La portada dice que se cita el libro en español, que es el que tiene el DOI.
+16-reviewing.md | bloque 6 | Erratas del original, abajo.
+18-first-book.md | bloque 1 | Erratas del original, abajo.
+04-merging.md | texto | caja.py → register.py. «the intermediate value theorem» junto a Bolzano (16): es el nombre que se usa en Estados Unidos.
+13-versions.md | texto | «jurado» → «judges», también en el 12.
+# --- Erratas del original: aquí están corregidas; el español no se ha tocado. Si se corrige en capitulos/, se borra la línea ---
+01-commit.md | texto | Apartado 6: Git no siempre se niega si falta el nombre; en muchos ordenadores se inventa uno a partir del equipo y avisa. Respuesta 6b: «no se entera hasta el commit» no es cierto (git status ya lo ve y git add ya guarda el contenido). «40 cifras» y «64 cifras» son caracteres, porque hay letras. «Un cero» es un byte cero.
+02-areas.md | texto | Ejercicio 3: la respuesta usa web.txt y el enunciado no lo nombra. Apartado 5: se pregunta por «las dos órdenes» y solo se ha presentado una. El aviso dice «cambios que nunca se han guardado», pero en el editor sí se guardaron.
+06-undoing.md | texto | «Ni aparece al copiar el proyecto»: con cp -r sí se copia el reflog; lo que no lo trae es clone. --hard no borra los archivos nuevos que Git no conoce. Lo que sale del cajón de git stash no está en el reflog: dura dos semanas, no un mes.
+07-readme.md | texto | «El esquema es Markdown como lo demás»: Mermaid es otro lenguaje; es texto como lo demás.
+08-push-and-pull.md | texto | «No es un error»: Git escribe «error:» en esa misma respuesta. .git/refs/remotes/origin/main no existe recién clonado (está en packed-refs).
+10-issues.md | texto | La tercera vista de Projects se llama Roadmap, no calendario (documentación de GitHub, diciembre de 2026). Las sub-issues no están en las casillas de la derecha, sino debajo de la descripción. «La rama principal» es la rama por defecto (default).
+11-actions.md | texto | «Lee la última línea»: la última de GitHub es siempre «Process completed with exit code 1»; lo útil está justo encima.
+12-pages.md | texto | Apartado 2: con la barra delante, la foto solo se ve en su ordenador si abre la página con un servidor local.
+13-versions.md | texto | Apartado 8: «el paso 4 del visualizador» es el de «Tu cita, con el tiempo», no el que queda más cerca.
+14-secrets.md | texto | .env no tiene que ir en .gitignore antes de crear el archivo, sino antes del siguiente git add. git filter-repo se niega si no es un clon recién hecho. Con git pull a secas ya no se unen dos historias que se han separado: Git pregunta cómo. Respuesta 8: los ocho incluyen también el tercero.
+16-reviewing.md | texto | Ejercicio 2: --stat ordena por la ruta, así que chapters/ va antes que cover.md.
+17-permissions.md | texto | «Con tres ya quedan solo dos cosas»: solo con tres concretos (main protegida, su carpeta e Internet). La ruta de las claves Fine-grained pasa por Personal access tokens.
+18-first-book.md | texto | myst init solo escribe .gitignore si la carpeta ya es un repositorio de Git. Con el orden del original, git add . guardaría todo _build (miles de archivos). Lo que puede fallar la primera vez es la ejecución, no el envío.
+19-classroom.md | texto | «Su línea»: el commit de Dani son tres líneas. De los diez commits de Carla, solo cuatro son erratas. El pull request desde la rama inicio no enseña lo que había en el primer commit. Con --date, git log sale perfecto, pero git log --format=fuller enseña la fecha de verdad.
+# Sin corregir, para decidir: 10, tabla del final, paso 8: borrar la rama está en el capítulo 9, no en el 8. 09: el pull request se titula «Con pimiento verde» y el commit de la unión, «Con pimiento».

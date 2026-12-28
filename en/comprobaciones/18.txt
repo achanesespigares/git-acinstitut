@@ -1,41 +1,44 @@
+== 1 · myst init solo escribe .gitignore dentro de un repositorio de Git
+sin git init: myst.yml 
+con git init: .gitignore myst.yml 
 == ej 2 · sin toc, el gazpacho sale entre las croquetas y la tortilla
 sale con un 0
+📖 Built index.md.
 📖 Built croquettes.md.
 📖 Built gazpacho.md.
-📖 Built index.md.
 📖 Built tortilla.md.
 📚 Built 4 pages for project.
 == ej 2 · con toc y sin apuntarlo, no sale
 sale con un 0
-📖 Built croquettes.md.
 📖 Built index.md.
 📖 Built tortilla.md.
+📖 Built croquettes.md.
 📚 Built 3 pages for project.
 == ej 3a · la lista cita uno que no existe: avisa y sigue, también con --strict
 sale con un 0
 ⛔️ myst.yml Table of contents entry does not exist: missing.md
-📖 Built croquettes.md.
 📖 Built index.md.
 📖 Built tortilla.md.
+📖 Built croquettes.md.
 📚 Built 3 pages for project.
 == ej 3c · falta una imagen: avisa, y con --strict termina mal
 sale con un 0
-⛔️ tortilla.md Cannot find image "no.png" in ~/recipes
-📖 Built croquettes.md.
 📖 Built index.md.
 📖 Built tortilla.md.
+📖 Built croquettes.md.
+⛔️ tortilla.md Cannot find image "no.png" in ~/recipes
 📚 Built 3 pages for project.
 sale con un 1
-⛔️ tortilla.md Cannot find image "no.png" in ~/recipes
-📖 Built croquettes.md.
 📖 Built index.md.
 📖 Built tortilla.md.
+📖 Built croquettes.md.
+⛔️ tortilla.md Cannot find image "no.png" in ~/recipes
 📚 Built 3 pages for project.
 == ej 7 · un enlace a un borrador: no avisa, y el borrador se publica tal cual
 sale con un 0
-📖 Built croquettes.md.
 📖 Built index.md.
 📖 Built tortilla.md.
+📖 Built croquettes.md.
 📚 Built 3 pages for project.
 # Paella
 

@@ -3,7 +3,7 @@
 El tiempo va hacia abajo. Un círculo a trazos: ese sitio no tiene ese commit. En verde, lo que acaba de llegar.⟹Time runs downward. A dashed circle: that place does not have that commit. In green, what has just arrived.
 <span>La terminal</span>⟹<span>The terminal</span>
 <h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
-"¿Dónde cambia algo cuando " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " escribe `" + P[k].orden + "`") + "? Toca todos los sitios que creas."⟹"Where does something change when " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " types `" + P[k].orden + "`") + "? Tap every place you think does."
+"¿Dónde cambia algo cuando " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " escribe `" + P[k].orden + "`") + "? Toca todos los sitios que creas."⟹"Where does something change when " + (P[k].tipo === "web" ? P[k].texto : N[P[k].quien] + " types `" + P[k].orden + "`") + "? Tap every place where you think it does."
 p.pr.estado === "Unido"⟹p.pr.estado === "Merged"
 ["receta.txt"]⟹["recipe.txt"]
 "Lo que enseña la web" : "Su carpeta"⟹"What the site shows" : "Their folder"

@@ -32,34 +32,34 @@
   },
   {
    "contesta": "empiezo",
-   "nuevo": "\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip it with a plate.\n",
-   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip it with a plate.\n",
+   "nuevo": "\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip the tortilla with a plate.\n",
+   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip the tortilla with a plate.\n",
    "archivos": [
     "README.md",
     "recipe.txt"
    ],
-   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip it with a plate.</li>\n</ol>\n"
+   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip the tortilla with a plate.</li>\n</ol>\n"
   },
   {
    "contesta": "pregunto",
    "nuevo": "\n## Something not working?\n\nSay so in the [issues](https://github.com/ada/tortilla/issues). Ada answers.\n",
-   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip it with a plate.\n\n## Something not working?\n\nSay so in the [issues](https://github.com/ada/tortilla/issues). Ada answers.\n",
+   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip the tortilla with a plate.\n\n## Something not working?\n\nSay so in the [issues](https://github.com/ada/tortilla/issues). Ada answers.\n",
    "archivos": [
     "README.md",
     "recipe.txt"
    ],
-   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip it with a plate.</li>\n</ol>\n<h2>Something not working?</h2>\n<p>Say so in the <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Ada answers.</p>\n"
+   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip the tortilla with a plate.</li>\n</ol>\n<h2>Something not working?</h2>\n<p>Say so in the <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Ada answers.</p>\n"
   },
   {
    "contesta": "usar",
    "nuevo": "\n## License\n\nYou can copy it and change it if you say where it comes from: [CC BY 4.0](LICENSE).\n",
-   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip it with a plate.\n\n## Something not working?\n\nSay so in the [issues](https://github.com/ada/tortilla/issues). Ada answers.\n\n## License\n\nYou can copy it and change it if you say where it comes from: [CC BY 4.0](LICENSE).\n",
+   "texto": "# Potato tortilla\n\nThe family recipe, tested on many Sundays. Serves four.\n\n## What you need\n\n- 4 eggs and 5 potatoes\n- A pan that doesn't stick\n- **One hour**\n\n## Getting started\n\n1. Open the [recipe](recipe.txt).\n2. Fry the potatoes over low heat.\n3. Let the eggs set, and flip the tortilla with a plate.\n\n## Something not working?\n\nSay so in the [issues](https://github.com/ada/tortilla/issues). Ada answers.\n\n## License\n\nYou can copy it and change it if you say where it comes from: [CC BY 4.0](LICENSE).\n",
    "archivos": [
     "LICENSE",
     "README.md",
     "recipe.txt"
    ],
-   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip it with a plate.</li>\n</ol>\n<h2>Something not working?</h2>\n<p>Say so in the <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Ada answers.</p>\n<h2>License</h2>\n<p>You can copy it and change it if you say where it comes from: <a href=\"LICENSE\">CC BY 4.0</a>.</p>\n"
+   "html": "<h1>Potato tortilla</h1>\n<p>The family recipe, tested on many Sundays. Serves four.</p>\n<h2>What you need</h2>\n<ul>\n<li>4 eggs and 5 potatoes</li>\n<li>A pan that doesn't stick</li>\n<li><strong>One hour</strong></li>\n</ul>\n<h2>Getting started</h2>\n<ol>\n<li>Open the <a href=\"recipe.txt\">recipe</a>.</li>\n<li>Fry the potatoes over low heat.</li>\n<li>Let the eggs set, and flip the tortilla with a plate.</li>\n</ol>\n<h2>Something not working?</h2>\n<p>Say so in the <a href=\"https://github.com/ada/tortilla/issues\">issues</a>. Ada answers.</p>\n<h2>License</h2>\n<p>You can copy it and change it if you say where it comes from: <a href=\"LICENSE\">CC BY 4.0</a>.</p>\n"
   }
  ]
 }

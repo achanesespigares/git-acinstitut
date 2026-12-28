@@ -2,7 +2,7 @@ nombres.length + " archivos"⟹nombres.length + " files"
 >Comprobar</button>⟹>Check</button>
 >Otra vez</button>⟹>Try again</button>
 title="Pantalla completa, para clase">Proyectar⟹title="Full screen, for class">Present
-"Bien visto. " : "Se te ha escapado. "⟹"Well spotted. " : "You missed this one. "
+"Bien visto. " : "Se te ha escapado. "⟹"Good catch." : "You missed this one. "
 <b>Aquí no hacía falta. </b>⟹<b>No need to comment here. </b>
 "Esta línea no cambia."⟹"This line doesn't change."
 "Has encontrado " + vistos + " de " + hay + "." : puesto.size ? "Comentas " + puesto.size + (puesto.size === 1 ? " línea." : " líneas.")⟹"You found " + vistos + " of " + hay + "." : puesto.size ? "You're commenting on " + puesto.size + (puesto.size === 1 ? " line." : " lines.")

@@ -9,23 +9,23 @@ subtitle: Where do you write down what's left to do?
 
 ## Starting point
 
-There are three notes on the refrigerator door: “salt missing”, “take a photo”, “what about without egg?”.
+There are three notes on the fridge door: “salt missing”, “take a photo”, “what about no egg?”.
 
 Each note says one thing. When it's done, it comes off. And if someone asks what's left, nobody has to remember: you look at the refrigerator.
 
 ## The question
 
-In a project there are always more ideas than time. Some of them people tell you, others occur to you on the bus, and others are problems someone has noticed.
+In a project there are always more ideas than time. Some come from other people, others occur to you on the bus, and others are problems someone has noticed.
 
 Where do they go, so that they don't depend on your memory? And how do they come off when they're done, without anyone having to remember to take them down?
 
 ## The idea
 
-| The refrigerator | On GitHub |
+| The fridge | On GitHub |
 |---|---|
 | A note | An ***issue***: a title, a number and a conversation |
 | Taking the note down | **Closing it**. It isn't deleted: you can always read it |
-| The refrigerator door | The *Issues* tab |
+| The fridge door | The *Issues* tab |
 | The notes in columns: to do, half done, done | A ***project*** |
 
 An *issue* is a matter to deal with. It can be a bug, an idea, a question or a task.
@@ -46,7 +46,7 @@ What happens:      both say “salt”
 What I expected:   that it would appear once
 ```
 
-With a program, add **how to repeat it**: what you did, step by step, until it failed. That's what helps the most.
+With a program, add **how to reproduce it**: what you did, step by step, until it failed. That's what helps the most.
 
 You open it in *Issues*, *New issue*. A title that makes sense on its own, the text and *Submit new issue*.
 
@@ -58,7 +58,7 @@ The *pull request* about the bell pepper was #1. What number will the first *iss
 
 ### 2 · Sorting without overdoing it
 
-To the right of each *issue* there are boxes for classifying it. With three or four notes you don't need them. With thirty, you do.
+To the right of each *issue* there are boxes for classifying it, and below its text, a button for splitting it up. With three or four notes you don't need them. With thirty, you do.
 
 | | What it's for | Example |
 |---|---|---|
@@ -73,7 +73,7 @@ What helps the most isn't classifying. It's **saying who**. A note that belongs 
 
 ### 3 · Closing by itself
 
-The note is done and it's still on the refrigerator. It always happens.
+The note is done and it's still on the fridge. It always happens.
 
 GitHub takes it down for you if you tell it to in the *pull request* or in the commit. It works with nine words: `close`, `closes`, `closed`, `fix`, `fixes`, `fixed`, `resolve`, `resolves` and `resolved`. One of them and the number.
 
@@ -90,7 +90,7 @@ Three things to know:
 
 - **It has to be one of the nine.** “Closing #4” only makes a link.
 - **Each number, with its own word.** “Fixes #2, #3” closes the first and mentions the second.
-- **It closes when it reaches the main branch**, which is usually `main`. While the *pull request* is open, nothing happens.
+- **It closes when it reaches the default branch**, which is usually `main`. While the *pull request* is open, nothing happens.
 
 ### 4 · The board
 
@@ -117,18 +117,18 @@ Press “Prediction”. At each step, say which cards change columns.
 "This move is made by hand: it says “I'm working on it”.",
 "Nothing. The link is there now, but the card waits.",
 "Nothing here either. Approved isn't merged.",
-"**Two things in a row**: the *pull request* closes the *issue*, and the board takes what's closed to *Done*.",
+"**Two things in a row**: the *pull request* closes the *issue*, and the board moves what's closed to *Done*.",
 "It works just as well in a commit message, if it reaches `main`.",
-"Nothing. `summer` isn't the main branch, and there those words have no effect.",
+"Nothing. `summer` isn't the default branch, and there those words have no effect.",
 "However it's closed, it ends up in *Done*."]}
 ```
 
 A new project comes with that rule in place: whatever is closed or merged goes to *Done*. The rest you drag yourself, or turn on in *Workflows*.
 
-The same project can be seen as a board, as a table or as a calendar. They're the same *issues*, looked at another way.
+The same project can be seen as a board, as a table or as a roadmap. They're the same *issues*, looked at another way.
 
 :::{note} Being tested, as of December 2026
-GitHub is adding a status of their own to *issues*: *Backlog*, *Todo*, *In progress*, *In review*… Some change by themselves: when you open a *pull request* with “Closes #4”, #4 moves to *In review*. The board only follows it if you turn on *Sync with issue status*, in *Workflows*. It may change.
+GitHub is giving *issues* a status of their own: *Backlog*, *Todo*, *In progress*, *In review*… Some change by themselves: when you open a *pull request* with “Closes #4”, #4 moves to *In review*. The board only follows it if you turn on *Sync with issue status*, in *Workflows*. It may change.
 :::
 
 ### 5 · The whole path
@@ -185,17 +185,17 @@ The search box understands filters, and you can combine them:
 | `is:open is:pr user-review-requested:@me` | What's waiting for **your** review |
 | `is:issue is:closed egg` | What has already been said about the egg |
 
-The last one is the one that saves the most time. Before you open one, check whether it has already been discussed.
+The last one is the one that saves the most time. Before you open an *issue*, check whether it has already been discussed.
 ::::
 
 ## Connections
 
 - In Python, a program that fails shows the kind of error, the line and the path that led to it. A good *issue* is just that, written by a person.
-- In mathematics, a small counterexample is worth more than “I don't think it always holds”. How to repeat a bug is its counterexample.
+- In mathematics, a small counterexample is worth more than “I don't think it always holds”. The steps to reproduce a bug are its counterexample.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Reducing a bug to the smallest case that repeats it."},
+{"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Reducing a bug to the smallest case that reproduces it."},
 {"libro":"sql","ruta":"/capitulos/agrupar","texto":"Counting and grouping cards, which is what a board does internally."}
 ]}
 ```
@@ -247,10 +247,10 @@ That's what part III is about.
 
 1. Which exercise (from which unit?), what it says and what they think it should say. For example: “Unit 2, exercise 3. The answer key says 12 and I get 14: I think the last term wasn't added”.
 2. a) **#7**. b) **None**: “repaired” isn't one of the nine words. c) Only **#7**. d) **#7 and #8**. e) **None.**
-3. That it hasn't been merged yet: approving isn't enough. Or that it wasn't going to the main branch.
+3. It hasn't been merged yet: approving isn't enough. Or it wasn't going into the default branch.
 4. a) ***Issue***: there's something to solve, and you don't have the solution. b) ***Pull request***: the solution comes with it. c) ***Issue***: first you talk about it.
 5. The *issues*, **#1 and #2**. The *pull request*, **#3**. The last *issue*, **#4**.
-6. a) **False.** It can be read and opened again. b) **False.** When it's merged or closed. c) **False.** They're the same ones: if you change one, it changes in both places. d) **True**, when it reaches the main branch.
+6. a) **False.** It can be read and opened again. b) **False.** When it's merged or closed. c) **False.** They're the same ones: if you change one, it changes in both places. d) **True**, when it reaches the default branch.
 
 ::::{div}
 :class: afondo

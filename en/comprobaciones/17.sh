@@ -6,7 +6,7 @@ base(){ nuevo; pon recipe.txt Tortilla "4 eggs" salt; c "First recipe"; rm -rf "
 echo "== 7 · un hook que no deja enviar a main"; base; mkdir hooks; cat > hooks/pre-push <<'H'
 #!/bin/sh
 while read from id to other; do
-  [ "$to" = refs/heads/main ] && echo "To main, with a pull request" && exit 1
+  [ "$to" = refs/heads/main ] && echo "main only takes pull requests" && exit 1
 done
 exit 0
 H

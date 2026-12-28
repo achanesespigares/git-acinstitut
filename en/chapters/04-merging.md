@@ -48,10 +48,14 @@ For `main` to have the onion, do you need a new commit?
 "notas":[
 "`onion` is one commit ahead. You're holding `main`.",
 "No commit has appeared: `main` has moved forward to where `onion` was. Git calls it a *fast-forward*.",
-"The branch has done its job. This time `-d` doesn't complain, because `main` gets to that commit too."]}
+"The branch has done its job. This time `-d` doesn't complain, because you can get to that commit from `main` too."]}
 ```
 
-### 2 · When the history has split
+You read it as “merge `onion` **into the branch I'm on**”. First you switch to the branch that should receive it, and then you merge.
+
+### 2 · The commit that comes from two places
+
+This time there really is something on both sides.
 
 :::{tip} Predict
 `main` has a commit that `onion` doesn't have, and the other way around. Is it enough for `main` to move forward?
@@ -92,7 +96,7 @@ That's why it's called a **three-way merge**. Copying one file over another isn'
 
 ### 4 · Who merges whom?
 
-You could have done it the other way around: stand on `onion` and bring in what's in `main`.
+You could have done it the other way around: switch to `onion` and bring in what's in `main`.
 
 :::{tip} Predict
 Will the resulting recipe be different? And which name will move?
@@ -119,9 +123,9 @@ Each branch works on its own. You merge them:
 ```text
 $ git merge --no-edit discount
 Merge made by the 'ort' strategy.
- till.py | 3 +++
+ register.py | 3 +++
  1 file changed, 3 insertions(+)
-$ python3 till.py
+$ python3 register.py
 ImportError: cannot import name 'total' from 'sums'
 ```
 
@@ -129,7 +133,7 @@ Not a single warning, and the program won't start. As far as Git was concerned t
 
 The same thing happens with text. One person takes the salt off the list, the other adds “put the salt in at the end”, and the merge comes out clean and absurd.
 
-**After merging, check.** Run the tests, or read it. In chapter 11, GitHub will do it for you.
+**After merging, check.** Run the tests, or read the result. In chapter 11, GitHub will do it for you.
 
 ### 6 · Try it on your computer
 
@@ -139,7 +143,7 @@ The same thing happens with text. One person takes the salt off the list, the ot
 | See the drawing | `git log --oneline --graph --all` | The *Graph* section | |
 | Delete the merged branch | `git branch -d onion` | *Git: Delete Branch* | *Delete branch* |
 
-If an editor opens when you merge, with some text already written, don't panic: it's the commit message. Save, close, and that's it. To make VS Code the one that opens it: `git config --global core.editor "code --wait"`.
+If an editor opens when you merge, with some text already written, don't panic: it's the commit message. Save, close, and that's it. To have it open in VS Code: `git config --global core.editor "code --wait"`.
 
 ::::{div}
 :class: afondo
@@ -175,7 +179,7 @@ After merging, that point changes: now it's the last commit from `onion` that yo
 
 ## Connections
 
-- With a Python set, `a | b` puts two sets together with no doubt at all: nothing has been “removed”, because a set has no before. Merging branches is harder for exactly that reason.
+- With a Python set, `a | b` puts two sets together without any doubt: nothing has been “removed”, because a set has no “before”. Merging branches is harder for exactly that reason.
 - In mathematics, the drawing is no longer a tree. A commit can have two before it, and even so you can never go around and come back to the same point. It's called a **directed acyclic graph**.
 
 ```{anywidget} ../widgets/hilo.mjs
@@ -212,9 +216,9 @@ Who wins?
    | rice | | rice |
    | | | coffee |
 
-4. **Only two sheets.** One version of a text has a paragraph that the other one doesn't have. A friend says, “let's leave it in, just in case”. What do they need to know? When would they be wrong?
+4. **Only two sheets.** One version of a document has a paragraph that the other one doesn't have. A friend says, “let's leave it in, just in case”. What do they need to know? When would they be wrong?
 
-5. **Clean merge, broken program.** Give an example of your own, with a program or with a text, where two changes get merged without a question and the result is wrong.
+5. **Clean merge, broken program.** Give an example of your own, with a program or a document, where two changes get merged without a question and the result is wrong.
 
 6. **True or false?**
    - a) When you merge `onion` into `main`, the `onion` branch disappears.

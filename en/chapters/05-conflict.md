@@ -11,7 +11,7 @@ subtitle: Who decides when two people change the same thing?
 
 Dinner was at eight. Ana, who's organizing it, changes it to nine. Bruno, without knowing, changes it to ten.
 
-What time is dinner? No rule knows. Not the last one to come in, not the average.
+What time is dinner? No rule knows. Not the latest change, not the average.
 
 Someone has to call Ana and Bruno, and ask.
 
@@ -38,7 +38,7 @@ What has happened to your files? And what's expected of you?
 The same rule as in chapter 4, with the recipe that was left hanging at the end of it.
 
 :::{tip} Predict
-On which of these four lines is it going to stop?
+On which of these four lines is Git going to stop?
 :::
 
 ```{anywidget} ../widgets/union.mjs
@@ -86,11 +86,11 @@ After you resolve it in the editor, how do you tell Git that it's done?
 {"archivo":"datos/historias/05-choque-1.json","titulo":"From the question to the commit","etiqueta":"3 · Resolving","idea":"Look at your folder after each command, and at when the commit appears.",
 "notas":[
 "Six potatoes in `main`. Three and an onion on the other branch.",
-"Git stops. In the history **nothing has changed**: not a commit, not a name that moved. The question is in your folder.",
+"Git stops. In the history **nothing has changed**: not one new commit, not one name moved. The question is in your folder.",
 "`git status` tells you which files are waiting for an answer, and the two ways out you have: continue or give up.",
 "You decide: four potatoes and an onion. It isn't either of the two versions, and that's fine. **You also delete the three markers.**",
 "Here `git add` means “this one is resolved”.",
-"And the commit closes the merge, with its two previous ones.",
+"And the commit completes the merge. It has two commits before it.",
 "The drawing is the same as for a merge with no questions."]}
 ```
 
@@ -105,7 +105,7 @@ If you run `git add` and leave a `=======` lying around, it saves it as is. Befo
 You've merged in a hurry, seven questions come up and you have to leave. You don't have to answer them today.
 
 :::{tip} Predict
-If you give up halfway, what's your folder like?
+If you give up halfway, what does your folder look like?
 :::
 
 ```{anywidget} ../widgets/grafo.mjs
@@ -120,7 +120,7 @@ Knowing this command exists takes away the fear of merging. **Try it with no str
 
 ### 5 · Sometimes it asks about lines that don't clash
 
-One person changes the eggs, and the other, the potatoes. They're different lines, but one comes right after the other:
+One person changes the eggs, and the other changes the potatoes. They're different lines, but one comes right after the other:
 
 :::{tip} Predict
 Will they merge on their own?
@@ -174,7 +174,7 @@ The usual markers show two sheets, and you already know that two aren't enough. 
 git config --global merge.conflictStyle zdiff3
 ```
 
-With the example from section 5, this comes out:
+With the example from section 5, you get this:
 
 ```text
 <<<<<<< HEAD
@@ -189,7 +189,7 @@ With the example from section 5, this comes out:
 >>>>>>> other
 ```
 
-In the middle, between `|||||||` and `=======`, what it said **before**. Now you can see at a glance who touched what. It's one line of configuration, and there's no going back: once you get used to it, you don't want the other one.
+In the middle, between `|||||||` and `=======`, is what it said **before**. Now you can see at a glance who touched what. It's one line of configuration, and there's no going back: once you get used to it, you don't want the other one.
 
 ### 9 · Photos and documents
 
@@ -200,7 +200,7 @@ warning: Cannot merge binary files: photo.png (HEAD vs. other)
 CONFLICT (content): Merge conflict in photo.png
 ```
 
-It leaves yours in the folder, and you have to choose one whole. To take the other one: `git restore --theirs photo.png`. Then `git add` and `git commit`, as usual.
+It leaves yours in the folder, and you have to choose one of the two, whole. To take the other one: `git restore --theirs photo.png`. Then `git add` and `git commit`, as usual.
 
 The same goes for a Word document or a PDF. It's one of the reasons to write in plain text if you're going to work with other people.
 ::::
@@ -208,7 +208,7 @@ The same goes for a Word document or a PDF. It's one of the reasons to write in 
 ## Connections
 
 - Rust doesn't let two parts of a program change the same piece of data at once: the compiler refuses. Git does let you, each of you in your own copy, and asks when you put them together.
-- It's the same underlying problem that a shared document or a spreadsheet with two people in it has. What changes is **when** it gets decided: at every keystroke, or whenever you like.
+- It's the same underlying problem as in a shared document, or a spreadsheet with two people in it. What changes is **when** it gets decided: at every keystroke, or whenever you like.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
@@ -219,7 +219,7 @@ The same goes for a Word document or a PDF. It's one of the reasons to write in 
 
 ## What is still missing
 
-You've merged, answered in a hurry and committed. The next day you realize: you chose the wrong version.
+You've merged, answered in a hurry and committed. The next day you notice: you chose the wrong version.
 
 The commit is already made, and commits can't be changed.
 
@@ -239,7 +239,7 @@ Can you undo something that can't be changed?
    bring dessert
    ```
 
-   It used to say “at 8”. What did you change? What did the other branch change? How would you leave the file?
+   It used to say “at 8”. What did you change? What did the other branch change? What would you write in the file?
 
 2. **Does it ask or not?** Two branches change…
    - a) different files.
@@ -278,9 +278,9 @@ Can you undo something that can't be changed?
 
 ## Answers
 
-1. You changed the time, from 8 to 9. The other branch changed that same line to the place. Both things are probably right: “at 9, at Ana's place”. It's an answer that **wasn't in either of the two**. And it's worth asking whether Ana meant to remove the time.
+1. You changed the time, from 8 to 9. The other branch replaced that same line with the place. Both things are probably right: “at 9, at Ana's place”. It's an answer that **wasn't in either of the two**. And it's worth asking whether Ana meant to remove the time.
 2. a) It **doesn't** ask. b) **No**: there are untouched lines in between. c) **No**: both say the same. d) **Yes.**
-3. Someone resolved the conflict without deleting the markers and saved it. To Git they're ordinary text: `git add` told it that this was resolved, and it believed it. `git diff --check` would have caught it.
+3. Someone resolved the conflict without deleting the markers and committed it. To Git they're ordinary text: `git add` told it that this was resolved, and it believed it. `git diff --check` would have caught it.
 4. `git merge --abort`, and start again with `git merge`.
 5. `git switch main`, `git merge onion`, edit the file, `git add recipe.txt`, `git commit`.
 6. a) **False.** Two people worked on the same thing, that's all. b) **True.** There's no new commit and no name moves. c) **False.** You can write something else. d) **True.**
@@ -288,5 +288,5 @@ Can you undo something that can't be changed?
 ::::{div}
 :class: afondo
 7. `main` changed the number of rooms, from 18 to 20. `hours` added the days. Both stay: “The museum opens at 10, Tuesday to Sunday, and has 20 rooms.”
-8. It asks. It answers `CONFLICT (modify/delete)`, one side changed it and the other deleted it, and it leaves the file in your folder. If you want it, `git add gazpacho.txt`. If not, `git rm gazpacho.txt`. And then, the commit.
+8. It asks. It answers `CONFLICT (modify/delete)`: one side changed it and the other deleted it. And it leaves the file in your folder. If you want it, `git add gazpacho.txt`. If not, `git rm gazpacho.txt`. And then, the commit.
 ::::

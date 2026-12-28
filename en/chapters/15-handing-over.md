@@ -61,8 +61,8 @@ None. A brief doesn't say how to do it. **It says which submissions you'll be ab
 
 1. **What's missing**, with the facts only you know. The 200 ml aren't in any file.
 2. **Where**, so that it doesn't fix what it shouldn't.
-3. **What not to do**, for what you'd do without thinking and someone else can't guess.
-4. **How you'll know it's done**, and it's better if it's a command you can run. That way, it can also check for itself before telling you it has finished.
+3. **What not to do**, for what goes without saying for you and someone else can't guess.
+4. **How you'll know it's done**, and it's better if it's a command you can run. That way, the agent can also check for itself before telling you it has finished.
 
 The fourth is the cheapest, because you already have the check. And it's the one that saves the most: without it, the only test is you.
 
@@ -70,7 +70,7 @@ The fourth is the cheapest, because you already have the check. And it's the one
 
 In chapter 3 you saw that a branch is a name, and that when you switch branches your folder changes. With a helper, that's a problem: if they switch branches, **they switch yours too**, in the middle of a sentence.
 
-Git can have the same repository in two folders at once. Each one, with its own branch:
+Git can have the same repository in two folders at once, each with its own branch:
 
 ```{anywidget} ../widgets/carpetas.mjs
 {"archivo":"datos/carpetas/15-carpeta.json","titulo":"Two folders, one history","etiqueta":"2 · git worktree","idea":"On the left, you work. On the right, the agent. Below, the history, which is the same one.",
@@ -78,7 +78,7 @@ Git can have the same repository in two folders at once. Each one, with its own 
 "Your usual repository, with one folder.",
 "You're busy with your own work. You've changed the eggs and **you haven't saved it yet**.",
 "You ask for another folder with a new branch. Look at the eggs on the right: there are 4. It comes from the last commit, so **what you hadn't saved isn't there**.",
-"The agent works in its own. Your file doesn't move.",
+"The agent works in its own. Your file doesn't change.",
 "And it saves it on its branch.",
 "You can already see its commit. There was no need for `push` or `pull`, because **they aren't two copies: it's the same history**.",
 "You look at what it has done without leaving your folder. That's what chapter 16 is about.",
@@ -88,7 +88,7 @@ Git can have the same repository in two folders at once. Each one, with its own 
 "And the name too. The history stays."]}
 ```
 
-Before it starts, two seconds: `git status`. **Make sure your own work is saved.** If something goes wrong, you'll know which lines are its and which are yours. It's the point you'll always be able to go back to.
+Before the agent starts, take two seconds: `git status`. **Make sure your own work is saved.** If something goes wrong, you'll know which lines are the agent's and which are yours. It's the point you'll always be able to go back to.
 
 ### 3 · The note on the fridge
 
@@ -120,7 +120,7 @@ The `README.md` from chapter 7 is for the people who arrive. This one is for who
 - **What can't be worked out.** It can already see that it's a recipe. That the amount goes first, it can't.
 - **When it gets the same thing wrong twice, write it down.**
 
-It's a note, not a lock. It will almost always go along with it. What happens on the day it doesn't is in chapter 17.
+It's a note, not a lock. The agent will almost always go along with it. What happens on the day it doesn't is in chapter 17.
 
 :::{note} As of December 25, 2026
 [AGENTS.md](https://agents.md) is an open format looked after by a foundation, the Agentic AI Foundation, within the Linux Foundation. Codex, Copilot, Gemini CLI and many other tools read it. **Claude Code** has read it since version 2.1.277, and only if there isn't a `CLAUDE.md`. If you have both, put `@AGENTS.md` on the first line of the second one.
@@ -186,7 +186,7 @@ It points to yours. Everything else follows from there:
 |---|---|
 | The commits, the branches and the tags | Which branch it's on |
 | The settings and the remotes | The files and what's staged with `add` |
-| What you set aside with `git stash` | What Git ignores |
+| What you set aside with `git stash` | The files Git ignores |
 
 Two consequences that come as a surprise:
 
@@ -217,7 +217,7 @@ And there's another limit that isn't Git's. Three submissions are three reviews,
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/specification","texto":"What goes in, what comes out and how it's checked, before writing any code."},
 {"libro":"ia","ruta":"/capitulos/pedir","texto":"How a model's answer changes depending on what you ask it for."},
-{"libro":"ia","ruta":"/capitulos/agentes","texto":"What an agent does on the inside, one loop at a time."}
+{"libro":"ia","ruta":"/capitulos/agentes","texto":"What an agent does internally, one pass at a time."}
 ]}
 ```
 
@@ -241,7 +241,7 @@ Do you merge it?
    - a) “Images go in the `images` folder”
    - b) “In chapter 3, figure 2 is upside down”
    - c) “Nothing gets published with students' names in it”
-   - d) “Decimals, with a point”
+   - d) “Write decimals with a point”
 
 4. **Would you hand it over?** And if not, why not?
    - a) Changing “e-mail” to “email” on 40 pages
@@ -274,6 +274,6 @@ Do you merge it?
 
 ::::{div}
 :class: afondo
-7. On its branch, which is still there. `git branch` shows it, and `git log agent/oil`, its commits. `remove` takes away the folder and doesn't touch the history.
+7. On its branch, which is still there. `git branch` shows it, and `git log agent/oil` shows its commits. `remove` takes away the folder and doesn't touch the history.
 8. **The title.** It touches every file, so it would clash with the other three when you merge. The first three are in different files.
 ::::

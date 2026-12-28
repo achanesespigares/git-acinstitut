@@ -49,7 +49,7 @@ Find your case here. Each command has its section.
 
 ### 2 · Fixing the last one
 
-You've committed and, right afterwards, you see the typo: “More egs”.
+You've committed and, right after that, you see the typo: “More egs”.
 
 :::{tip} Predict
 To *amend* is to correct. Will the commit change, or will there be another one?
@@ -90,7 +90,7 @@ It doesn't have to be the last one. You can undo a commit from a month ago, and 
 With `git reset`, the name you're holding goes back to an earlier commit. What you decide is **what it does with the other two areas**.
 
 :::{tip} Predict
-All three remove the commit “More potatoes”. In which of them are the five potatoes still in your folder?
+It has three options, and all three remove the commit “More potatoes”. In which of them are the five potatoes still in your folder?
 :::
 
 ```{anywidget} ../widgets/zonas.mjs
@@ -107,7 +107,7 @@ All three remove the commit “More potatoes”. In which of them are the five p
 "All three areas have five potatoes, which is what the last commit saved.",
 "All three areas go back. In your folder there are three potatoes.",
 "Nothing to report: everything is as it was in the first recipe."]}],
-"titulo":"Three strengths","etiqueta":"4 · git reset","idea":"`main~1` is the commit before `main`. Compare the three tabs."}
+"titulo":"Three levels of force","etiqueta":"4 · git reset","idea":"`main~1` is the commit before `main`. Compare the three tabs."}
 ```
 
 | | The history | What's staged | Your folder |
@@ -116,10 +116,10 @@ All three remove the commit “More potatoes”. In which of them are the five p
 | `--mixed` | Goes back | Goes back | Stays |
 | `--hard` | Goes back | Goes back | **Goes back** |
 
-The first one is ideal for turning three small commits into one: you go back three with `--soft` and commit all at once.
+The first one is ideal for turning three small commits into one: you go back three with `--soft` and make a single commit.
 
 :::{warning} Before a `--hard`, `git status`
-It wipes out any uncommitted change, without asking. The commit you remove can be recovered. What you were writing can't.
+It wipes out any uncommitted change to the files Git already knows about, without asking. The commit you remove can be recovered. What you were writing can't.
 :::
 
 ### 5 · Finding what's lost
@@ -144,7 +144,7 @@ The *reflog* is Git's best safety net, and hardly anyone knows about it. Any dis
 
 If you don't want to move `main`, give it a name and take your time looking at it: `git branch rescue 4369e42`.
 
-It has two limits. It's **only on your computer**: it doesn't travel to GitHub or appear when the project is copied. And it isn't forever: by default, Git keeps for a month what has been left without a name.
+It has two limits. It's **only on your computer**: it doesn't travel to GitHub, and it doesn't come along when someone clones the project. And it isn't forever: by default, Git keeps for a month what has been left without a name.
 
 ### 6 · Setting this aside for a moment
 
@@ -174,7 +174,7 @@ New files don't go into the drawer unless you ask, with `git stash -u`.
 
 No command in this chapter recovers what **never** went through Git. There are only a few ways to lose it, and it's worth knowing them:
 
-- `git restore file`, which overwrites your folder.
+- `git restore file`, which overwrites that file in your folder.
 - `git reset --hard`, if you had uncommitted changes.
 - `git clean -f`, which deletes the new files that Git doesn't know.
 - Deleting the file by hand before you've committed it.
@@ -185,7 +185,7 @@ The defense is the same for all of them: **make small commits, and often**. On y
 
 | | In the terminal | In VS Code | On github.com |
 |---|---|---|---|
-| Fix the last one | `git commit --amend` | On the arrow of the *Commit* button, *Commit (Amend)* | |
+| Fix the last one | `git commit --amend` | The arrow on the *Commit* button, then *Commit (Amend)* | |
 | Remove the last one and keep what you wrote | `git reset --soft HEAD~1` | *Commit*, *Undo Last Commit* | |
 | Undo one you've already shared | `git revert 4369e42` | | *Revert*, on the merged *pull request* |
 | Set aside and get back | `git stash` and `git stash pop` | *Git: Stash* and *Git: Pop Latest Stash* | |
@@ -227,7 +227,7 @@ Git cleans up from time to time, with `git gc`. These are the time limits if you
 
 A commit without a name lasts **at least** a month. If you need more time, give it a name: it's free.
 
-The `git stash` drawer is a commit too. When you empty it, Git prints its identifier, `Dropped refs/stash@{0} (66922c5…)`. If you change your mind, `git stash apply 66922c5` gives it back to you.
+The `git stash` drawer is a commit too, but once you empty it, the *reflog* doesn't have it, and it can be gone in two weeks. When you empty it, Git prints its identifier, `Dropped refs/stash@{0} (66922c5…)`. If you change your mind, `git stash apply 66922c5` gives it back to you.
 ::::
 
 ## Connections
@@ -259,7 +259,7 @@ That's what part II is about.
    - d) Your last three commits are “test”, “another” and “now it works”, and you want them to be one.
    - e) You used `-D` to delete a branch you needed.
 
-2. **Three strengths.** The last commit added the line `C` to a file that had `A` and `B`. Which lines are in your folder and which lines are staged after `git reset --soft HEAD~1`, after `--mixed` and after `--hard`?
+2. **Three levels of force.** The last commit added the line `C` to a file that had `A` and `B`. Which lines are in your folder and which lines are staged after `git reset --soft HEAD~1`, after `--mixed` and after `--hard`?
 
 3. **One more or one less?** You have five commits. How many does `git log` show after…
    - a) `git revert --no-edit HEAD`?
@@ -278,7 +278,7 @@ That's what part II is about.
 
    What happened? Which command do you type?
 
-5. **Does it come back or not?** Someone runs `git reset --hard HEAD~1`. They also had half a page written that wasn't committed in Git. What can they recover, and what can't they?
+5. **Does it come back or not?** Someone runs `git reset --hard HEAD~1`. They had also written half a page and hadn't committed it. What can they recover, and what can't they?
 
 6. **True or false?**
    - a) `git revert` deletes a commit from the history.
@@ -298,9 +298,9 @@ That's what part II is about.
 1. a) `git commit --amend`. b) `git revert` with its identifier: it's already shared. c) `git restore --staged draft.txt`. d) `git reset --soft HEAD~3` and a `git commit` with a good message. e) `git reflog` to find its last commit and `git branch name identifier`.
 2. With `--soft`: `A B C` in the folder and `A B C` staged. With `--mixed`: `A B C` in the folder and `A B` staged. With `--hard`: `A B` in both places.
 3. a) **Six**: it adds one. b) **Four.** c) **Five**: it swaps the last one for another.
-4. There were three commits, they went back to the first one with a `reset` and from there made “With bell pepper”. `git branch rescue 0ca5d45` gives “With onion” a name, and `main` doesn't move. After that, the two branches can be merged.
+4. You had three commits, went back to the first one with a `reset` and made “With bell pepper” from there. `git branch rescue 0ca5d45` gives “With onion” a name, and `main` doesn't move. After that, the two branches can be merged.
 5. The commit, **yes**: it's in the *reflog*. The half page, **no**: Git never had it. Their editor may have it. VS Code, for example, has its own history for each file, in *Timeline*.
-6. a) **False.** It adds one that does the opposite. b) **True.** c) **False.** It's only on her computer. d) **True.** One month, unless you've changed it.
+6. a) **False.** It adds one that does the opposite. b) **True.** c) **False.** It's only on their computer. d) **True.** One month, unless you've changed it.
 
 ::::{div}
 :class: afondo

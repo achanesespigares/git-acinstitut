@@ -1,6 +1,6 @@
 ---
-title: "Your profile as a shop window"
-subtitle: What does someone see who comes in for two minutes?
+title: "Your profile as a store window"
+subtitle: What does someone who drops in for two minutes see?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs
@@ -19,7 +19,7 @@ Nobody is fooling anybody. **The kitchen is for working, and the window is for p
 
 Dani has eight repositories. They're Dani's kitchen, and that's fine.
 
-But the name is a link. It gets clicked by whoever offers internships, by a teacher, by someone who has seen a comment. They don't know Dani and they have two minutes. What do they come away with?
+But Dani's name is a link. The people who click it are someone who offers internships, a teacher, someone who has seen one of Dani's comments. They don't know Dani and they have two minutes. What do they come away with?
 
 ## The idea
 
@@ -44,13 +44,13 @@ With three spots you can answer all four. With which ones?
 :::
 
 ```{anywidget} ../widgets/escaparate.mjs
-{"titulo":"Dani's window","etiqueta":"1 · Three spots","idea":"Tap a repository to pin it. Each one has written on it which questions it answers. On GitHub there's room for six: here we play with three.","sitios":3,
+{"titulo":"Dani's window","etiqueta":"1 · Three spots","idea":"Tap a repository to pin it. Each one says which questions it answers. On GitHub there's room for six: here you get three.","sitios":3,
 "preguntas":{"hace":"What can they do?","acaba":"Do they finish what they start?","explica":"Can they explain it?","equipo":"Do they work with others?"},
 "repos":[
-{"nombre":"python-exercises","que":"","dice":{},"pega":"forty files without saying what they are. There's work in it, and you can't see it."},
+{"nombre":"python-exercises","que":"","dice":{},"pega":"forty files, and nothing says what they are. There's work in it, and you can't see it."},
 {"nombre":"party-tortillas","que":"How many tortillas it takes for 120 people. A project by four of us","dice":{"equipo":"With three others. Found a mistake in the math and said so nicely"}},
 {"nombre":"test1","que":"","dice":{},"pega":"it's empty."},
-{"nombre":"potato-counter","que":"You say how many of you there are and it makes your shopping list. In Python, with tests","dice":{"hace":"Programs in Python, and checks the results"}},
+{"nombre":"potato-counter","que":"Tell it how many people are coming and it makes your shopping list. In Python, with tests","dice":{"hace":"Programs in Python, and checks the results"}},
 {"nombre":"vscode","que":"Visual Studio Code","dice":{},"pega":"it's a copy of a very well-known program, and nothing has been changed."},
 {"nombre":"recipes","que":"A recipe book you can read on your phone","dice":{"acaba":"There's a website, it opens and it's complete","explica":"You can follow it without knowing anything"}},
 {"nombre":"final-test-2","que":"","dice":{},"pega":"there's no telling what the test was for."},
@@ -58,7 +58,7 @@ With three spots you can answer all four. With which ones?
 "notas":["If you don't pin anything, GitHub puts up the ones it calls *popular*. It doesn't know which ones are yours.","There are still questions without an answer.","**All four, with three repositories.** The other five are still there."]}
 ```
 
-Of the eight, four don't say anything. Not because they're bad: `python-exercises` is two months of work. **It's that nobody has told anyone.** With a sentence and a README, it would already say something.
+Of the eight, four don't say anything. Not because they're bad: `python-exercises` is two months of work. **It's that nobody has said what's in them.** With a sentence and a README, it would say something.
 
 :::{note} As of December 25, 2026
 GitHub's guide to looking for a job recommends pinning **three to five** projects, and warns that recruiters usually look at them for a couple of minutes. ([The guide](https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume).) You pin them from your profile, in *Customize your pins*.
@@ -70,18 +70,18 @@ For each of the three, ten minutes:
 
 | What | Where | An example |
 |---|---|---|
-| A sentence that tells what it is | In the repository, the gear next to *About* | “You say how many of you there are and it makes your shopping list” |
+| A sentence that tells what it is | In the repository, the gear next to *About* | “Tell it how many people are coming and it makes your shopping list” |
 | The link to whatever can be opened | In the same place, *Website* | The website from chapter 12 |
 | The first three lines of the README | `README.md` | What it is, who it's for, how to use it |
 | An image | In the README | What you see when you use it |
 
-The sentence tells **what it does for the reader**. “Final Python project” is about you. “You say how many of you there are and it makes your shopping list” is about what it does.
+The sentence tells **what it does for the reader**. “Final Python project” is about you. “Tell it how many people are coming and it makes your shopping list” is about what it does.
 
 And whatever you no longer touch, mark it: *Settings*, *Archive this repository*. It can still be read, and it stops looking abandoned.
 
 ### 3 · A README for you
 
-There's a special repository. If it has **the same name as your username**, it's public and it has a `README.md`, it appears at the top of your profile. Dani, who on GitHub is `dani-counts`, creates `dani-counts/dani-counts`:
+There's a special repository. If it has **the same name as your username**, is public and has a `README.md`, it appears at the top of your profile. Dani, who on GitHub is `dani-counts`, creates `dani-counts/dani-counts`:
 
 ```markdown
 # Hi, I'm Dani
@@ -102,7 +102,7 @@ Below that there's a year in little squares. Each day you've done something turn
 
 ```{anywidget} ../widgets/cuadro.mjs
 {"titulo":"Does it color a square?","etiqueta":"4 · A commit from today","idea":"It isn't recorded: it applies the rules in GitHub's documentation. Change one thing at a time.",
-"reglas":[{"si":"With an email from your account","no":"With another email","porque":"GitHub doesn't know it's you. Add that email to your account and **it will show up**, even if the commit is old."},{"si":"On the main branch","no":"On another branch","porque":"Only the main one and `gh-pages` count. When you merge it, it will count."},{"si":"In a repository of yours","no":"In a fork","porque":"In a copy it doesn't count. If you propose the change and it gets merged into the original, it does."},{"si":"Public","no":"Private","porque":"It counts, and only you can see it. You can choose to have the private ones shown. Other people will see that there was something that day, not what."}],
+"reglas":[{"si":"With an email address that's on your account","no":"With a different one","porque":"GitHub doesn't know it's you. Add that address to your account and **it will show up**, even if the commit is old."},{"si":"On the default branch","no":"On another branch","porque":"Only the default one and `gh-pages` count. When you merge it, it will count."},{"si":"In a repository of yours","no":"In a fork","porque":"In a copy it doesn't count. If you propose the change and it gets merged into the original, it does."},{"si":"Public","no":"Private","porque":"It counts, and only you can see it. You can choose to have the private ones shown. Other people will see that there was something that day, not what."}],
 "notas":["**It shows.** And it doesn't say whether it was a comma or a chapter.","**It doesn't show.** The commit is there, and Git stores it all the same. Only the square is missing:"]}
 ```
 
@@ -138,7 +138,7 @@ You can fix it in a minute:
 git config --global user.email "1234567+dani-counts@users.noreply.github.com"
 ```
 
-The squares still come out, because GitHub knows whose it is. **It works from now on.** Earlier *commits* already have the other one, and changing them means rewriting history. Chapter 14.
+The squares still show up, because GitHub knows that address is yours. **It works from now on.** Earlier *commits* already have the other one, and changing them means rewriting history. Chapter 14.
 
 While you're at it, look at the rest with a stranger's eyes:
 
@@ -154,14 +154,14 @@ While you're at it, look at the rest with a stranger's eyes:
 | A teacher | A book or some class notes that open on a phone, an assignment that someone else can reuse | Your students' repositories. **Those aren't for showing** |
 | A researcher | The code for a paper, with its DOI and how to repeat it | Fifteen folders called `analysis-v3` |
 
-In all three it's the same question: **what can whoever comes in do?** Use it, read it, repeat it. If they can do something, they come back.
+In all three it's the same question: **what can a visitor do with it?** Use it, read it, repeat it. If they can do something, they come back.
 
 ### 7 · Try it
 
 | Look at | How |
 |---|---|
 | What a stranger sees | Your profile in a private window, without being signed in |
-| What people understand in two minutes | Show it to someone, with a clock, and have them tell you what you do |
+| What people understand in two minutes | Show it to someone, with a timer, and have them tell you what you do |
 | Which email address your *commits* have on them | `git log -1 --format="%an <%ae>"` |
 | Whether there are broken links | Click them on your phone |
 
@@ -169,9 +169,9 @@ In all three it's the same question: **what can whoever comes in do?** Use it, r
 :class: afondo
 ### 8 · Your page
 
-If the repository is called `username.github.io`, what you publish with Pages comes out at the root: `https://dani-counts.github.io/`. The others hang from there, `…/recipes/`. It's chapter 12.
+If the repository is called `username.github.io`, what you publish with Pages appears at the root: `https://dani-counts.github.io/`. The others go under it, `…/recipes/`. It's chapter 12.
 
-It's good for what doesn't fit in a profile: telling the story of a project slowly, bringing together what's in several places. And it can have your domain. With one of your own, the day you change tools **the address is still yours**.
+It's good for what doesn't fit in a profile: taking your time to tell the story of a project, bringing together what's in several places. And it can have your domain. With one of your own, the day you change tools **the address is still yours**.
 
 ### 9 · If you publish research
 
@@ -191,15 +191,15 @@ It's good for what doesn't fit in a profile: telling the story of a project slow
 | [5](05-conflict.md) | A conflict isn't an error. It's a question only you can answer. |
 | [6](06-undoing.md) | What you've saved almost always comes back. What you haven't, almost never. |
 | [7](07-readme.md) | The README is the first thing people read, and sometimes the only thing. |
-| [8](08-push-and-pull.md) | What travels is what's saved, and when you say so. |
+| [8](08-push-and-pull.md) | Only what you've saved travels, and only when you say so. |
 | [9](09-pull-request.md) | A *pull request* proposes. It doesn't impose. |
 | [10](10-issues.md) | What's missing gets written down where others can see it. |
-| [11](11-actions.md) | What always gets checked the same way, let a workflow check it. |
+| [11](11-actions.md) | If something always gets checked the same way, let a workflow check it. |
 | [12](12-pages.md) | Pages shows a folder at an address. Nothing more. |
-| [13](13-versions.md) | A website shows the latest. A DOI, this one and no other. |
+| [13](13-versions.md) | A website shows the latest version. A DOI shows this one and no other. |
 | [14](14-secrets.md) | A key that has gotten out gets changed. Deleting it isn't enough. |
 | [15](15-handing-over.md) | What isn't in the brief, you can't complain about. |
-| [16](16-reviewing.md) | That it's green doesn't mean it's right. |
+| [16](16-reviewing.md) | Just because it's green doesn't mean it's right. |
 | [17](17-permissions.md) | A sign isn't a lock. |
 | [18](18-first-book.md) | A book is a folder with an order. |
 | [19](19-classroom.md) | You read the history. You don't count it. |
@@ -207,7 +207,7 @@ It's good for what doesn't fit in a profile: telling the story of a project slow
 
 ## Connections
 
-- In a well-written math problem, the result has a box around it and the working is underneath, for anyone who wants to see it. A profile is just that.
+- In a well-written math problem, the result has a box around it and the steps are underneath, for anyone who wants to see it. A profile is just that.
 - A table of contents chooses. An inventory puts in everything. **Whoever arrives needs a table of contents.**
 
 ```{anywidget} ../widgets/hilo.mjs
@@ -220,7 +220,7 @@ It's good for what doesn't fit in a profile: telling the story of a project slow
 
 ## The last thing still missing
 
-We started with a photo of the table and four things written on the back: who, when, what has happened and which photo it comes after.
+We started with a photo of the table and four things written on the back: who, when, what happened and which photo it comes after.
 
 Everything that has come since follows from there. A branch is a name for a photo. Merging is looking at three. A *pull request* is showing yours before you put them on the pile. Publishing is letting others see them.
 
@@ -241,7 +241,7 @@ There's one thing left that no tool decides for you, and it's the only one that 
 
 3. **Why doesn't it show up?** Ada has worked all week and there isn't a single green square. Give three possible reasons and how to look into each one.
 
-4. **A stranger's eyes.** Open your profile in a private window, for two minutes, with a clock. Write down what you'd know about yourself. What would you change first?
+4. **A stranger's eyes.** Open your profile in a private window, for two minutes, with a timer. Write down what you'd know about yourself. What would you change first?
 
 5. **A year in green.** Someone shows you a profile without a single gap. What do you know about that person? What would you look at?
 
@@ -269,6 +269,6 @@ There's one thing left that no tool decides for you, and it's the only one that 
 
 ::::{div}
 :class: afondo
-7. At school, Git has a different email address. One way: change `user.email` on that computer. It fixes the ones from now on. The other: add that address to his GitHub account. **It also fixes the earlier ones**, because the drawing gets redone. If the address belongs to the school, it's better to ask first.
-8. Because whoever makes the *commit* writes it. You need something with a date that **someone else** puts on it: a DOI from Zenodo, a *release*, a *pull request*, an email that was sent. The less whoever keeps it depends on you, the better.
+7. At school, Git has a different email address. One way: change `user.email` on that computer. It fixes the ones from now on. The other: add that address to his GitHub account. **It also fixes the earlier ones**, because the graph gets redrawn. If the address belongs to the school, it's better to ask first.
+8. Because whoever makes the *commit* writes it. You need something with a date that **someone else** puts on it: a DOI from Zenodo, a *release*, a *pull request*, an email that was sent. The less the one keeping it depends on you, the better.
 ::::

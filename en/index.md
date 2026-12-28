@@ -20,7 +20,7 @@ If you're starting from scratch: [how to read this book](chapters/00-how-to-read
 | **I · History, on your computer** | Commits, branches, merging, conflicts and undoing |
 | **II · Sharing it on GitHub** | Repositories, pushing and pulling, *pull requests*, *issues* |
 | **III · Let it work on its own** | Actions, Pages, versions with a DOI, and secrets |
-| **IV · Working with agents** | Handing over tasks, reviewing and setting limits. It is reviewed every month |
+| **IV · Working with agents** | Handing over tasks, reviewing and setting limits. This part is reviewed every month |
 | **V · Projects** | Publish your first book, GitHub in the classroom, and your profile |
 
 :::{note} How to cite this book

@@ -50,12 +50,12 @@ After you type the recipe in the editor, does Git have it yet?
 "`git add` says what you want to be in the photo. Chapter 2 is all about this.",
 "`git commit` takes the photo. `-m` is the message, what gets written on the back. Git answers with the identifier: `c7db921`.",
 "You change three potatoes to five. The earlier photo stays as it was.",
-"Again: this is what I want in it.",
+"Again: this is what I want in the photo.",
 "The second photo. The line that joins them means “comes after”.",
 "`git log` shows the pile, with the newest on top."]}
 ```
 
-These are three gestures you'll repeat all the time: **change, stage, commit**. Editor, `git add`, `git commit`.
+These are three steps you'll repeat all the time: **change, stage, commit**. Editor, `git add`, `git commit`.
 
 ### 2 · Every photo is complete
 
@@ -70,7 +70,7 @@ In the third commit you only touched the tortilla. Will the gazpacho be in that 
 "notas":[
 "The first photo. There's one file, and all its content is new.",
 "You've added the gazpacho. **Both** are in the photo, including the tortilla, which you haven't touched.",
-"Five potatoes. The tortilla has new content; the gazpacho, the same as before. And it's still there.",
+"Five potatoes. The tortilla has new content; the gazpacho has the same as before. And it's still there.",
 "You go back to three potatoes. Git **already had** that content, from the first photo. It doesn't store anything new: it points to the same one."]}
 ```
 
@@ -94,10 +94,10 @@ That's why people say that **a commit can't be changed**. If you change somethin
 
 Two advantages come from that:
 
-- If someone touches an old version, it shows, because it's no longer called the same.
+- If someone touches an old version, it shows, because its identifier is no longer the same.
 - If two people have a commit with the same identifier, they have exactly the same thing. And all the history before it, too.
 
-The full identifier has 40 digits. Git shows the first few, just enough not to confuse it with another one.
+The full identifier has 40 characters. Git shows the first few, just enough not to confuse it with another one.
 
 ### 4 · What goes on the back
 
@@ -111,7 +111,7 @@ Six months from now, the message will be the only thing you read. Compare:
 
 A good message completes this sentence: “This commit will…”. *This commit will* **fix the total when there's a discount**.
 
-And how often should you commit? When you've finished **one thing** you can tell in a single sentence. If you need an “and”, maybe it's two commits.
+And how often should you commit? When you've finished **one thing** you can describe in a single sentence. If you need an “and”, maybe it's two commits.
 
 ### 5 · Looking back
 
@@ -150,13 +150,13 @@ git config --global user.name "Your name"
 git config --global user.email "you@example.com"
 ```
 
-If you forget, it's no big deal. Git refuses to commit and says `Please tell me who you are`.
+If you forget, it's no big deal. Either Git refuses to commit and says `Please tell me who you are`, or it makes up a name and an address from your computer's, and tells you so.
 
 | | In the terminal | In VS Code | On github.com |
 |---|---|---|---|
 | Start a history | `git init` | In the *Source Control* view, *Initialize Repository* | *New repository* (chapter 7) |
 | Stage | `git add recipe.txt` | The **+** next to the file | Not needed |
-| Commit | `git commit -m "More potatoes"` | Type the message and press *Commit* | Pencil, change the file and *Commit changes…* |
+| Commit | `git commit -m "More potatoes"` | Type the message and click *Commit* | Click the pencil, change the file and click *Commit changes…* |
 | See the history | `git log --oneline` | In the same view, the *Graph* section | *Commits*, above the list of files |
 
 When you try it, your identifiers will be different, even if you type the same recipe. You already know why: you aren't Ada, and it isn't the same time.
@@ -165,7 +165,7 @@ When you try it, your identifiers will be different, even if you type the same r
 :class: afondo
 ### 7 · A commit on the inside
 
-`git cat-file -p` shows what's stored, with no trimmings:
+`git cat-file -p` shows what's stored, exactly as it is:
 
 ```text
 $ git cat-file -p 187d2ec
@@ -198,7 +198,7 @@ There are three kinds of pieces, each with its own identifier. The commit points
 
 ### 8 · The calculation, in Python
 
-The identifier of a piece of content is calculated like this: you write `blob`, a space, how many bytes it takes up and a zero. You stick the content on behind. And to the whole thing you apply a function called SHA-1.
+The identifier of a piece of content is calculated like this: you write `blob`, a space, how many bytes it takes up and a zero byte. You add the content after that. Then you run the whole thing through a function called SHA-1.
 
 ```python
 import hashlib
@@ -207,13 +207,13 @@ print(hashlib.sha1(b"blob 5\0salt\n").hexdigest())
 
 It gives `235f65205d2f97026ccb075a9e0dd6687ccb5e36`, the same thing `git hash-object` answers for a file that says `salt`. The viewer in section 3 does this calculation in your browser.
 
-Git 3.0 will use another function in new projects, SHA-256, and its identifiers will have 64 digits. The idea doesn't change.
+Git 3.0 will use another function in new projects, SHA-256, and its identifiers will have 64 characters. The idea doesn't change.
 
 ### 9 · What if a big file changes a hundred times?
 
-Then there really are a hundred different contents, and Git stores each one whole. At first.
+Then there really are a hundred different pieces of content, and Git stores each one whole. At first.
 
-We measured it with a 231 kB text and 101 commits, changing one line in each:
+We measured it with a 231 kB text file and 101 commits, changing one line in each:
 
 | | Takes up |
 |---|---|
@@ -221,17 +221,17 @@ We measured it with a 231 kB text and 101 commits, changing one line in each:
 | Just saved by Git, which compresses each piece of content | 8.7 MiB |
 | After tidying up, with `git gc` | 160 KiB |
 
-When it tidies up, Git does look for similarities, and it stores some contents as “this one, but with this line changed”. It's a way to save room in the closet. When you ask it for a photo, it gives you the whole thing.
+When it tidies up, Git does look for similarities, and it stores some of them as “this one, but with this line changed”. It's a way to save room in the closet. When you ask it for a photo, it gives you the whole thing.
 ::::
 
 ## Connections
 
 - In a Python dictionary you choose the key for each value. Git stores each piece of content under a key that **comes from the content itself**. That way there can't be two keys for the same thing.
-- In mathematics, this is a function: to each content, a number. It isn't injective, because there are infinitely many contents and a finite number of identifiers. But there are so many (2¹⁶⁰) that two ordinary files won't match by chance.
+- In mathematics, this is a function: each piece of content gets a number. It isn't one-to-one (injective), because there are infinitely many possible contents and a finite number of identifiers. But there are so many (2¹⁶⁰) that two ordinary files won't match by chance.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"c","ruta":"/capitulos/hash","texto":"A function that turns a text into a number, to go straight to the right place."},
+{"libro":"c","ruta":"/capitulos/hash","texto":"A function that turns text into a number, to go straight to the right place."},
 {"libro":"python","ruta":"/en/chapters/tuples-and-sets","texto":"A tuple can't be changed either. If you want another one, you make another one."}
 ]}
 ```
@@ -246,9 +246,9 @@ How do you get only the tortilla into the first one?
 
 ## Exercises
 
-1. **How many files are in the photo?** A folder has `a.txt` and `b.txt`, and you make a commit. Then you change only `a.txt` and make another one. How many files does the second commit have? How many contents has Git had to store in total?
+1. **How many files are in the photo?** A folder has `a.txt` and `b.txt`, and you make a commit. Then you change only `a.txt` and make another one. How many files does the second commit have? How many pieces of content has Git had to store in total?
 
-2. **Two names.** `x.txt` says `salt`. You create `y.txt`, which also says `salt`. How many contents does Git store?
+2. **Two names.** `x.txt` says `salt`. You create `y.txt`, which also says `salt`. How many pieces of content does Git store?
 
 3. **Messages.** Which one would you write, and why? “website stuff”, “Change the contact phone number”, “change the phone number and fix the menu and the photos”.
 
@@ -280,12 +280,12 @@ How do you get only the tortilla into the first one?
 
 ## Answers
 
-1. **Two**: the photo is of the whole folder. In total, **three** contents: the one in `b.txt` and the two that `a.txt` has had.
+1. **Two**: the photo is of the whole folder. In total, **three** pieces of content: the one in `b.txt` and the two that `a.txt` has had.
 2. **One.** The identifier comes from the content, and it's the same: `235f652`. Both names point there.
 3. “Change the contact phone number”. It says what it does and it's a single thing. The first one doesn't say anything. The third one does, but with two “ands”: it's three commits.
 4. The oldest is the one at the bottom, `39edd7f`, “Cover”. To see the fix: `git show 812859a`.
-5. The commits, **no**: one says Ada and the other says Bruno. They come out as `8ecc55e` and `ff241ea`. The content, **yes**: `235f652` on both computers.
-6. a) **False.** It stores the whole folder. b) **False.** Saving in the editor changes your folder; Git doesn't find out until the commit. c) **True.** The message is part of the calculation. d) **False.** Commits never change.
+5. The commits **won't**: one says Ada and the other says Bruno. They come out as `8ecc55e` and `ff241ea`. The content **will**: `235f652` on both computers.
+6. a) **False.** It stores the whole folder. b) **False.** Saving in the editor changes your folder; Git doesn't store anything until you ask it to. c) **True.** The message is part of the calculation. d) **False.** Commits never change.
 
 ::::{div}
 :class: afondo

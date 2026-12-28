@@ -4,13 +4,15 @@
 
 Mismo visualizador, mismas opciones, el mismo número de notas y los mismos trozos en `código` y en negrita. Cada archivo de
 datos existe, y tiene tantos pasos como notas el visualizador (o como dice el original). Además, los bloques de código que no
-son visualizadores tienen las mismas líneas, las mismas cifras y los mismos signos: solo cambian las palabras.
+son visualizadores tienen las mismas líneas, las mismas cifras y los mismos signos: solo cambian las palabras. Un bloque adaptado
+a propósito se apunta en en/diferencias.txt: «archivo inglés | bloque 6 | por qué».
 """
 import json, re, sys
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 ES, EN = RAIZ / "capitulos", RAIZ / "en" / "chapters"
 LIBRES = (".mirar", ".bien")                                                          # sus claves son líneas del diff: se cuentan
+ADAPTADOS = {tuple(x.strip() for x in l.split("|")[:2]) for l in (RAIZ / "en" / "diferencias.txt").read_text(encoding="utf-8").split("\n") if l.count("|") >= 2}
 ID = re.compile(r"\b(?=[0-9a-f]*\d)[0-9a-f]{7,40}\b")
 
 
@@ -79,7 +81,7 @@ for q in sorted(EN.glob("*.md")):
         fallos.append(f"{len(a)} / {len(b)} bloques de código")
     for i, (x, y) in enumerate(zip(a, b), 1):
         nb += 1
-        if [firma(l) for l in x.split("\n")] != [firma(l) for l in y.split("\n")]:
+        if (q.name, f"bloque {i}") not in ADAPTADOS and [firma(l) for l in x.split("\n")] != [firma(l) for l in y.split("\n")]:
             fallos.append(f"bloque {i}:" + "".join(f"\n      {l}\n      {m}" for l, m in zip(x.split("\n"), y.split("\n")) if firma(l) != firma(m)) + ("" if x.count("\n") == y.count("\n") else f"\n      {x.count(chr(10))} / {y.count(chr(10))} líneas"))
     print(("✗ " if fallos else "✓ ") + q.name + "".join("\n    " + f for f in fallos)); mal += bool(fallos)
 print(n, "visualizadores y", nb, "bloques de código comparados")

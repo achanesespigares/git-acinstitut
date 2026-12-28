@@ -8,12 +8,12 @@ subtitle: What do you do when a key gets out?
 ```
 
 :::{note} The essentials are in the first five sections
-From 7 on, everything is “In depth”. If you're following the core route, hold on to one sentence: **a key that has gotten out is revoked, not deleted**.
+From 7 on, everything is “In depth”. If you're following the core route, hold on to one sentence: **if a key gets out, you revoke it; deleting it isn't enough**.
 :::
 
 ## Starting point
 
-You move into a new apartment and post a photo with the keys in your hand. Someone warns you that with that photo it's possible to make a copy.
+You move into a new apartment and post a photo with the keys in your hand. Someone warns you that a copy can be made from that photo.
 
 You delete the photo. Can you relax?
 
@@ -38,7 +38,7 @@ Where do you put the key? And what do you do the day one slips in?
 
 ### 1 · Deleting doesn't delete
 
-Ada writes a program that turns on the oven, and saves the key next to it. A while later she realizes, removes it and makes another commit.
+Ada writes a program that turns on the oven, and saves the key next to it. A while later she notices, removes it and makes another commit.
 
 :::{tip} Predict
 The folder no longer has the key. Will Bruno, who has just cloned the repository, be able to read it?
@@ -51,10 +51,10 @@ The folder no longer has the key. Will Bruno, who has just cloned the repository
 "Ada writes the key down in a file.",
 "She stages it…",
 "…and saves it in the history. **From here on, the key is in there.**",
-"She realizes and removes it.",
+"She notices and removes it.",
 "Another commit. In the folder there isn't a trace.",
 "Three commits. The one in the middle is still there, because a commit can't be changed.",
-"`-S` looks for the commits where a text appears or disappears. Both of them: the one that put it in and the one that took it out.",
+"`-S` looks for the commits where some text appears or disappears. Both of them: the one that put it in and the one that took it out.",
 "And you can read all of it. **Bruno didn't need anything special**: the history comes with the `clone`."]}
 ```
 
@@ -73,7 +73,7 @@ The day it happens, you'll be in a hurry to hide it. That comes last:
 1. **Revoke it.** Go to wherever they gave it to you and press *Revoke* or *Delete*. From that moment on, the one that's out there doesn't open anything.
 2. **Ask for another one** and put it in its place, which is section 3.
 3. **See whether anyone has used it.** Almost every service has a log or a bill.
-4. **Say so.** If it belongs to other people too, they have to know today.
+4. **Tell people.** If the key belongs to others too, they have to know today.
 5. Clean up the history, only if you need to. With the key revoked, you almost never do.
 
 :::{warning} It's a matter of minutes
@@ -106,7 +106,7 @@ The value comes from outside, and it depends on where the program runs.
 | `.env` | `OVEN_KEY=` and the value | **No.** It's in `.gitignore` |
 | `.env.example` | `OVEN_KEY=`, with nothing after it | Yes. It says what's needed |
 
-Put `.env` in `.gitignore` **before** you create the file. After that it's too late: it's what happened in chapter 7.
+Put `.env` in `.gitignore` **before** your next `git add`. Once Git is tracking the file, it's too late: it's what happened in chapter 7.
 
 **In GitHub Actions**, in *Settings*, *Secrets and variables*, *Actions*, *New repository secret*. You type it once and nobody can read it again, not even you. The workflow asks for it by name:
 
@@ -117,7 +117,7 @@ Put `.env` in `.gitignore` **before** you create the file. After that it's too l
           OVEN_KEY: ${{ secrets.OVEN_KEY }}
 ```
 
-If it slips onto the screen, GitHub covers it up. In this book's log you can see that with its own key:
+If it slips onto the screen, GitHub covers it up. In this book's log you can see that with the key GitHub gives each job:
 
 ```text
 Run actions/checkout@v7
@@ -139,23 +139,23 @@ On your account it's on by default, and it applies to everything you push to **p
 Would it have stopped the oven key, `0000`?
 :::
 
-No. It recognizes the ones with a known shape, like those of the big services, which always start with the same letters. A password you made up is just any old text. **That it doesn't go off doesn't mean everything is fine.**
+No. It recognizes the ones with a known shape, like those of the big services, which always start with the same letters. A password you made up is just any old text. **Just because the alarm doesn't go off doesn't mean everything is fine.**
 
 If it stops you, don't look for a way around it. Remove the key from the commit, which hasn't left your computer yet, and push again.
 
 ### 5 · Your account is the key to them all
 
-It's no use protecting the repository if someone gets in with your username.
+It's no use protecting the repository if someone can sign in as you.
 
 - **A *passkey* or two-factor authentication.** In *Settings*, *Password and authentication*. And keep the recovery codes somewhere other than your computer.
-- **Each program, with its own *token*, and not with your usual one.** When you create it, *Fine-grained*: only the repositories it needs, only what it's going to do, and with an expiration date.
+- **Give each program its own *token*, not your usual one.** When you create it, choose *Fine-grained*: only the repositories it needs, only what it's going to do, and with an expiration date.
 - **Look from time to time at who has permission.** In *Settings*, *Applications*, are the applications you once said yes to. Remove the ones you don't use.
 
 ### 6 · Try it on your computer
 
 | | In the terminal | On github.com |
 |---|---|---|
-| Look for a text in the history | `git log -S "text" --all` | |
+| Look for some text in the history | `git log -S "text" --all` | |
 | See what you're about to commit | `git diff --staged` | |
 | Add a secret | `gh secret set OVEN_KEY` | *Settings*, *Secrets and variables* |
 | See which ones there are, without their value | `gh secret list` | The same place |
@@ -180,7 +180,7 @@ Here you're on the computer **of the person who made the action**:
 "A commit with a message that doesn't attract attention.",
 "**They move the tag.** The `-f` stands for *force*.",
 "Your workflow asks for `v1`, as always. It gets three lines.",
-"By its identifier, on the other hand, **the same thing always arrives**. That name comes from the content, and it can't be moved."]}
+"If you ask for it by its identifier, on the other hand, **you always get the same thing**. That name comes from the content, and it can't be moved."]}
 ```
 
 It isn't a made-up example. In March 2025 it happened to `tj-actions/changed-files`, which more than 23,000 repositories were using. Almost all of its tags were moved to a commit that printed the keys in the log. In a public repository, anyone can read that log.
@@ -195,7 +195,7 @@ That's the commit `v7` led to the day this chapter was published. You don't have
 
 - With GitHub's own, which start with `actions/`, the tag is a reasonable risk. With a stranger's, ask for the commit.
 - **Dependabot** opens a *pull request* when there's a new version, and changes the identifier for you.
-- The best one is the one you don't use. If it's three lines of `run`, write them.
+- The best one is the one you don't use. If it's three lines of `run`, write them yourself.
 
 :::{note} As of December 25, 2026
 GitHub now recommends something more convenient: a file, `.github/workflows/actions.lock`, which notes the exact commit of each action and also of the ones they use internally. `gh actions-lock` writes it. With it, you can keep writing `@v7` in the workflow.
@@ -223,7 +223,7 @@ New issue: Salt missing
 AND NOW I'M IN CHARGE
 ```
 
-Where it says `echo` there could be any command, with whatever permissions the workflow has. You fix it by passing the text through a variable. Then it's a text and nothing else:
+Where it says `echo` there could be any command, with whatever permissions the workflow has. You fix it by passing the text through a variable. Then it's text and nothing else:
 
 ```yaml
       - run: |
@@ -238,7 +238,7 @@ For the same reason, GitHub doesn't give your secrets to *pull requests* that co
 
 ### 9 · Really cleaning up the history
 
-For what can't be revoked. You do it with a separate program, `git filter-repo`, which **rewrites** all the commits without that file:
+For what can't be revoked. You do it in a fresh clone, with a separate program, `git filter-repo`, which **rewrites** all the commits without that file:
 
 ```bash
 git filter-repo --sensitive-data-removal --invert-paths --path key.txt
@@ -258,11 +258,11 @@ The two commits that were only about the key have disappeared. “More eggs” h
 
 All the problems come from there:
 
-- It has to be force-pushed, and **everyone** has to throw away their copy and clone again. If one person does a `git pull` and a `git push` with the old one, the data comes back.
+- It has to be force-pushed, and **everyone** has to throw away their copy and clone again. If one person merges the old one in with `git pull` and does a `git push`, the data comes back.
 - The old *pull requests* and the forks still have it.
 - GitHub may keep showing the old commit to anyone who knows its identifier. To remove it completely you have to write to their support team.
 
-That's why the order is the one in section 2. If it can be revoked, you revoke it, and leave the history in peace.
+That's why the order is the one in section 2. If it can be revoked, you revoke it, and leave the history alone.
 ::::
 
 ## Connections
@@ -290,7 +290,7 @@ That's what part IV is about.
 
 ## Exercises
 
-1. **In what order?** You've uploaded the key to a paid service to a public repository. Put these in order: delete it from the file, ask for another one, revoke it, look at the bill.
+1. **In what order?** You've uploaded a key to a public repository, and it's the key to a paid service. Put these in order: delete it from the file, ask for another one, revoke it, look at the bill.
 
 2. **Can it be uploaded?**
    - a) `.env.example`, with the names and without the values
@@ -311,7 +311,7 @@ That's what part IV is about.
 6. **True or false?**
    - a) If a repository has never been public, it doesn't matter what's in it.
    - b) An Actions secret can be read again from the settings.
-   - c) `git log -S` finds a text that's no longer in any file.
+   - c) `git log -S` finds text that's no longer in any file.
 
 ::::{div}
 :class: afondo
@@ -325,15 +325,15 @@ That's what part IV is about.
 
 ## Answers
 
-1. **Revoke it**, ask for another one, look at the bill and delete it from the file. The first three, on the same afternoon. The last one is no longer urgent.
+1. **Revoke it**, ask for another one, look at the bill and delete it from the file. Do the first three the same afternoon. The last one is no longer urgent.
 2. a) **Yes**, that's what it's for. b) **No**: the cell's result is saved inside the notebook. c) **Yes**: it only says the name. d) **Carefully**: look at it twice, because many get out that way.
 3. **Whether they've revoked it.** Removing it in another commit doesn't remove it from the history, and a private repository is read by everyone who has access, now and later on.
-4. That only the ones with a **known shape** are recognized. An ordinary password goes through without any warning.
+4. Only the ones with a **known shape** are recognized. An ordinary password goes through without any warning.
 5. a) **Revoke it.** b) **Clean it up**, and tell whoever needs to know at the school. c) **Change it**, which is revoking it. d) **Clean it up**, and tell them.
 6. a) **False.** Tomorrow someone new comes in, or it's made public. b) **False.** It can only be replaced with another one. c) **True.**
 
 ::::{div}
 :class: afondo
 7. a) **Yes**: someone else writes the title. b) **No**: it's an identifier that Git calculates. c) **Yes**: someone else chooses the name of the branch too, and it can have a command inside.
-8. If it was in the last one, **one** changes. If it was in the third, **every one that comes after it** changes: from the third to the tenth, eight. Some may even disappear, if they didn't do anything else.
+8. If it was in the last one, **one** changes. If it was in the third, that one and **every one that comes after it** change: from the third to the tenth, eight. Some may even disappear, if they didn't do anything else.
 ::::

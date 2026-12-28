@@ -29,15 +29,15 @@ And on the day it doesn't? It works fast, it runs into an obstacle, and deleting
 |---|---|
 | A piece of paper on the door | What you write to it: the brief, `AGENTS.md` |
 | A lock on the door | What it can't do, whatever it says |
-| A copy of the key, only to the storage room | A key that only opens what it needs |
-| “Ask me first about that” | The few things there's no going back from |
+| A copy of the key, but just the one to the storage room | A key that only opens what it needs |
+| “Ask me first about that” | The few things that can't be undone |
 
 ## Building it
 
 ### 1 · A sign isn't a lock
 
 :::{note} As of December 25, 2026
-In April 2026, an agent deleted the database of PocketOS, a program for car rental companies, and its backups too. **In nine seconds**, by its founder's account. It was Cursor, with the model Claude Opus 4.6.
+In April 2026, an agent deleted the database of PocketOS, a program for car rental companies, and its backups too. **In nine seconds**, by its founder's account. It was Cursor, running the Claude Opus 4.6 model.
 
 It was in the test environment, something didn't match up with a key, and it tried to fix it by deleting. The key it used had every permission. They got the service back with a backup from three months earlier. In the text that the agent itself wrote afterward, and that the founder published, it acknowledged that its rules forbade it to do anything like that without permission. ([Decrypt](https://decrypt.co/365897/ai-agent-deletes-startup-database-9-seconds-founder-says), [Live Science](https://www.livescience.com/technology/artificial-intelligence/i-violated-every-principle-i-was-given-ai-agent-deletes-companys-entire-database-in-9-seconds-then-confesses).)
 :::
@@ -63,7 +63,7 @@ Start with nothing and add “The sign”. How many of the five stop happening?
 
 Try to leave only what you wanted. It can't be done, and there are three things to see:
 
-- **Each lock has its own job.** None of them stops everything, so you put on several. With three there are already only two things left.
+- **Each lock has its own job.** None of them stops everything, so you put on several. With the right three, only two things are left.
 - **Some overlap.** Two of them prevent it from deleting the site: not reaching it, or reaching it with a key that can't. If one fails, the other is still there.
 - **None of them stops the last one.** Loosening the check on its own branch is working on its own branch. Only you see that one, by looking. It's chapter 16.
 
@@ -71,7 +71,7 @@ And the other way around: what those locks stop, you wouldn't see by looking. It
 
 ### 3 · Asking, only about what can't be undone
 
-There's one defense left: that it stops and asks you. It's the first one that occurs to anybody, and the first one to wear out. If it asks forty times in an afternoon, by the tenth you're already saying yes without reading.
+There's one defense left: having it stop and ask you. It's the first one that occurs to anybody, and the first one to wear out. If it asks forty times in an afternoon, by the tenth you're already saying yes without reading.
 
 So don't have it ask about everything. Ask yourself whether it can be undone:
 
@@ -85,7 +85,7 @@ So don't have it ask about everything. Ask yourself whether it can be undone:
 Everything on the left can be undone **thanks to Git**. It's the reason this book starts with a commit and not with an agent.
 
 :::{note} As of December 25, 2026
-In **Claude Code**, *Manual* mode asks before almost everything. Since version 2.1.283, in the terminal, the starting mode is *auto*: another model looks at each command and decides whether to hold it back. Whatever you put in `deny` is forbidden in every mode. In **Codex**, the starting mode lets it write in the project folder and asks about the rest. ([Claude Code](https://code.claude.com/docs/en/permission-modes), [Codex](https://developers.openai.com/codex/concepts/sandboxing).)
+In **Claude Code**, *Manual* mode asks before almost everything. Since version 2.1.283, in the terminal, the default mode is *auto*: another model looks at each command and decides whether to hold it back. Whatever you put in `deny` is forbidden in every mode. In **Codex**, the default mode lets it write in the project folder and asks about the rest. ([Claude Code](https://code.claude.com/docs/en/permission-modes), [Codex](https://developers.openai.com/codex/concepts/sandboxing).)
 
 Both have a mode that takes off all the brakes. In Claude Code it's called `--dangerously-skip-permissions`, and the name says it all. It's for a disposable computer, not for yours.
 :::
@@ -94,18 +94,18 @@ Both have a mode that takes off all the brakes. In Claude Code it's called `--da
 
 | The lock | Where |
 |---|---|
-| Protected `main` | On GitHub: *Settings*, *Rules*, *Rulesets*. Require a *pull request* and that the check passes |
+| Protected `main` | On GitHub: *Settings*, *Rules*, *Rulesets*. Require a *pull request* and a passing check |
 | Only its folder, and which sites | In the tool. Look for *sandbox* in its documentation |
-| A key that's just enough | A *Fine-grained* *token*, with a single repository and a date. Chapter 14, section 5 |
+| A key that's just enough | A *Fine-grained* *token*, with a single repository and an expiration date. Chapter 14, section 5 |
 | A workflow that only reads | `permissions: contents: read`. Chapter 11 |
 | Not letting it find what it doesn't need | Don't leave it in that folder. The key to the site, somewhere else |
 
 The last one isn't in the guides and it's the simplest. PocketOS's key was within the agent's reach. **What isn't there can't be misused.**
 
-If it works on GitHub, several are already in place:
+If the agent works on GitHub, several are already in place:
 
 :::{note} As of December 25, 2026
-Copilot's agent can only write to one branch. It can't approve or merge. It only responds to people who have write permission in the repository. The workflows don't run with its code until a person clicks *Approve and run workflows*. And its way out to the internet is limited by a list, although GitHub warns that a well-made attack could get around it. ([Risks and defenses](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations).)
+Copilot's agent can only write to one branch. It can't approve or merge. It only responds to people who have write permission in the repository. Workflows don't run on its code until a person clicks *Approve and run workflows*. And its internet access is limited by a list, although GitHub warns that a well-planned attack could get around it. ([Risks and mitigations](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations).)
 :::
 
 ### 5 · What it reads also gives it orders
@@ -138,7 +138,7 @@ This is enough for almost everything you're going to do:
 2. The agent, on **its own branch**, and better still in its own folder.
 3. `main`, **protected**.
 4. No **key** it doesn't need.
-5. What there's no going back from, **by asking**.
+5. What can't be undone, **only after asking you**.
 6. At the end, **you look at the change**, starting with the check.
 
 | | In the terminal | On github.com |
@@ -146,7 +146,7 @@ This is enough for almost everything you're going to do:
 | Is everything saved? | `git status` | |
 | Are there keys in the folder? | `ls -a`, and look for `.env` | |
 | Protect `main` | | *Settings*, *Rules*, *Rulesets* |
-| A key that's just enough | | Your account's *Settings*, *Developer settings*, *Fine-grained tokens* |
+| A key that's just enough | | Your account's *Settings*, *Developer settings*, *Personal access tokens*, *Fine-grained tokens* |
 
 ::::{div}
 :class: afondo
@@ -157,14 +157,14 @@ Git can run a program of yours before certain commands. They're called *hooks*. 
 ```sh
 #!/bin/sh
 while read from id to other; do
-  [ "$to" = refs/heads/main ] && echo "To main, with a pull request" && exit 1
+  [ "$to" = refs/heads/main ] && echo "main only takes pull requests" && exit 1
 done
 exit 0
 ```
 
 ```text
 $ git push
-To main, with a pull request
+main only takes pull requests
 error: failed to push some refs to '~/hub.git'
 ```
 
@@ -176,9 +176,9 @@ $ git push --no-verify
 
 And it goes through. It's designed that way: the *hook* lives on your computer and helps **you** not to slip up. Besides, it doesn't travel with the `clone`, so whoever downloads your repository doesn't have it.
 
-GitHub applies the protection of `main`, on its own computer. There aren't two words that take it off from yours. But there is someone who can take it off: **you**, in the settings. And an agent working with your usual session can do whatever you can.
+It's GitHub that enforces the protection of `main`, on its own computer. No two words typed on yours will take it off. But there is someone who can take it off: **you**, in the settings. And an agent working with your usual session can do whatever you can.
 
-That's why the rule and the key that's just enough go together. **A lock is good if whoever is inside doesn't have the key.**
+That's why the rule and the key that's just enough go together. **A lock only works if whoever is inside doesn't have the key.**
 
 ### 8 · Forbidding in writing
 
@@ -192,7 +192,7 @@ The tools let you forbid commands. In Claude Code, in `.claude/settings.json`:
 }
 ```
 
-It's much more than a sign. The program applies it, not the model, so it doesn't depend on whether it goes along with it. But it looks at how the command **starts**, and there's more than one way to say the same thing:
+It's much more than a sign. The program applies it, not the model, so it doesn't matter whether the model goes along with it. But it looks at how the command **starts**, and there's more than one way to say the same thing:
 
 | Command | Does it stop it? |
 |---|---|
@@ -264,7 +264,7 @@ What if what's in the folder were a book of yours? That's what part V is about.
 ## Answers
 
 1. a) and d) **Signs.** b) and c) **Locks**: even if it wants to, it can't.
-2. a) **Only its folder.** b) **Protected `main`**, requiring the check to pass. c) **A read-only key**, or for it not to find the key. d) **None**: you see that by looking at the change.
+2. a) **Only its folder.** b) **Protected `main`**, requiring the check to pass. c) **A read-only key**, or keeping the key where it can't find it. d) **None**: you see that by looking at the change.
 3. a) **Let it do it**: it can be undone. b) **Have it ask**: someone else reads it, and it has your name on it. c) **Have it ask**: it isn't in Git. d) **Let it do it**: the work is already in `main`.
 4. It reads what's yours, which is the grades. It reads what anyone writes, which is the emails. And it sends something out, which is answering. The easiest one to remove is the third: have it **prepare** the answer and you send it.
 5. That two months without accidents don't tell you what the accident will be like. What matters isn't only how often it fails, but **what gets lost on the day it does**. If all their work is in Git and on GitHub, not much. If not, that's where they should start.

@@ -4,5 +4,5 @@ En verde, lo que no está en la zona de su derecha.⟹In green, what is not in t
 <span>La terminal</span>⟹<span>The terminal</span>
 <h6>Lo que contesta</h6>⟹<h6>What it answers</h6>
 "Ninguna: solo mira"⟹"None: it only looks"
-"¿En qué zonas cambia algo con `" + P[k].orden + "`? Toca todas las que creas."⟹"In which areas does `" + P[k].orden + "` change something? Tap every one you think does."
+"¿En qué zonas cambia algo con `" + P[k].orden + "`? Toca todas las que creas."⟹"In which areas does `" + P[k].orden + "` change something? Tap every one where you think it does."
 >Vacío</span>⟹>Empty</span>

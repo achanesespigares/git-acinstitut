@@ -11,9 +11,9 @@ subtitle: How much does it cost to try another version?
 
 You keep a diary. One page a day, and the pages already written are never touched.
 
-To know where you are, you use a bookmark. It's a piece of card with a name on it. There's nothing else written on it: it just marks a page.
+To keep your place, you use a bookmark. It's a strip of cardboard with a name on it. There's nothing else written on it: it just marks a page.
 
-One day you want to try a different ending without spoiling yours. Do you photocopy the whole diary? No. You put **another bookmark on the same page** and keep writing from there.
+One day you want to try a different ending without ruining yours. Do you photocopy the whole diary? No. You put **another bookmark on the same page** and keep writing from there.
 
 ## The question
 
@@ -32,7 +32,7 @@ What does Git copy when you create a branch?
 | The bookmark you're holding | `HEAD`: it says which branch you're on |
 | Writing a new page | `git commit`: the bookmark you're holding moves to the new page. The others stay where they were |
 
-The word “branch” is misleading. It sounds like something big, with lots of commits inside. And it's just the piece of card.
+The word “branch” is misleading. It sounds like something big, with lots of commits inside. But it's just the strip of cardboard.
 
 ## Building it
 
@@ -68,7 +68,7 @@ When you commit, there are two names in the same place. Will both of them go to 
 {"archivo":"datos/historias/03-rama-2.json","titulo":"Only one moves","etiqueta":"2 · git switch","idea":"Watch two things: which label moves and what happens in your folder.",
 "notas":[
 "Two names on the same commit. You're holding `main`.",
-"You've swapped the one you're holding. The names are still in place, and so is the folder: both point to the same commit.",
+"You've swapped bookmarks. The names haven't moved, and your folder hasn't changed: both names point to the same commit.",
 "You add the onion with your editor. As far as Git is concerned, nothing has happened yet.",
 "A commit appears, and `onion` goes with it because you were holding it. **`main` doesn't even notice.**",
 "Look at your folder: **the onion has disappeared**. It hasn't been deleted. You've gone back to the page that `main` marks, and there was no onion on that page."]}
@@ -76,7 +76,7 @@ When you commit, there are two names in the same place. Will both of them go to 
 
 That last step is scary the first time. You switch branches and your files change in front of your eyes.
 
-It's exactly what you asked for: `git switch` leaves in your folder **the commit that name points to**. The onion is waiting for you in its own.
+It's exactly what you asked for: `git switch` puts **the commit that name points to** in your folder. The onion is waiting for you in its own commit.
 
 :::{note} Before you switch, commit
 If you have uncommitted changes and Git would have to overwrite them, it won't let you switch branches. It tells you `Please commit your changes or stash them before you switch branches`: save them in a commit, or set them aside. You haven't lost anything.
@@ -102,7 +102,7 @@ The new commit will grow out of “More potatoes”, which already has one after
 
 Learn that command by heart. When you don't know where you are, `git log --oneline --graph --all` shows you the map.
 
-`git branch` isn't what makes the fork. **The commits** make it, when you write from the same point with two different names.
+`git branch` isn't what makes the split. **The commits** make it, when you write from the same point with two different names.
 
 ### 4 · You forgot to swap bookmarks
 
@@ -119,9 +119,9 @@ You create the branch `no-salt`, take out the salt and commit. Where did the com
 "The name is in place. But look at which one you're holding.",
 "You take out the salt.",
 "The commit went with `main`. `no-salt` was left behind, just the opposite of what you wanted. Git said nothing, because as far as it's concerned there's no mistake.",
-"Here you can see it: `HEAD -> main` is at the top, and `no-salt`, one commit behind.",
-"`-f` puts a name wherever you say, even if it already existed. If you don't say where, it brings it to the commit you're on.",
-"You swap the one you're holding. Both names point to the same thing, so the folder doesn't change.",
+"Here you can see it: `HEAD -> main` is at the top, and `no-salt` is one commit behind.",
+"`-f` puts a name wherever you say, even if it already existed. If you don't say where, the name comes to the commit you're on.",
+"You swap bookmarks. Both names point to the same thing, so the folder doesn't change.",
 "`main~1` reads as “the commit before `main`”. The name goes back to its place and everything is the way you wanted."]}
 ```
 
@@ -134,7 +134,7 @@ git switch -c no-salt
 ```
 
 :::{warning} Only if you haven't shared it
-Moving `main` backward is your own business as long as the history is only on your computer. If you've already pushed it to GitHub, other people may have that commit, and it's fixed in another way. We'll see it in chapter 6.
+Moving `main` backward is your own business as long as the history is only on your computer. If you've already pushed it to GitHub, other people may have that commit, and the fix is different. We'll see it in chapter 6.
 :::
 
 ### 5 · Deleting a name
@@ -144,13 +144,13 @@ If you delete the branch `onion`, does the recipe with onion get deleted too?
 :::
 
 ```{anywidget} ../widgets/grafo.mjs
-{"archivo":"datos/historias/03-rama-5.json","titulo":"The name is deleted, not the commit","etiqueta":"5 · git branch -d","idea":"When a commit is left with no name leading to it, you'll see it dashed.",
+{"archivo":"datos/historias/03-rama-5.json","titulo":"The name is deleted, not the commit","etiqueta":"5 · git branch -d","idea":"When a commit is left with no name leading to it, you'll see it with a dashed outline.",
 "notas":[
 "`onion` has a commit that isn't in `main`.",
 "Git refuses: “the branch is not fully merged”. If you remove that name, nothing else knows the way to the recipe with onion.",
 "With a capital `-D`, it obeys. But notice what it answers: it tells you **which commit it was pointing to**. The commit is still there, without a name.",
 "`git log` no longer shows it. To see it you have to know its identifier.",
-"You do know it, because Git said so when it deleted the branch. You give it a name again and here it is."]}
+"You do know it, because Git told you when it deleted the branch. You give it a name again and here it is."]}
 ```
 
 A commit without a name is a page without a bookmark in a thousand-page diary. It's there, but how do you find it?
@@ -166,7 +166,7 @@ Create a folder, write a recipe and repeat the histories in this chapter. If you
 | | In the terminal | In VS Code | On github.com |
 |---|---|---|---|
 | Which branch am I on? | `git branch` | The name at the bottom, in the status bar | The branch dropdown, next to the list of files |
-| Create one | `git switch -c onion` | Click that name and choose *Create new branch…* | Open the dropdown, type the name and press *Create branch* |
+| Create one | `git switch -c onion` | Click that name and choose *Create new branch…* | Open the dropdown, type the name and click *Create branch* |
 | Switch | `git switch main` | Click that name and choose the branch | Choose it in the dropdown |
 
 Two things will look different:
@@ -188,10 +188,10 @@ Sometimes you want to visit an old page. You can go to any commit, even if no na
 "You try adding parsley.",
 "The commit is created, but **no name moves forward with it**. Only `HEAD`.",
 "When you leave, nothing is left pointing to it. Git warns you and gives you the command to save it.",
-"A name, and it's no longer going to be lost."]}
+"Give it a name, and it won't get lost."]}
 ```
 
-It's called a *detached HEAD*, and it sounds worse than it is. For looking around, it's perfect. If you're going to save something, give it a name first with `git switch -c`.
+It's called a *detached HEAD*, and it sounds worse than it is. For looking around, it's perfect. If you're going to commit something, create a name first with `git switch -c`.
 
 ### 8 · Where the name is written
 
@@ -222,7 +222,7 @@ $ git rev-parse --short main
 0975178
 ```
 
-Where it's stored changes. The idea doesn't: a branch is still a name that points to a commit.
+What changes is where it's stored. The idea doesn't: a branch is still a name that points to a commit.
 ::::
 
 ## Connections
@@ -233,7 +233,7 @@ Where it's stored changes. The idea doesn't: a branch is still a name that point
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/lists-in-depth","texto":"Two names for the same list, and what happens when you copy it."},
-{"libro":"c","ruta":"/capitulos/punteros","texto":"A pointer is that too: something that only stores where something else is."}
+{"libro":"c","ruta":"/capitulos/punteros","texto":"A pointer is the same idea: it only stores where something else is."}
 ]}
 ```
 
@@ -283,7 +283,7 @@ You need a commit that comes from two places at once.
 
 ::::{div}
 :class: afondo
-7. **The empty answer.** `git branch --show-current` printed nothing. What happened? What would you do before saving a change?
+7. **The empty answer.** `git branch --show-current` printed nothing. What happened? What would you do before committing a change?
 
 8. **Counting backward.** In the map in exercise 4, which commits are `main~1`, `photos~1` and `main~2`? Are any two of them the same?
 ::::
@@ -317,6 +317,6 @@ You need a commit that comes from two places at once.
 
 ::::{div}
 :class: afondo
-7. You aren't holding any branch: `HEAD` points straight to a commit. Before you save anything, give it a name with `git switch -c`.
+7. You aren't holding any branch: `HEAD` points straight to a commit. Before you commit anything, create a name with `git switch -c`.
 8. `main~1` is `b73f58e`, “Table of contents”. So is `photos~1`: **they're the same one**, the point where the history splits. `main~2` is `41ccdb0`, “Cover”.
 ::::

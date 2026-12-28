@@ -23,7 +23,7 @@ You're going to take your project to GitHub. What should be in it, besides your 
 
 | The notebook | On GitHub |
 |---|---|
-| The whole notebook, crossings-out and all | The **repository**: your folder and all its history |
+| The whole notebook, cross-outs and all | The **repository**: your folder and all its history |
 | The first page | The `README.md` file |
 | “Feel free to copy them” | The `LICENSE` file |
 | The house key, which you don't leave inside | What you list in `.gitignore` |
@@ -42,7 +42,7 @@ On github.com, the **+** at the top right and *New repository*. There isn't much
 | *Public* or *Private* | Public: anyone can see it. Private: only you and the people you invite |
 | README, `.gitignore`, license | It depends on the question below |
 
-**Public doesn't mean anyone can change it.** Anyone can see it and take a copy. To write in yours, they have to be invited: *Settings*, *Collaborators*, *Add people*.
+**Public doesn't mean anyone can change it.** Anyone can see it and take a copy. For them to write in yours, you have to invite them: *Settings*, *Collaborators*, *Add people*.
 
 :::{tip} Predict
 You already have a project with three commits on your computer. Do you check the box so that GitHub makes the README for you?
@@ -72,11 +72,11 @@ Press “Prediction”. Each step adds a piece: say which question it answers.
 "A title and one sentence. With this, half the people already know whether they're staying.",
 "What you need to have. Anyone who doesn't have an hour finds out **before** they start.",
 "Three steps, and the first one leads to the right file. The link is short because the file is right there.",
-"Where to say so, and who answers. *Issues* come in chapter 10.",
+"Where to say that something isn't working, and who answers. *Issues* come in chapter 10.",
 "If you don't say it, the answer is no. You'll see why in section 5."]}
 ```
 
-You don't need any more. A fifteen-line README that answers all five is worth more than a two-hundred-line one that starts with the history of the project.
+You don't need anything else. A fifteen-line README that answers all five is worth more than a two-hundred-line one that starts with the history of the project.
 
 It's written in **Markdown**: ordinary text with a few marks.
 
@@ -85,7 +85,7 @@ It's written in **Markdown**: ordinary text with a few marks.
 | `# Title` and `## Section` | Headings |
 | `**one hour**` | **one hour** |
 | `- eggs` | An item in a list |
-| `[recipe](recipe.txt)` | A link to a file next to it |
+| `[recipe](recipe.txt)` | A link to a file in the same folder |
 | `![The tortilla, golden](photo.jpg)` | A photo. What's in the brackets is read by anyone who can't see it |
 
 ### 3 · What doesn't get uploaded
@@ -119,7 +119,7 @@ GitHub has ready-made lists for each language, at [github/gitignore](https://git
 
 ### 4 · The one that was already inside
 
-The password was saved in the first commit. You realize, and you add it to `.gitignore`.
+The password was saved in the first commit. You notice, and you add it to `.gitignore`.
 
 :::{tip} Predict
 You change the wifi password in that file. Will `git status` see it?
@@ -130,15 +130,15 @@ You change the wifi password in that file. Will `git status` see it?
 "notas":[
 "The password is in all three areas, and also on the list of what not to upload.",
 "You change the password.",
-"**It sees it.** `.gitignore` only works for what Git doesn't know yet. It was already tracking this one.",
+"**Yes, it does.** `.gitignore` only works for what Git doesn't know yet. It was already tracking this one.",
 "`rm --cached` takes it out of the display case and leaves it in your folder.",
 "The last commit no longer has it.",
-"And now yes: Git says nothing about it.",
+"Now it works: Git says nothing about it.",
 "But look at this: in the previous commit **the old password is still there**. Whoever has the history has it."]}
 ```
 
 :::{warning} A password that has gotten out is no longer secret
-Removing it from the last commit doesn't remove it from the history. If you've uploaded a password, the first thing is to **change it** wherever it's used. Cleaning up the history comes later, and belongs to chapter 14.
+Removing it from the last commit doesn't remove it from the history. If you've uploaded a password, the first thing is to **change it** wherever it's used. Cleaning up the history comes later, in chapter 14.
 :::
 
 One detail if you work with other people: the file isn't deleted for you, but for the others **it is**. When they bring in that commit, Git will see that it's gone and will remove it from their folder. Let them know first.
@@ -199,7 +199,7 @@ graph LR;
 ```
 ````
 
-A list with checkboxes, a warning, a formula in LaTeX and a diagram drawn from text. The diagram is Markdown like everything else: if you change an arrow, you can see the change in the commit.
+A list with checkboxes, a warning, a formula in LaTeX and a diagram drawn from text. The diagram is text like everything else: if you change an arrow, you can see the change in the commit.
 
 They also work in *issues* and in *pull requests*.
 
@@ -283,7 +283,7 @@ How do they get there? And how do you find out what other people have brought?
    - c) Listing a file in `.gitignore` deletes it from your folder.
    - d) `.gitignore` does nothing to a file that's already in a commit.
 
-6. **Yours.** Choose a folder you're halfway through and write its README in ten lines or fewer. Then give it to someone who doesn't know the folder. What did they ask you?
+6. **Yours.** Choose a folder with something you haven't finished and write its README in ten lines or fewer. Then give it to someone who doesn't know the folder. What did they ask you?
 
 ::::{div}
 :class: afondo
@@ -301,7 +301,7 @@ How do they get there? And how do you find out what other people have brought?
 
 1. It answers **where do I start** (the command) and **can I use it** (MIT). It doesn't say what it is, or whether it's for me (what does `list.csv` have to contain?), or who to ask.
 2. a) **Yes.** b) **No**: it gets generated again. c) **Never.** d) **Yes**: without it, the notes are incomplete. e) **No.** It belongs to your computer.
-3. `syllabus.pdf` and `recipe.txt`. The other two PDFs are caught by the first line, and the idea is in the ignored folder.
+3. `syllabus.pdf` and `recipe.txt`. The other two PDFs are caught by the first line, and the file with the idea is in the ignored folder.
 4. a) With a README and, if you like, with a license and a `.gitignore`: then you clone it. b) **Empty**, with nothing checked. Otherwise there would be two histories without a commit in common.
 5. a) **False.** They can see it and copy it; to write in it, they have to be invited. b) **False.** Not without a license. c) **False.** It's still there; Git acts as if it didn't see it. d) **True.** You have to take it out first with `git rm --cached`.
 6. What they asked you is what's missing.

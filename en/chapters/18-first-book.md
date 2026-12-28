@@ -1,6 +1,6 @@
 ---
 title: "Publish your first book"
-subtitle: When do some notes start to be a book?
+subtitle: When do notes start to become a book?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs
@@ -32,11 +32,11 @@ Not much, and almost none of it is writing:
 | With the drawer | With your folder |
 |---|---|
 | The sheets | Text files, one per chapter |
-| The spiral and the table of contents | One file, `myst.yml`: the title, who signs it and the order |
-| The printer | A program, **MyST**, that turns it into pages |
+| The spiral and the table of contents | One file, `myst.yml`: the title, the author and the order |
+| The print shop | A program, **MyST**, that turns it into pages |
 | The bookstore | GitHub Pages, chapter 12 |
 
-You write just as in the README from chapter 7. The program provides the rest: the menu, the search box, the next button and the version for phones.
+You write just as in the README from chapter 7. The program provides the rest: the menu, the search box, the “next” button and the version for phones.
 
 ## Building it
 
@@ -45,13 +45,14 @@ You write just as in the README from chapter 7. The program provides the rest: t
 You install the program once, and you prepare the folder once:
 
 ```bash
-npm install -g mystmd      # or else: pip install mystmd
+npm install -g mystmd      # or: pip install mystmd
 cd recipes
+git init -b main
 myst init
 myst start
 ```
 
-`myst init` creates two files, `myst.yml` and `.gitignore`. `myst start` opens the book on your computer, at `http://localhost:3000`, and rebuilds it each time you save.
+`myst init` creates two files, `myst.yml` and `.gitignore`. The second one, only if the folder is already a Git repository: that's why `git init` goes first. `myst start` opens the book on your computer, at `http://localhost:3000`, and rebuilds it each time you save.
 
 :::{tip} Predict
 Press “Prediction” and go step by step. In the third stage Ada adds the croquettes last. Will they come out last?
@@ -71,7 +72,7 @@ Notice stage four. Ada hasn't touched any recipe. **She has decided on an order*
 The `toc` is in charge. That has two consequences:
 
 - If you write a chapter and don't add it to the list, it doesn't come out. That's handy for drafts.
-- If you list one that doesn't exist, MyST says so, `Table of contents entry does not exist`, and carries on. The book comes out without it.
+- If you list one that doesn't exist, MyST says so, `Table of contents entry does not exist`, and keeps going. The book comes out without it.
 
 There's another way to set the order without a list: a number at the front, `01-tortilla.md`, `02-croquettes.md`. MyST uses it for ordering and then removes it from the address. It works until the day you want to slip a chapter in between 1 and 2.
 
@@ -93,7 +94,7 @@ $ myst build --html
 📚 Built 3 pages for project
 ```
 
-Everything perfect. She publishes it, and the first person who clicks gets an error page.
+Everything looks perfect. She publishes it, and the first person who clicks gets an error page.
 
 The program has done its job: building. Nobody has asked it to look at the links. You have to ask:
 
@@ -104,10 +105,10 @@ $ myst build --html --strict --check-links
 ⛔️ index.md:5 Link for "tortila.md" did not resolve.
 ```
 
-It gives the file and the line. And `--strict` makes the command **end badly**, which is what Actions looks at to turn red.
+It gives the file and the line. And `--strict` makes the command **fail**, which is what Actions looks at to turn red.
 
-:::{tip} Look and see
-That something builds doesn't mean it's right. It's the red cross from chapter 11, and the green submissions from 16: **a check only tells you what you've asked it.**
+:::{tip} Mirar y ver
+Just because something builds doesn't mean it's right. It's the red X from chapter 11, and the green submissions from 16: **a check only tells you what you've asked it.**
 :::
 
 `--check-links` also looks at links to other sites. If someone else's site is down that day, it complains about yours. That's why it's good on your computer, before you push. In the workflow that publishes, think about it: do you want your book to wait for another site to get fixed?
@@ -116,12 +117,12 @@ That something builds doesn't mean it's right. It's the red cross from chapter 1
 
 You've already done it, in pieces: the repository in chapter 7, the workflow in 11, Pages in 12. Here it is all together:
 
-1. In the folder: `git init -b main`, `git add .` and `git commit -m "First version"`. The `.gitignore` that `myst init` created leaves out what has been built.
+1. In the folder: `git add .` and `git commit -m "First version"`. (You already ran `git init` at the beginning.) The `.gitignore` that `myst init` created leaves out the built files.
 2. `myst init --gh-pages`. It writes the workflow for you, in `.github/workflows/deploy.yml`. Save it with another commit.
-3. On GitHub, create the empty repository and push. **With the free plan, public**: Pages asks for it.
+3. On GitHub, create the empty repository and push. **With the free plan, public**: Pages requires it.
 4. In *Settings*, *Pages*, under *Source*, choose *GitHub Actions*.
 
-The first push may have failed, because Pages wasn't turned on yet. In *Actions*, *Re-run all jobs*. When it finishes, it's at `https://ada.github.io/recipes/`.
+The first run may have failed, because Pages wasn't turned on yet. In *Actions*, *Re-run all jobs*. When it finishes, it's at `https://ada.github.io/recipes/`.
 
 From then on, publishing is pushing:
 
@@ -131,18 +132,18 @@ git push
 ```
 
 :::{note} As of December 25, 2026
-Made with MyST **1.15.0**. Jupyter Book 2 is this very program on the inside, and with it the commands start with `jupyter book` instead of `myst`. ([Getting started](https://mystmd.org/guide/quickstart), [publishing on GitHub Pages](https://mystmd.org/guide/deployment-github-pages).) We've built Ada's book, and its workflow comes from `myst init --gh-pages`. We haven't published it: `ada.github.io/recipes` is an example.
+Made with MyST **1.15.0**. Jupyter Book 2 is this same program under the hood, and with it the commands start with `jupyter book` instead of `myst`. ([Getting started](https://mystmd.org/guide/quickstart), [publishing on GitHub Pages](https://mystmd.org/guide/deployment-github-pages).) We've built Ada's book, and its workflow comes from `myst init --gh-pages`. We haven't published it: `ada.github.io/recipes` is an example.
 :::
 
 ### 5 · Publish with one chapter
 
 It's tempting to wait until it's complete. And then it never comes out.
 
-One published chapter is worth more than ten in the drawer. You show it to someone, they tell you where they got lost, and you already write the second one better. The book you're reading came out that way: first one chapter, and then part by part.
+One published chapter is worth more than ten in the drawer. You show it to someone, they tell you where they got lost, and the second one comes out better. The book you're reading came out that way: first one chapter, and then part by part.
 
 Before you send the link, five minutes:
 
-| Look at | Because |
+| What to check | Because |
 |---|---|
 | Open it **on a phone** | It's where people are going to open it |
 | Click the links on the home page | It's the first thing people click |
@@ -150,7 +151,7 @@ Before you send the link, five minutes:
 | Other people's photos and texts | Now you're the one publishing them |
 | Where to write if there's a mistake | A link to the *issues*. Chapter 10 |
 
-And a sixth, if you teach: there should be no names, grades or email addresses of students. Not on the pages and not in the history. Chapter 14.
+And a sixth, if you teach: there should be no student names, grades or email addresses. Not on the pages and not in the history. Chapter 14.
 
 ### 6 · Try it on your computer
 
@@ -197,13 +198,13 @@ It's a repository like Ada's, and [it's open](https://github.com/achanesespigare
 | `herramientas/` | The programs that run them |
 | `comprobaciones/` | What the text claims, run chapter by chapter |
 
-Before building it, the workflow runs `comprobar.py`. It looks at silly things: that every chapter on the list exists, that every viewer is in its place, that the links between chapters lead somewhere. They're precisely the ones you've just seen that MyST doesn't stop. It takes less than a second and, if something is missing, the site stays as it was.
+Before building it, the workflow runs `comprobar.py`. It looks at silly things: that every chapter on the list exists, that every viewer is in its place, that the links between chapters lead somewhere. They're precisely the things you've just seen MyST let through. It takes less than a second and, if something is missing, the site stays as it was.
 
 **When something slips past you, don't settle for fixing it.** Add the check that would have seen it.
 
 ### 9 · A notebook, a document
 
-- **A Jupyter notebook** is just another page. Put `bill.ipynb` on the list, and you get the text, the code and whatever results it had saved.
+- **A Jupyter notebook** is just another page. Put `calculation.ipynb` on the list, and you get the text, the code and whatever results it had saved.
 - **A Word document**: `myst build tortilla.md --docx`. For PDF there's `--pdf`, and you need to have LaTeX or Typst installed.
 
 All three come from the same text. You make corrections in one place.
@@ -211,8 +212,8 @@ All three come from the same text. You make corrections in one place.
 
 ## Connections
 
-- **Putting in order is teaching.** The recipes were the same in stage three and in stage four. It's the same in mathematics: with the same theorems you write different courses, and what decides which one it is is the order.
-- **That it compiles doesn't mean it works.** A program that gets past the compiler can get the sum wrong. A book that builds can have a home page full of broken links.
+- **Putting in order is teaching.** The recipes were the same in stage three and in stage four. It's the same in mathematics: the same theorems make different courses, and it's the order that decides which one.
+- **Just because it compiles doesn't mean it works.** A program that gets past the compiler can get the calculation wrong. A book that builds can have a home page full of broken links.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
@@ -230,7 +231,7 @@ What if twenty-five people write it? You teach a class, you want to see **how** 
 
 ## Exercises
 
-1. **Which file do you touch?** Say which one, and what you put.
+1. **Which file do you touch?** Say which one, and what you write in it.
    - a) Changing the title of the book
    - b) Having the croquettes come first
    - c) Having the license appear on every page
@@ -239,9 +240,9 @@ What if twenty-five people write it? You teach a class, you want to see **how** 
 2. **It doesn't come out.** Bruno writes `gazpacho.md`, builds, and it doesn't appear in the menu. In `myst.yml` there's a `toc`. What has happened? What if there were no `toc`?
 
 3. **Does it warn you or not?** With `myst build --html`, and nothing else:
-   - a) The list cites a chapter that doesn't exist
+   - a) The list names a chapter that doesn't exist
    - b) A link to another chapter has the name wrong
-   - c) A figure cites an image that isn't there
+   - c) A figure points to an image that isn't there
 
 4. **Put the steps in order** to publish a new book: choose *GitHub Actions* in *Pages* · first commit · `myst init` · push · `myst init --gh-pages`.
 
@@ -263,8 +264,8 @@ What if twenty-five people write it? You teach a class, you want to see **how** 
 
 1. a) `myst.yml`, in `title`. b) `myst.yml`, in `toc`. c) `myst.yml`, in `license`. d) **`tortilla.md`**. What belongs to the book goes in one, and what belongs to the recipe in the other.
 2. He hasn't added it to the list. Without `toc` it would have come out by itself, in its alphabetical place: between the croquettes and the tortilla.
-3. a) **It warns you.** b) **It doesn't.** You need `--check-links`. c) **It warns you.** With `--strict`, on top of that, the command ends badly in c). Not in a): it writes it on the screen and publishes the book without that chapter. **You have to read what it answers**, not just see whether it's green.
-4. `myst init`, first commit, `myst init --gh-pages`, push, choose *GitHub Actions*. The workflow can be written before or after the first commit. What can't be missing is for it to be pushed and for *Pages* to be turned on.
+3. a) **It warns you.** b) **It doesn't.** You need `--check-links`. c) **It warns you.** With `--strict`, on top of that, the command fails in c). Not in a): it prints the warning and publishes the book without that chapter. **You have to read what it answers**, not just see whether it's green.
+4. `myst init`, first commit, `myst init --gh-pages`, push, choose *GitHub Actions*. The workflow can be written before or after the first commit. What matters is that it has been pushed and that *Pages* is turned on.
 5. There's no one answer. If you can explain **why the second comes after the first**, you have a book. If it makes no difference, you have a collection, and that's fine too: then order it by name.
 6. a) **False**: GitHub builds it, and `_build` is left out by `.gitignore`. b) **False**: it's section 3. c) **True**, and it's the best thing to do.
 

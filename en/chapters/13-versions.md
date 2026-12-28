@@ -15,7 +15,7 @@ Nobody lied to you. They have the third edition and you have the first. That's w
 
 ## The question
 
-Ada's website always shows the latest. The jury read four eggs on Monday, and six on Thursday.
+Ada's website always shows the latest. The judges read four eggs on Monday, and six on Thursday.
 
 How does Ada say “the one I'm entering is **this one**”? And how does someone find it ten years from now, when maybe not even the repository exists anymore?
 
@@ -50,8 +50,8 @@ Ada adds the tag, changes the eggs and makes another commit. Where will `main` b
 "Ada keeps improving the recipe.",
 "`main` moves forward with the new commit. **The tag stays where it was.**",
 "`git log` writes it next to its commit: `tag: v1.0.0`.",
-"Four eggs: what the jury read on Monday. You can read it without going anywhere.",
-"And this is how it comes back whole to your folder. You aren't holding any branch: you've come to look.",
+"Four eggs: what the judges read on Monday. You can read it without going anywhere.",
+"And this is how the whole recipe comes back to your folder. You aren't holding any branch: you're just here to look.",
 "Back to the latest."]}
 ```
 
@@ -72,7 +72,7 @@ The most widely used agreement is called **semantic versioning**. It's three num
 | | Goes up when… | People who already used it… |
 |---|---|---|
 | **2**.0.0 | you **break** something | have to look at what has changed |
-| 1.**5**.0 | you **add** something | can carry on as before |
+| 1.**5**.0 | you **add** something | can keep going as before |
 | 1.4.**3** | you **fix** something | can update without thinking |
 
 When one goes up, the ones to its right go back to zero.
@@ -90,7 +90,7 @@ They aren't decimals. After **1.9.0** comes **1.10.0**, which is later. You comp
 
 The first number doesn't measure the work. A version with a year of effort that doesn't break anything is a 1.5.0. And as long as it starts with **0**, it's warning you that anything can still change.
 
-The same agreement works for a book. A typo, the third one. A new chapter, the second one. If the exercises are renumbered and earlier references no longer work, the first one.
+The same agreement works for a book. For a typo, the third one goes up. For a new chapter, the second one. If the exercises are renumbered and earlier references no longer work, the first one.
 
 ### 3 · The *release*: the tag, explained
 
@@ -108,7 +108,7 @@ It now serves six. If you were making it for four, use 1.4.2.
 
 The *Generate release notes* button makes a draft with the *pull requests* merged since the previous one. It's a good starting point, but people don't much care about the number of each one. Rewrite it.
 
-GitHub adds by itself two compressed files with the whole project just as it was. You can also upload the PDF, or whatever you need.
+GitHub automatically adds two compressed files with the whole project just as it was. You can also upload the PDF, or whatever you need.
 
 ### 4 · Making sure people know how to cite you
 
@@ -126,7 +126,7 @@ García, A. (2027). Ada's Tortilla (Version 1.0.0) [Computer software]. https://
 
 It also gives it in BibTeX, which is what LaTeX and Zotero ask for.
 
-Change `version` and `date-released` **before** you add the tag. If you do it afterwards, version 1.0.0 will say it's a different one.
+Change `version` and `date-released` **before** you add the tag. If you do it afterward, version 1.0.0 will say it's a different one.
 
 This book [has its own](https://github.com/achanesespigares/git-acinstitut/blob/main/CITATION.cff), with its version and its date.
 
@@ -165,7 +165,7 @@ You've cited 1.0.0 in four ways. Things keep happening. At each step, which link
 {"pasa":"Ada deletes the repository.","ve":{"rep":"nothing","etq":"nothing","ver":"1.0.0","con":"1.1.0, which is the latest"}}],
 "notas":[
 "On the first day, all four lead to the same place. That's why it's hard to see the difference.",
-"The link to the repository shows the latest. It's the jury's argument.",
+"The link to the repository shows the latest. It's the judges' argument.",
 "The general DOI jumps to the new one. There's nothing wrong with that: it's what it promises.",
 "A tag doesn't move by itself, but **it can be moved**. Anyone who opens your link will see something else, and nobody warns them.",
 "**Only the version's DOI is left** showing what you read. Zenodo has a copy of its own."]}
@@ -185,11 +185,11 @@ You have 30 days to delete something you've published. After that, it only gets 
 | Make the *release* | `gh release create v1.0.0` | | *Releases*, *Draft a new release* |
 | Compare two | `git diff v1.0.0 v2.0.0` | | Add `/compare/v1.0.0...v2.0.0` to the address |
 
-To try out Zenodo without leaving a trace there's a rehearsal copy, [sandbox.zenodo.org](https://sandbox.zenodo.org). Its DOIs don't count, and that's the whole point.
+To try out Zenodo without leaving a trace there's a practice copy, [sandbox.zenodo.org](https://sandbox.zenodo.org). Its DOIs don't count, and that's the whole point.
 
 ::::{div}
 :class: afondo
-### 7 · A tag with a signature and a date
+### 7 · A tag that says who and when
 
 The earlier one is a bare name. With `-a` it also saves **who added it, when and why**. Those are the ones to use for publishing.
 
@@ -206,11 +206,11 @@ The earlier one is a bare name. With `-a` it also saves **who added it, when and
 
 `git describe` only looks at annotated tags. To make it count the others, `git describe --tags`.
 
-Many programs write it in their “About” box. If someone sends you a bug from `v1.0.0-1-gbd5845c`, you know exactly which code they had.
+Many programs write it in their “About” box. If someone reports a bug in `v1.0.0-1-gbd5845c`, you know exactly which code they had.
 
 ### 8 · So that nobody moves it
 
-In step 4 of the viewer, Ada moved a tag by accident. In a repository's settings you can turn on ***Immutable releases***. From then on, for each *release* you publish, the tag can't be moved or deleted, and the attached files can't be changed. The title and the notes can.
+In step 4 of the viewer about your citation, Ada moved a tag by accident. In a repository's settings you can turn on ***Immutable releases***. From then on, for each *release* you publish, the tag can't be moved or deleted, and the attached files can't be changed. The title and the notes can.
 
 It's best to prepare the *release* as a draft, with all its files, and publish it then. After that, nothing more can be added.
 
@@ -218,14 +218,14 @@ It's best to prepare the *release* as a draft, with all its files, and publish i
 
 - It takes the title, the authors and the license from `CITATION.cff`. If there's also a `.zenodo.json`, **it only looks at that one**.
 - Put your ORCID in `CITATION.cff`, below your name: `orcid: "https://orcid.org/…"`. That way the publication is linked to you, and not to someone with the same name.
-- The DOI isn't known until it's published. That's why 1.0.0 can't have its own written in it. You add it afterwards, in the README, and there it's best to use the general one.
+- The DOI isn't known until it's published. That's why 1.0.0 can't have its own written in it. You add it afterward, in the README, and there it's best to use the general one.
 - If what you're publishing is a book and not a program, `preferred-citation`, inside the same file, lets you say how you want it cited: `type: book`, with its publisher and its year. That works for GitHub. You tell Zenodo in `.zenodo.json`, because the `type` in `CITATION.cff` only distinguishes programs and data. This book has both.
 ::::
 
 ## Connections
 
-- In Python, `pip install` downloads the version of a package that you tell it to. Those numbers almost always follow the same agreement, and that's why you can update the third one without fear, and the first one after reading.
-- In mathematics, a theorem that has been proved doesn't change. A book that explains it does. You cite the theorem by its name, and the page, with the edition.
+- In Python, `pip install` downloads the version of a package that you tell it to. Those numbers almost always follow the same agreement, and that's why you can update the third one without fear, and the first one only after reading what has changed.
+- In mathematics, a theorem that has been proved doesn't change. A book that explains it does. You cite the theorem by its name, but to cite the page you have to give the edition.
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[

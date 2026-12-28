@@ -46,7 +46,7 @@ Bruno opens the *pull request* and Ada asks him for a change. To send it to her,
 {"archivo":"datos/viajes/09-pr-1.json","titulo":"A proposal that grows","etiqueta":"1 · Opening and correcting","idea":"Watch `main`, in all three places: it doesn't move at any point.",
 "notas":[
 "All three have the same.",
-"First of all, a branch. `pepper` is born where `main` is.",
+"First of all, a branch. `pepper` starts where `main` is.",
 "The change, in his folder.",
 "A commit on `pepper`.",
 "He pushes **the branch**, not `main`. GitHub now has two names.",
@@ -83,7 +83,7 @@ First read what the author says. Then tap the lines where you would leave a comm
 
 ```{anywidget} ../widgets/revisa.mjs
 {"archivo":"datos/historias/09-revisa.json","titulo":"Find all three","etiqueta":"3 · Files changed","idea":"In red, what's taken out. In green, what's put in. With no color, what stays the same.",
-"pr":"For six, with bell pepper","dice":"Scales the recipe up to 6 people, with 6 eggs, and adds a bell pepper.",
+"pr":"For six, with bell pepper","dice":"Scales the recipe up for 6 people, with 6 eggs, and adds a bell pepper.",
 "mirar":{"-salt":"The explanation says nothing about taking out the salt. Is it an oversight?","+Fry for 200 minutes":"Two hundred minutes is more than three hours. There's an extra zero, and it wasn't mentioned either."," 5 potatoes":"The hardest one, because **it hasn't changed**. If there are more people and more eggs, why the same potatoes? A change can also be wrong because of what it's missing."},
 "bien":{"-Serves 4":"It's what the explanation says.","+Serves 6":"It's what the explanation says.","-4 eggs":"It's what the explanation says.","+6 eggs":"It's what the explanation says.","+1 bell pepper":"It's what the explanation says.","-Fry for 20 minutes":"The odd thing is the line that replaces it."}}
 ```
@@ -94,7 +94,7 @@ The three questions you've just answered always work:
 2. **Does it do something it doesn't say?**
 3. **Is anything missing?**
 
-On the website, the tab is *Files changed*. You move over a line and a blue **+** appears for commenting on it. *Start a review* gathers your comments, and at the end you send them all at once with one of these three answers:
+On the website, the tab is *Files changed*. Hover over a line and a blue **+** appears, so you can comment on it. *Start a review* gathers your comments, and at the end you send them all at once with one of these three answers:
 
 | | It means |
 |---|---|
@@ -131,24 +131,24 @@ The last three steps are often forgotten. If after merging you keep working on t
 The arrow on the button hides two more options. The recipe that comes out is the same. What changes is the history that's left.
 
 :::{tip} Predict
-The *pull request* has two commits. How many will be added to `main` with each one?
+The *pull request* has two commits. How many will be added to `main` with each option?
 :::
 
 ```{anywidget} ../widgets/grafo.mjs
 {"variantes":[
 {"nombre":"Create a merge commit","archivo":"datos/historias/09-une-1.json","notas":[
-"`pepper` has two commits. Meanwhile, the eggs have gone up in `main`.",
+"`pepper` has two commits. Meanwhile, `main` has gone up to six eggs.",
 "**Three more**: the two from `pepper` and the one that merges them. You can see where everything came from.",
 "The branch gets deleted without complaint: you can get to its commits from `main`."]},
 {"nombre":"Squash and merge","archivo":"datos/historias/09-une-2.json","notas":[
-"`pepper` has two commits. Meanwhile, the eggs have gone up in `main`.",
+"`pepper` has two commits. Meanwhile, `main` has gone up to six eggs.",
 "To *squash* is to flatten. It puts all the changes together and leaves them staged, with no commit yet.",
 "**Just one**, with the title of the *pull request* and its number. Whoever reads the history won't see the back and forth.",
 "Git doesn't want to delete the branch: as far as it's concerned, those two commits **aren't in `main`**. It's right. What's there is another one, with the same changes. Here you do need `-D`."]},
 {"nombre":"Rebase and merge","archivo":"datos/historias/09-une-3.json","notas":[
-"`pepper` has two commits. Meanwhile, the eggs have gone up in `main`.",
+"`pepper` has two commits. Meanwhile, `main` has gone up to six eggs.",
 "**Two**, copied one by one after “More eggs”. Same message, another identifier. A single line.",
-"It won't let itself be deleted here either: the originals aren't in `main`."]}],
+"Git won't delete the branch here either: the originals aren't in `main`."]}],
 "titulo":"The same recipe, three histories","etiqueta":"5 · The merge button","idea":"Here the commands do what GitHub does when you press each option. Compare the three tabs."}
 ```
 
@@ -158,18 +158,18 @@ The *pull request* has two commits. How many will be added to `main` with each o
 | *Squash and merge* | The branch is a single idea, with commits like “now it works” |
 | *Rebase and merge* | The commits are carefully made and you want a straight line |
 
-In a project, the convenient thing is to choose one and always use the same.
+In a project, it's easiest to choose one and stick with it.
 
 ### 6 · When the project isn't yours
 
 You can't push a branch to a repository you haven't been invited to. But you can make a suggestion.
 
-*Fork* makes **your copy on GitHub**, with your name in front. You can push to that one. The path is:
+*Fork* makes **your copy on GitHub**, with your name in front. You can push to that one. The steps are:
 
 1. *Fork*, at the top right.
 2. You clone **your** copy, make a branch and push it.
 3. You open the *pull request* from your copy to the original.
-4. Whoever runs it reads it and decides.
+4. Whoever runs the original project reads it and decides.
 
 For a typo you don't even need to clone. You go into the file, press the pencil and then *Fork this repository*. GitHub sets up the copy and the branch for you.
 
@@ -185,7 +185,7 @@ Your copy doesn't find out by itself about changes in the original. The *Sync fo
 | Merge | `gh pr merge` | The same extension | *Merge pull request* |
 | Copy someone else's project | `gh repo fork` | | *Fork* |
 
-The three dots in `main...pepper` matter: they show **what the branch has done** since it separated. With two, you'd also see what `main` has changed, backward, as if `pepper` were removing it.
+The three dots in `main...pepper` matter: they show **what the branch has done** since it separated. With two, you'd also see what `main` has changed, in reverse, as if `pepper` were removing it.
 
 If GitHub tells you there are conflicts, you fix them on your computer: on your branch, you bring in `main`, decide as in chapter 5 and push again.
 
@@ -228,7 +228,7 @@ Does it make sense if you work alone? Sometimes. GitHub doesn't let you approve 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Tests: the reviewer that never gets tired."},
-{"libro":"rust","ruta":"/capitulos/verificador","texto":"A compiler that reviews every loan before it lets you through."}
+{"libro":"rust","ruta":"/capitulos/verificador","texto":"A compiler that checks every borrow before it lets you through."}
 ]}
 ```
 
@@ -277,12 +277,12 @@ Where do you write down what's left to do?
 1. Make a branch, make commits, push the branch, open the *pull request*, review, merge and delete the branch.
 2. On **GitHub** and on **Bruno's** computer. Ada can read them on the website, but they aren't on her computer.
 3. That it takes out the line about the report and doesn't mention it: is it on purpose? And that “Monday the 11th” and “Tuesday the 11th” can't both be true: did the day of the week change, or the number too?
-4. With a *merge commit*, **six**: the five and the merge one. With *squash*, **one**. With *rebase*, **five**.
-5. Many would do. For example: “With the list empty, I get an error on line 12. Does it happen to you too?”. It says what, where and how to repeat it.
+4. With a *merge commit*, **six**: the five and the merge commit. With *squash*, **one**. With *rebase*, **five**.
+5. There are many good answers. For example: “With the list empty, I get an error on line 12. Does it happen to you too?”. It says what, where and how to reproduce it.
 6. a) **False.** It only suggests it. b) **True.** c) **False.** You have to run `git pull`. d) **True**, from a *fork*.
 
 ::::{div}
 :class: afondo
-7. Because in `main` there's a new commit with the same changes, but the originals aren't there. As far as Git is concerned, `pepper` still has commits that `main` doesn't have, and there may even be conflicts with themselves. You should have deleted the branch and started another one from `main`.
+7. Because in `main` there's a new commit with the same changes, but the originals aren't there. As far as Git is concerned, `pepper` still has commits that `main` doesn't have, and they may even conflict with their own changes. You should have deleted the branch and started another one from `main`.
 8. With three, only the bell pepper: what `pepper` did. With two, it compares the two versions as they are, and it looks as if `pepper` took out the six eggs to put in four.
 ::::
