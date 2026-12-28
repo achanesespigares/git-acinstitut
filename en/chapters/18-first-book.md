@@ -42,7 +42,7 @@ You write just as in the README from chapter 7. The program provides the rest: t
 
 ### 1 · From a file to a book
 
-You have to install the program once, and prepare the folder once more:
+You install the program once, and you prepare the folder once:
 
 ```bash
 npm install -g mystmd      # or else: pip install mystmd
@@ -54,7 +54,7 @@ myst start
 `myst init` creates two files, `myst.yml` and `.gitignore`. `myst start` opens the book on your computer, at `http://localhost:3000`, and rebuilds it each time you save.
 
 :::{tip} Predict
-Click “Prediction” and go step by step. In the third stage Ada adds the croquettes last. Will they come out last?
+Press “Prediction” and go step by step. In the third stage Ada adds the croquettes last. Will they come out last?
 :::
 
 ```{anywidget} ../widgets/libro.mjs

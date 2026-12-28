@@ -63,7 +63,7 @@ Tell them on the first day: what you're going to look at, and that you're not go
 
 ### 3 · How to set it up
 
-There are four reasonable setups. Click what you need and see which one holds up.
+There are four reasonable setups. Tap what you need and see which one holds up.
 
 ```{anywidget} ../widgets/elige.mjs
 {"titulo":"Which setup works for you?","etiqueta":"3 · Ask and see","idea":"It doesn't measure anything: it applies the rules of GitHub and Git. When a setup doesn't meet something, it says why.",

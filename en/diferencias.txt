@@ -1,0 +1,17 @@
+# Lo que se ha adaptado en vez de traducir, y por qué. Formato de compara.py: «archivo inglés | qué | por qué».
+# Con «qué» = una de las cuentas de compara.py (cifras, avisos…), esa cuenta deja de comprobarse en ese capítulo; con «texto», solo se anota.
+# En todo el libro: los identificadores de los commits son otros, porque Git los calcula con el contenido y el contenido está en inglés.
+# Son los que dio Git 2.98.0 al volver a ejecutar las historias. Se quitan las glosas que solo traducían un mensaje o un botón en inglés.
+00-how-to-read.md | texto | La tortilla se explica en unas palabras: es la de patatas, la española.
+01-commit.md | texto | El objeto que se calcula a mano: «hola» → «salt» (cuatro letras, cinco bytes con el salto de línea, como el original).
+01-commit.md | texto | La prueba de «Este commit…» pasa a “This commit will…”, que es como se dice en inglés, con el verbo en imperativo (Add, Fix).
+05-conflict.md | texto | El horario del museo (de 10 a 18 h) → abre a las 10 y tiene 18 salas: en inglés de Estados Unidos sería 6 p.m. Las cifras son las mismas.
+06-undoing.md | texto | La errata «huebos» → «egs».
+10-issues.md | texto | «Cierra #4» y «Arreglado el #7», que no cierran, → «Closing #4» y «Repaired #7», que tampoco. La regla queda en «tiene que ser una de las nueve palabras», porque «en inglés» aquí no dice nada.
+10-issues.md | texto | programs/typo.yml: la opción se escribe "Yes" entre comillas, porque YAML leería yes como verdadero.
+12-pages.md | texto | El registro es el de verdad, el de la publicación del libro en español. Se traducen los comentarios, los nombres de los pasos y lo que escribe el programa del libro, y el texto lo dice. Las cifras, los tiempos y lo que contestan GitHub y MyST no cambian.
+16-reviewing.md | texto | «salsa de tomate», que contiene «sal» (tres letras), → «salted butter», que contiene «salt» (cuatro). Comprobado: la comprobación aflojada la deja pasar.
+18-first-book.md | texto | Los nombres de las carpetas de este repositorio se quedan en español, porque son los que hay.
+19-classroom.md | texto | La ley y la edad siguen siendo las de España, y se dice. La segunda viñeta y la tercera empiezan por «In Spain».
+20-profile.md | texto | «Tecnología de 2.º» y «Física de 2.º de Bachillerato» → «Technology project, year 2» y «High school physics, year 2».
+index.md | texto | La portada dice que se cita el libro en español, que es el que tiene el DOI.

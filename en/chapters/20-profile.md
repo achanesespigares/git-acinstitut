@@ -44,7 +44,7 @@ With three spots you can answer all four. With which ones?
 :::
 
 ```{anywidget} ../widgets/escaparate.mjs
-{"titulo":"Dani's window","etiqueta":"1 · Three spots","idea":"Click a repository to pin it. Each one has written on it which questions it answers. On GitHub there's room for six: here we play with three.","sitios":3,
+{"titulo":"Dani's window","etiqueta":"1 · Three spots","idea":"Tap a repository to pin it. Each one has written on it which questions it answers. On GitHub there's room for six: here we play with three.","sitios":3,
 "preguntas":{"hace":"What can they do?","acaba":"Do they finish what they start?","explica":"Can they explain it?","equipo":"Do they work with others?"},
 "repos":[
 {"nombre":"python-exercises","que":"","dice":{},"pega":"forty files without saying what they are. There's work in it, and you can't see it."},

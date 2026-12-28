@@ -53,7 +53,7 @@ With “Fix the recipe” and nothing else, how many of the six could Bruno send
 :::
 
 ```{anywidget} ../widgets/encargo.mjs
-{"archivo":"datos/agente/15-encargo.json","titulo":"Which ones would you have to accept?","etiqueta":"1 · The brief","idea":"Click the buttons to add sentences to the brief. In gray, the submissions you can already send back.","base":"Fix the recipe.",
+{"archivo":"datos/agente/15-encargo.json","titulo":"Which ones would you have to accept?","etiqueta":"1 · The brief","idea":"Tap the buttons to add sentences to the brief. In gray, the submissions you can already send back.","base":"Fix the recipe.",
 "piezas":{"que":{"nombre":"What's missing","texto":"The oil doesn't say how much. It's 200 ml."},"donde":{"nombre":"Where","texto":"Touch only `recipe.txt`."},"nada":{"nombre":"What not to do","texto":"Don't change any other ingredient."},"prueba":{"nombre":"How you'll know","texto":"It's done when `python3 check.py amounts` says “All good”."}}}
 ```
 

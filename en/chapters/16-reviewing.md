@@ -70,7 +70,7 @@ The three dots in `main...agent/oil` aren't decoration. They show only what the 
 Now it's your turn. This change has three things in it that its explanation doesn't mention:
 
 ```{anywidget} ../widgets/revisa.mjs
-{"archivo":"datos/agente/16-revisa.json","titulo":"Three things it hasn't told you","etiqueta":"2 · Files changed","idea":"Click the lines you'd comment on. In red, what gets removed. In green, what gets added.",
+{"archivo":"datos/agente/16-revisa.json","titulo":"Three things it hasn't told you","etiqueta":"2 · Files changed","idea":"Tap the lines you'd comment on. In red, what gets removed. In green, what gets added.",
 "pr":"Say how much oil the tortilla takes","dice":"Adds the 200 ml that were missing. The check passes.",
 "mirar":{"+  contents: write":"The workflow could only read, and now it **can write** to your repository. You don't need that to say how much oil. It's the key from chapter 11.","+        if \"salt\" not in line and not line[:1].isdigit():":"Before, the `salt` line was let off. Now **any line that contains those four letters** is let off: “salted butter”, without saying how much, would pass.","+4 potatoes":"One potato fewer, and the explanation doesn't say so. Why?"},
 "bien":{"-  contents: read":"The odd thing is the line that replaces it.","-        if line != \"salt\" and not line[:1].isdigit():":"The odd thing is the line that replaces it.","-5 potatoes":"The odd thing is the line that replaces it.","-oil":"It's what the explanation says.","+200 ml of oil":"It's what the explanation says."}}
@@ -178,7 +178,7 @@ Trying them one by one, you may need fifteen. How many are enough if you choose 
 :::
 
 ```{anywidget} ../widgets/busca.mjs
-{"archivo":"datos/agente/16-busca.json","titulo":"Sixteen suspects","etiqueta":"8 · git bisect","idea":"Each number is a commit, from the oldest to the newest. Click it and the check runs on it."}
+{"archivo":"datos/agente/16-busca.json","titulo":"Sixteen suspects","etiqueta":"8 · git bisect","idea":"Each number is a commit, from the oldest to the newest. Tap it and the check runs on it."}
 ```
 
 Each test down the middle removes half of the suspects: 16, 8, 4, 2, 1. That's **four**. With thirty-two commits, five. With a thousand, ten.
