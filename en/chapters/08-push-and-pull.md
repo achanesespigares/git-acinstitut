@@ -214,7 +214,7 @@ And `origin/main` is, once again, a name that points to a commit. On Ada's compu
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/tuples-and-sets","texto":"Subtracting sets: what you have and the other one doesn't."},
-{"libro":"go","texto":"Sending something down a channel, and waiting for someone to pick it up.","ruta":"/capitulos/canales"}
+{"libro":"go","texto":"Sending something down a channel, and waiting for someone to pick it up.","ruta":"/en/chapters/channels"}
 ]}
 ```
 
