@@ -211,8 +211,8 @@ It's the same as in section 2. Put in the rule, which costs nothing, **and** put
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"sql","ruta":"/capitulos/restricciones","texto":"Rules that the database doesn't let anyone break, whoever writes them."},
-{"libro":"rust","ruta":"/capitulos/prestar","texto":"A language that doesn't count on you being careful."},
+{"libro":"sql","ruta":"/en/chapters/constraints","texto":"Rules that the database doesn't let anyone break, whoever writes them."},
+{"libro":"rust","ruta":"/en/chapters/borrowing","texto":"A language that doesn't count on you being careful."},
 {"libro":"ia","ruta":"/capitulos/agentes","texto":"Why the brake goes in the program and not in the model."}
 ]}
 ```

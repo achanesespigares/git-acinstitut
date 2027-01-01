@@ -196,7 +196,7 @@ The last one is the one that saves the most time. Before you open an *issue*, ch
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Reducing a bug to the smallest case that reproduces it."},
-{"libro":"sql","ruta":"/capitulos/agrupar","texto":"Counting and grouping cards, which is what a board does internally."}
+{"libro":"sql","ruta":"/en/chapters/grouping","texto":"Counting and grouping cards, which is what a board does internally."}
 ]}
 ```
 

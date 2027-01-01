@@ -231,7 +231,7 @@ When it tidies up, Git does look for similarities, and it stores some of them as
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"c","ruta":"/capitulos/hash","texto":"A function that turns text into a number, to go straight to the right place."},
+{"libro":"c","ruta":"/en/chapters/hash-tables","texto":"A function that turns text into a number, to go straight to the right place."},
 {"libro":"python","ruta":"/en/chapters/tuples-and-sets","texto":"A tuple can't be changed either. If you want another one, you make another one."}
 ]}
 ```

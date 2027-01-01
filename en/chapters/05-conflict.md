@@ -212,8 +212,8 @@ The same goes for a Word document or a PDF. It's one of the reasons to write in 
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"rust","ruta":"/capitulos/prestar","texto":"Lots of visitors or one renovation: why two can't write at once."},
-{"libro":"rust","ruta":"/capitulos/hilos","texto":"Two cooks and a single pot."}
+{"libro":"rust","ruta":"/en/chapters/borrowing","texto":"Lots of visitors or one renovation: why two can't write at once."},
+{"libro":"rust","ruta":"/en/chapters/threads","texto":"Two cooks and a single pot."}
 ]}
 ```
 

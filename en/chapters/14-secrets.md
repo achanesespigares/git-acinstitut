@@ -272,8 +272,8 @@ That's why the order is the one in section 2. If it can be revoked, you revoke i
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"lean","ruta":"/capitulos/rsa","texto":"Why a public method can keep a secret, proved."},
-{"libro":"c","ruta":"/capitulos/sanitizers","texto":"Programs that warn you about a flaw before someone else uses it."},
+{"libro":"lean","ruta":"/en/chapters/rsa","texto":"Why a public method can keep a secret, proved."},
+{"libro":"c","ruta":"/en/chapters/sanitizers","texto":"Programs that warn you about a flaw before someone else uses it."},
 {"libro":"ia","ruta":"/capitulos/agentes","texto":"A stranger's text, when the one reading it is an AI."}
 ]}
 ```

@@ -232,8 +232,8 @@ As soon as you write that line, **whatever you don't name is left without permis
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Writing tests: what will later run by itself."},
-{"libro":"rust","ruta":"/capitulos/pruebas","texto":"Tests, inside the language itself."},
-{"libro":"sql","ruta":"/capitulos/restricciones","texto":"Rules the database won't let you break, however much of a hurry you're in."}
+{"libro":"rust","ruta":"/en/chapters/testing","texto":"Tests, inside the language itself."},
+{"libro":"sql","ruta":"/en/chapters/constraints","texto":"Rules the database won't let you break, however much of a hurry you're in."}
 ]}
 ```
 

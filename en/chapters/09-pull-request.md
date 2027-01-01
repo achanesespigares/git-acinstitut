@@ -228,7 +228,7 @@ Does it make sense if you work alone? Sometimes. GitHub doesn't let you approve 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Tests: the reviewer that never gets tired."},
-{"libro":"rust","ruta":"/capitulos/verificador","texto":"A compiler that checks every borrow before it lets you through."}
+{"libro":"rust","ruta":"/en/chapters/borrow-checker","texto":"A compiler that checks every borrow before it lets you through."}
 ]}
 ```
 

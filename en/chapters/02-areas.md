@@ -238,7 +238,7 @@ Each name, with the identifier of its content. It's the list for the next photo,
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/files","texto":"Opening, writing and closing: when it's really saved."},
-{"libro":"mojo","ruta":"/capitulos/copias","texto":"The difference between having a copy and having the original."}
+{"libro":"mojo","ruta":"/en/chapters/copies","texto":"The difference between having a copy and having the original."}
 ]}
 ```
 

@@ -236,7 +236,7 @@ One more reason not to give grades by counting: anyone who works on two computer
 {"hilos":[
 {"libro":"ia","ruta":"/capitulos/aula","texto":"What to ask for in class when a machine can write the answer."},
 {"libro":"ia","ruta":"/capitulos/medir","texto":"What you gain and what you lose when you sum things up in one number."},
-{"libro":"sql","ruta":"/capitulos/transacciones","texto":"Several people working on the same thing at once, without stepping on each other."}
+{"libro":"sql","ruta":"/en/chapters/transactions","texto":"Several people working on the same thing at once, without stepping on each other."}
 ]}
 ```
 

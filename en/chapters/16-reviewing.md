@@ -209,7 +209,7 @@ Notice what it takes for this to work: **small commits** and **a check you trust
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"What a test checks, and what it can't check."},
 {"libro":"ia","ruta":"/capitulos/medir","texto":"When the exam becomes the goal, it stops measuring."},
-{"libro":"rust","ruta":"/capitulos/pruebas","texto":"Tests that are part of the program."}
+{"libro":"rust","ruta":"/en/chapters/testing","texto":"Tests that are part of the program."}
 ]}
 ```
 

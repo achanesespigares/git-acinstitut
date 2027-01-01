@@ -237,7 +237,7 @@ The `git stash` drawer is a commit too, but what you take out of it isn't in the
 
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
-{"libro":"c","ruta":"/capitulos/malloc","texto":"Memory that nothing points to anymore: there's no reflog there."},
+{"libro":"c","ruta":"/en/chapters/malloc","texto":"Memory that nothing points to anymore: there's no reflog there."},
 {"libro":"python","ruta":"/en/chapters/testing-and-debugging","texto":"Finding out why before you undo anything."}
 ]}
 ```

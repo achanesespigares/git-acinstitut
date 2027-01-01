@@ -233,7 +233,7 @@ What changes is where it's stored. The idea doesn't: a branch is still a name th
 ```{anywidget} ../widgets/hilo.mjs
 {"hilos":[
 {"libro":"python","ruta":"/en/chapters/lists-in-depth","texto":"Two names for the same list, and what happens when you copy it."},
-{"libro":"c","ruta":"/capitulos/punteros","texto":"A pointer is the same idea: it only stores where something else is."}
+{"libro":"c","ruta":"/en/chapters/pointers","texto":"A pointer is the same idea: it only stores where something else is."}
 ]}
 ```
 
